@@ -16,7 +16,48 @@
       "note": "8/13策略转向全球宽基ETF，清空待执行行业ETF订单（512800/515650/510880/513800/515220）"
     }
   ],
-  "_pending": [],
+  "_pending": [
+    {
+      "code": "512890",
+      "name": "红利低波ETF华泰柏瑞",
+      "action": "BUY",
+      "shares": 57200,
+      "signal_date": "20261130",
+      "retries": 0,
+      "reason": "A_强烈买入；波动率风险预算1%（20交易日尺度），本次配置上限25.0%；评分只用于筛选",
+      "order_id": "cdf2df07f1c38f9c3941b9ed"
+    },
+    {
+      "code": "511010",
+      "name": "国债ETF国泰",
+      "action": "BUY",
+      "shares": 800,
+      "signal_date": "20261130",
+      "retries": 0,
+      "reason": "B_买入；波动率风险预算1%（20交易日尺度），本次配置上限25.0%；评分只用于筛选",
+      "order_id": "db883e818711b7f11585cd8e"
+    },
+    {
+      "code": "511260",
+      "name": "十年国债ETF国泰",
+      "action": "BUY",
+      "shares": 400,
+      "signal_date": "20261130",
+      "retries": 0,
+      "reason": "B_买入；波动率风险预算1%（20交易日尺度），本次配置上限25.0%；评分只用于筛选",
+      "order_id": "65733f0258ae05245bc25d18"
+    },
+    {
+      "code": "513800",
+      "name": "日本东证指数ETF南方",
+      "action": "BUY",
+      "shares": 32800,
+      "signal_date": "20261130",
+      "retries": 0,
+      "reason": "B_买入；波动率风险预算1%（20交易日尺度），本次配置上限11.8%；评分只用于筛选",
+      "order_id": "c5626893b1f8fd27736c88f2"
+    }
+  ],
   "_cooldowns": {
     "510300": "20261013",
     "513800": "20261102",
@@ -516,14 +557,14 @@
     }
   ],
   "_execution_receipt": {
-    "date": "20261127",
+    "date": "20261130",
     "trades": [],
     "expired": [],
     "dividends": [],
     "warnings": []
   },
   "_session": {
-    "date": "20261127",
+    "date": "20261130",
     "stage": "complete"
   },
   "_research": {
@@ -569,7 +610,7 @@
     "reference_start_date": "20261016",
     "reference_initial_capital": 491055.23,
     "reference_strategy_start_assets": 491055.23,
-    "reference_as_of": "20261127"
+    "reference_as_of": "20261130"
   },
   "_research_segments": [
     {
@@ -591,18 +632,18 @@
     "stale_date": "",
     "score_history": [
       76,
-      76,
       80,
       74,
       73,
       74,
+      80,
       80
     ],
     "_last_mark": {
-      "price": 1.247,
-      "date": "20261127"
+      "price": 1.241,
+      "date": "20261130"
     },
-    "_score_date": "20261127",
+    "_score_date": "20261130",
     "lots": [
       {
         "shares": 628.643216080402,
@@ -647,19 +688,19 @@
       }
     ],
     "_last_mark": {
-      "price": 135.67,
-      "date": "20261127"
+      "price": 136.026,
+      "date": "20261130"
     },
     "stale_date": "",
     "score_history": [
-      66,
       70,
       72,
       67,
       71,
       69,
-      75
+      75,
+      69
     ],
-    "_score_date": "20261127"
+    "_score_date": "20261130"
   }
 }
