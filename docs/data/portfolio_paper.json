@@ -1,7 +1,7 @@
 {
   "_comment": "模拟盘虚拟账户（与 portfolio.json 完全隔离）| 初始资金10万 | 由 paper_trading.py 每日18:10自动运行",
   "_initial_capital": 500000.0,
-  "_available_cash": 75196.60251000006,
+  "_available_cash": 134758.03233000005,
   "_cash_flows": [
     {
       "date": "20260812",
@@ -16,48 +16,7 @@
       "note": "8/13策略转向全球宽基ETF，清空待执行行业ETF订单（512800/515650/510880/513800/515220）"
     }
   ],
-  "_pending": [
-    {
-      "code": "512890",
-      "name": "红利低波ETF华泰柏瑞",
-      "action": "SELL",
-      "shares": 17400,
-      "signal_date": "20261201",
-      "retries": 0,
-      "reason": "目标仓位收敛(85%→40%, 超额220251元, 本日减73417元)",
-      "order_id": "306fb92b625182244952b81b"
-    },
-    {
-      "code": "511260",
-      "name": "十年国债ETF国泰",
-      "action": "SELL",
-      "shares": 100,
-      "signal_date": "20261201",
-      "retries": 0,
-      "reason": "目标仓位收敛(85%→40%, 超额220251元, 本日减73417元)",
-      "order_id": "2f85b3be0e2fc7cef7aacd28"
-    },
-    {
-      "code": "511010",
-      "name": "国债ETF国泰",
-      "action": "SELL",
-      "shares": 100,
-      "signal_date": "20261201",
-      "retries": 0,
-      "reason": "目标仓位收敛(85%→40%, 超额220251元, 本日减73417元)",
-      "order_id": "1bb1762c30e9c249f7c563ed"
-    },
-    {
-      "code": "513800",
-      "name": "日本东证指数ETF南方",
-      "action": "SELL",
-      "shares": 5700,
-      "signal_date": "20261201",
-      "retries": 0,
-      "reason": "目标仓位收敛(85%→40%, 超额220251元, 本日减73417元)",
-      "order_id": "2c4a8c88caa8a1fffb941f30"
-    }
-  ],
+  "_pending": [],
   "_cooldowns": {
     "510300": "20261013",
     "513800": "20261102",
@@ -506,6 +465,78 @@
       "commission": 14.432,
       "slippage": 5.7728,
       "requested_shares": 32800
+    },
+    {
+      "date": "20261202",
+      "code": "512890",
+      "name": "红利低波ETF华泰柏瑞",
+      "action": "SELL",
+      "price": 1.244,
+      "shares": 17400,
+      "amount": 21638.02,
+      "fee": 7.58,
+      "pnl_pct": 0.69,
+      "realized_pnl": 149.2084,
+      "reason": "目标仓位收敛(85%→40%, 超额220251元, 本日减73417元)",
+      "order_id": "306fb92b625182244952b81b",
+      "price_basis": "unadjusted",
+      "commission": 5.4114,
+      "slippage": 2.1646,
+      "requested_shares": 17400
+    },
+    {
+      "date": "20261202",
+      "code": "511260",
+      "name": "十年国债ETF国泰",
+      "action": "SELL",
+      "price": 136.269,
+      "shares": 100,
+      "amount": 13620.54,
+      "fee": 6.36,
+      "pnl_pct": 0.11,
+      "realized_pnl": 15.555,
+      "reason": "目标仓位收敛(85%→40%, 超额220251元, 本日减73417元)",
+      "order_id": "2f85b3be0e2fc7cef7aacd28",
+      "price_basis": "unadjusted",
+      "commission": 5.0,
+      "slippage": 1.3627,
+      "requested_shares": 100
+    },
+    {
+      "date": "20261202",
+      "code": "511010",
+      "name": "国债ETF国泰",
+      "action": "SELL",
+      "price": 141.579,
+      "shares": 100,
+      "amount": 14151.48,
+      "fee": 6.42,
+      "pnl_pct": -0.01,
+      "realized_pnl": -0.8674,
+      "reason": "目标仓位收敛(85%→40%, 超额220251元, 本日减73417元)",
+      "order_id": "1bb1762c30e9c249f7c563ed",
+      "price_basis": "unadjusted",
+      "commission": 5.0,
+      "slippage": 1.4158,
+      "requested_shares": 100
+    },
+    {
+      "date": "20261202",
+      "code": "513800",
+      "name": "日本东证指数ETF南方",
+      "action": "SELL",
+      "price": 1.782,
+      "shares": 5700,
+      "amount": 10151.38,
+      "fee": 6.02,
+      "pnl_pct": 1.15,
+      "realized_pnl": 115.8731,
+      "reason": "目标仓位收敛(85%→40%, 超额220251元, 本日减73417元)",
+      "order_id": "2c4a8c88caa8a1fffb941f30",
+      "price_basis": "unadjusted",
+      "commission": 5.0,
+      "slippage": 1.0157,
+      "requested_shares": 5700
     }
   ],
   "_corporate_action_start": "20261014",
@@ -650,74 +681,114 @@
       "reason": "按现金与仓位约束成交；余量取消",
       "date": "20261201",
       "filled_shares": 32800
+    },
+    {
+      "order_id": "306fb92b625182244952b81b",
+      "code": "512890",
+      "status": "filled",
+      "reason": "按现金与仓位约束成交；余量取消",
+      "date": "20261202",
+      "filled_shares": 17400
+    },
+    {
+      "order_id": "2f85b3be0e2fc7cef7aacd28",
+      "code": "511260",
+      "status": "filled",
+      "reason": "按现金与仓位约束成交；余量取消",
+      "date": "20261202",
+      "filled_shares": 100
+    },
+    {
+      "order_id": "1bb1762c30e9c249f7c563ed",
+      "code": "511010",
+      "status": "filled",
+      "reason": "按现金与仓位约束成交；余量取消",
+      "date": "20261202",
+      "filled_shares": 100
+    },
+    {
+      "order_id": "2c4a8c88caa8a1fffb941f30",
+      "code": "513800",
+      "status": "filled",
+      "reason": "按现金与仓位约束成交；余量取消",
+      "date": "20261202",
+      "filled_shares": 5700
     }
   ],
   "_execution_receipt": {
-    "date": "20261201",
+    "date": "20261202",
     "trades": [
       {
-        "date": "20261201",
+        "date": "20261202",
         "code": "512890",
         "name": "红利低波ETF华泰柏瑞",
-        "action": "BUY",
-        "price": 1.238,
-        "shares": 57200,
-        "amount": 70838.38,
-        "fee": 24.78,
-        "reason": "A_强烈买入；波动率风险预算1%（20交易日尺度），本次配置上限25.0%；评分只用于筛选",
-        "order_id": "cdf2df07f1c38f9c3941b9ed",
+        "action": "SELL",
+        "price": 1.244,
+        "shares": 17400,
+        "amount": 21638.02,
+        "fee": 7.58,
+        "pnl_pct": 0.69,
+        "realized_pnl": 149.2084,
+        "reason": "目标仓位收敛(85%→40%, 超额220251元, 本日减73417元)",
+        "order_id": "306fb92b625182244952b81b",
         "price_basis": "unadjusted",
-        "commission": 17.7034,
-        "slippage": 7.0814,
-        "requested_shares": 57200
+        "commission": 5.4114,
+        "slippage": 2.1646,
+        "requested_shares": 17400
       },
       {
-        "date": "20261201",
-        "code": "511010",
-        "name": "国债ETF国泰",
-        "action": "BUY",
-        "price": 141.474,
-        "shares": 800,
-        "amount": 113218.81,
-        "fee": 39.61,
-        "reason": "B_买入；波动率风险预算1%（20交易日尺度），本次配置上限25.0%；评分只用于筛选",
-        "order_id": "db883e818711b7f11585cd8e",
-        "price_basis": "unadjusted",
-        "commission": 28.2948,
-        "slippage": 11.3179,
-        "requested_shares": 800
-      },
-      {
-        "date": "20261201",
+        "date": "20261202",
         "code": "511260",
         "name": "十年国债ETF国泰",
-        "action": "BUY",
-        "price": 136.105,
-        "shares": 400,
-        "amount": 54461.05,
-        "fee": 19.05,
-        "reason": "B_买入；波动率风险预算1%（20交易日尺度），本次配置上限25.0%；评分只用于筛选",
-        "order_id": "65733f0258ae05245bc25d18",
+        "action": "SELL",
+        "price": 136.269,
+        "shares": 100,
+        "amount": 13620.54,
+        "fee": 6.36,
+        "pnl_pct": 0.11,
+        "realized_pnl": 15.555,
+        "reason": "目标仓位收敛(85%→40%, 超额220251元, 本日减73417元)",
+        "order_id": "2f85b3be0e2fc7cef7aacd28",
         "price_basis": "unadjusted",
-        "commission": 13.6105,
-        "slippage": 5.4442,
-        "requested_shares": 400
+        "commission": 5.0,
+        "slippage": 1.3627,
+        "requested_shares": 100
       },
       {
-        "date": "20261201",
+        "date": "20261202",
+        "code": "511010",
+        "name": "国债ETF国泰",
+        "action": "SELL",
+        "price": 141.579,
+        "shares": 100,
+        "amount": 14151.48,
+        "fee": 6.42,
+        "pnl_pct": -0.01,
+        "realized_pnl": -0.8674,
+        "reason": "目标仓位收敛(85%→40%, 超额220251元, 本日减73417元)",
+        "order_id": "1bb1762c30e9c249f7c563ed",
+        "price_basis": "unadjusted",
+        "commission": 5.0,
+        "slippage": 1.4158,
+        "requested_shares": 100
+      },
+      {
+        "date": "20261202",
         "code": "513800",
         "name": "日本东证指数ETF南方",
-        "action": "BUY",
-        "price": 1.76,
-        "shares": 32800,
-        "amount": 57748.2,
-        "fee": 20.2,
-        "reason": "B_买入；波动率风险预算1%（20交易日尺度），本次配置上限11.8%；评分只用于筛选",
-        "order_id": "c5626893b1f8fd27736c88f2",
+        "action": "SELL",
+        "price": 1.782,
+        "shares": 5700,
+        "amount": 10151.38,
+        "fee": 6.02,
+        "pnl_pct": 1.15,
+        "realized_pnl": 115.8731,
+        "reason": "目标仓位收敛(85%→40%, 超额220251元, 本日减73417元)",
+        "order_id": "2c4a8c88caa8a1fffb941f30",
         "price_basis": "unadjusted",
-        "commission": 14.432,
-        "slippage": 5.7728,
-        "requested_shares": 32800
+        "commission": 5.0,
+        "slippage": 1.0157,
+        "requested_shares": 5700
       }
     ],
     "expired": [],
@@ -725,7 +796,7 @@
     "warnings": []
   },
   "_session": {
-    "date": "20261201",
+    "date": "20261202",
     "stage": "complete"
   },
   "_research": {
@@ -771,7 +842,7 @@
     "reference_start_date": "20261016",
     "reference_initial_capital": 491055.23,
     "reference_strategy_start_assets": 491055.23,
-    "reference_as_of": "20261201"
+    "reference_as_of": "20261202"
   },
   "_research_segments": [
     {
@@ -786,48 +857,48 @@
     }
   ],
   "512890": {
-    "shares": 98900,
+    "shares": 81500,
     "cost": 1.234559942279649,
     "name": "红利低波ETF华泰柏瑞",
     "buy_date": "20260831",
     "stale_date": "",
     "score_history": [
-      80,
       74,
       73,
       74,
       80,
       80,
-      75
+      75,
+      78
     ],
     "_last_mark": {
-      "price": 1.246,
-      "date": "20261201"
+      "price": 1.241,
+      "date": "20261202"
     },
-    "_score_date": "20261201",
+    "_score_date": "20261202",
     "lots": [
       {
-        "shares": 628.643216080402,
+        "shares": 518.0426907032635,
         "cost": 1.184,
         "date": "20260831",
         "note": "迁移旧持仓；旧买入费用未追溯分摊"
       },
       {
-        "shares": 32521.809045226135,
+        "shares": 26800.075199048835,
         "cost": 1.232,
         "date": "20261109",
         "order_id": "e6d22a664fa9759e3f150333",
         "fee": 33.46112000000721
       },
       {
-        "shares": 8549.547738693467,
+        "shares": 7045.380593564384,
         "cost": 1.225,
         "date": "20261112",
         "order_id": "6d4942cb0097e6a01263cd53",
         "fee": 8.746500000001106
       },
       {
-        "shares": 57200,
+        "shares": 47136.501516683515,
         "cost": 1.238,
         "date": "20261201",
         "order_id": "cdf2df07f1c38f9c3941b9ed",
@@ -839,7 +910,7 @@
     "last_buy_date": "20261201"
   },
   "511260": {
-    "shares": 900,
+    "shares": 800,
     "cost": 136.00222222222223,
     "name": "十年国债ETF国泰",
     "buy_date": "20261112",
@@ -848,14 +919,14 @@
     "last_buy_date": "20261201",
     "lots": [
       {
-        "shares": 500,
+        "shares": 444.4444444444444,
         "cost": 135.92,
         "date": "20261112",
         "order_id": "8acc92be65c1b793c16119fd",
         "fee": 23.785999999992782
       },
       {
-        "shares": 400,
+        "shares": 355.55555555555554,
         "cost": 136.105,
         "date": "20261201",
         "order_id": "65733f0258ae05245bc25d18",
@@ -863,23 +934,23 @@
       }
     ],
     "_last_mark": {
-      "price": 136.261,
-      "date": "20261201"
+      "price": 136.327,
+      "date": "20261202"
     },
     "stale_date": "",
     "score_history": [
-      72,
       67,
       71,
       69,
       75,
       69,
-      65
+      65,
+      66
     ],
-    "_score_date": "20261201"
+    "_score_date": "20261202"
   },
   "511010": {
-    "shares": 800,
+    "shares": 700,
     "cost": 141.474,
     "name": "国债ETF国泰",
     "buy_date": "20261201",
@@ -888,7 +959,7 @@
     "last_buy_date": "20261201",
     "lots": [
       {
-        "shares": 800,
+        "shares": 700.0,
         "cost": 141.474,
         "date": "20261201",
         "order_id": "db883e818711b7f11585cd8e",
@@ -896,17 +967,18 @@
       }
     ],
     "_last_mark": {
-      "price": 141.579,
-      "date": "20261201"
+      "price": 141.602,
+      "date": "20261202"
     },
     "stale_date": "",
     "score_history": [
-      66
+      66,
+      61
     ],
-    "_score_date": "20261201"
+    "_score_date": "20261202"
   },
   "513800": {
-    "shares": 32800,
+    "shares": 27100,
     "cost": 1.76,
     "name": "日本东证指数ETF南方",
     "buy_date": "20261201",
@@ -915,7 +987,7 @@
     "last_buy_date": "20261201",
     "lots": [
       {
-        "shares": 32800,
+        "shares": 27100.0,
         "cost": 1.76,
         "date": "20261201",
         "order_id": "c5626893b1f8fd27736c88f2",
@@ -923,13 +995,14 @@
       }
     ],
     "_last_mark": {
-      "price": 1.771,
-      "date": "20261201"
+      "price": 1.767,
+      "date": "20261202"
     },
     "stale_date": "",
     "score_history": [
-      62
+      62,
+      66
     ],
-    "_score_date": "20261201"
+    "_score_date": "20261202"
   }
 }
