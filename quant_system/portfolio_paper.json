@@ -924,87 +924,14 @@
     }
   ],
   "_execution_receipt": {
-    "date": "20261207",
-    "trades": [
-      {
-        "date": "20261207",
-        "code": "512890",
-        "name": "红利低波ETF华泰柏瑞",
-        "action": "SELL",
-        "price": 1.242,
-        "shares": 15700,
-        "amount": 19492.45,
-        "fee": 6.95,
-        "pnl_pct": 0.53,
-        "realized_pnl": 103.1164,
-        "reason": "目标仓位收敛(62%→20%, 超额208968元, 本日减69656元)",
-        "order_id": "5d1ff3755dec70ae23b1db78",
-        "price_basis": "unadjusted",
-        "commission": 5.0,
-        "slippage": 1.9499,
-        "requested_shares": 15700
-      },
-      {
-        "date": "20261207",
-        "code": "511260",
-        "name": "十年国债ETF国泰",
-        "action": "SELL",
-        "price": 136.33,
-        "shares": 100,
-        "amount": 13626.64,
-        "fee": 6.36,
-        "pnl_pct": 0.16,
-        "realized_pnl": 21.6544,
-        "reason": "目标仓位收敛(62%→20%, 超额208968元, 本日减69656元)",
-        "order_id": "3551d79f7f142170abc01a2c",
-        "price_basis": "unadjusted",
-        "commission": 5.0,
-        "slippage": 1.3633,
-        "requested_shares": 100
-      },
-      {
-        "date": "20261207",
-        "code": "511010",
-        "name": "国债ETF国泰",
-        "action": "SELL",
-        "price": 141.605,
-        "shares": 100,
-        "amount": 14154.08,
-        "fee": 6.42,
-        "pnl_pct": 0.01,
-        "realized_pnl": 1.7324,
-        "reason": "目标仓位收敛(62%→20%, 超额208968元, 本日减69656元)",
-        "order_id": "634238835e454323f62ac431",
-        "price_basis": "unadjusted",
-        "commission": 5.0,
-        "slippage": 1.416,
-        "requested_shares": 100
-      },
-      {
-        "date": "20261207",
-        "code": "513800",
-        "name": "日本东证指数ETF南方",
-        "action": "SELL",
-        "price": 1.751,
-        "shares": 5200,
-        "amount": 9099.29,
-        "fee": 5.91,
-        "pnl_pct": -0.61,
-        "realized_pnl": -55.9137,
-        "reason": "目标仓位收敛(62%→20%, 超额208968元, 本日减69656元)",
-        "order_id": "8b48f462967e9658db908b4e",
-        "price_basis": "unadjusted",
-        "commission": 5.0,
-        "slippage": 0.9105,
-        "requested_shares": 5200
-      }
-    ],
+    "date": "20261208",
+    "trades": [],
     "expired": [],
     "dividends": [],
     "warnings": []
   },
   "_session": {
-    "date": "20261207",
+    "date": "20261208",
     "stage": "complete"
   },
   "_research": {
@@ -1047,7 +974,7 @@
     "reference_start_date": "20261204",
     "reference_initial_capital": 492202.13,
     "reference_strategy_start_assets": 492202.13,
-    "reference_as_of": "20261207"
+    "reference_as_of": "20261208"
   },
   "_research_segments": [
     {
@@ -1074,18 +1001,18 @@
     "stale_date": "",
     "score_history": [
       80,
-      80,
       75,
       78,
       80,
       75,
-      76
+      76,
+      77
     ],
     "_last_mark": {
-      "price": 1.249,
-      "date": "20261207"
+      "price": 1.248,
+      "date": "20261208"
     },
-    "_score_date": "20261207",
+    "_score_date": "20261208",
     "lots": [
       {
         "shares": 340.7004689778518,
@@ -1144,20 +1071,20 @@
       }
     ],
     "_last_mark": {
-      "price": 136.458,
-      "date": "20261207"
+      "price": 136.536,
+      "date": "20261208"
     },
     "stale_date": "",
     "score_history": [
-      75,
       69,
       65,
       66,
       71,
       71,
-      71
+      71,
+      72
     ],
-    "_score_date": "20261207"
+    "_score_date": "20261208"
   },
   "511010": {
     "shares": 500,
@@ -1177,8 +1104,8 @@
       }
     ],
     "_last_mark": {
-      "price": 141.665,
-      "date": "20261207"
+      "price": 141.711,
+      "date": "20261208"
     },
     "stale_date": "",
     "score_history": [
@@ -1186,9 +1113,10 @@
       61,
       61,
       64,
-      69
+      69,
+      70
     ],
-    "_score_date": "20261207"
+    "_score_date": "20261208"
   },
   "513800": {
     "shares": 17900,
@@ -1208,8 +1136,8 @@
       }
     ],
     "_last_mark": {
-      "price": 1.756,
-      "date": "20261207"
+      "price": 1.763,
+      "date": "20261208"
     },
     "stale_date": "",
     "score_history": [
@@ -1217,8 +1145,9 @@
       66,
       61,
       70,
+      65,
       65
     ],
-    "_score_date": "20261207"
+    "_score_date": "20261208"
   }
 }
