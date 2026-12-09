@@ -924,14 +924,14 @@
     }
   ],
   "_execution_receipt": {
-    "date": "20261208",
+    "date": "20261209",
     "trades": [],
     "expired": [],
     "dividends": [],
     "warnings": []
   },
   "_session": {
-    "date": "20261208",
+    "date": "20261209",
     "stage": "complete"
   },
   "_research": {
@@ -974,7 +974,7 @@
     "reference_start_date": "20261204",
     "reference_initial_capital": 492202.13,
     "reference_strategy_start_assets": 492202.13,
-    "reference_as_of": "20261208"
+    "reference_as_of": "20261209"
   },
   "_research_segments": [
     {
@@ -1000,19 +1000,19 @@
     "buy_date": "20260831",
     "stale_date": "",
     "score_history": [
-      80,
       75,
       78,
       80,
       75,
       76,
-      77
+      77,
+      76
     ],
     "_last_mark": {
-      "price": 1.248,
-      "date": "20261208"
+      "price": 1.24,
+      "date": "20261209"
     },
-    "_score_date": "20261208",
+    "_score_date": "20261209",
     "lots": [
       {
         "shares": 340.7004689778518,
@@ -1071,20 +1071,20 @@
       }
     ],
     "_last_mark": {
-      "price": 136.536,
-      "date": "20261208"
+      "price": 136.54,
+      "date": "20261209"
     },
     "stale_date": "",
     "score_history": [
-      69,
       65,
       66,
       71,
       71,
       71,
-      72
+      72,
+      69
     ],
-    "_score_date": "20261208"
+    "_score_date": "20261209"
   },
   "511010": {
     "shares": 500,
@@ -1104,8 +1104,8 @@
       }
     ],
     "_last_mark": {
-      "price": 141.711,
-      "date": "20261208"
+      "price": 141.727,
+      "date": "20261209"
     },
     "stale_date": "",
     "score_history": [
@@ -1114,9 +1114,10 @@
       61,
       64,
       69,
-      70
+      70,
+      63
     ],
-    "_score_date": "20261208"
+    "_score_date": "20261209"
   },
   "513800": {
     "shares": 17900,
@@ -1136,8 +1137,8 @@
       }
     ],
     "_last_mark": {
-      "price": 1.763,
-      "date": "20261208"
+      "price": 1.739,
+      "date": "20261209"
     },
     "stale_date": "",
     "score_history": [
@@ -1146,8 +1147,9 @@
       61,
       70,
       65,
-      65
+      65,
+      73
     ],
-    "_score_date": "20261208"
+    "_score_date": "20261209"
   }
 }
