@@ -16,7 +16,28 @@
       "note": "8/13策略转向全球宽基ETF，清空待执行行业ETF订单（512800/515650/510880/513800/515220）"
     }
   ],
-  "_pending": [],
+  "_pending": [
+    {
+      "code": "512890",
+      "name": "红利低波ETF华泰柏瑞",
+      "action": "SELL",
+      "shares": 3800,
+      "signal_date": "20261211",
+      "retries": 0,
+      "reason": "目标仓位收敛(51%→40%, 超额53672元, 本日减17891元)",
+      "order_id": "5227b25098fdb9ae1a1bb8eb"
+    },
+    {
+      "code": "513800",
+      "name": "日本东证指数ETF南方",
+      "action": "SELL",
+      "shares": 1200,
+      "signal_date": "20261211",
+      "retries": 0,
+      "reason": "目标仓位收敛(51%→40%, 超额53672元, 本日减17891元)",
+      "order_id": "19b312b08c04b8745f321162"
+    }
+  ],
   "_cooldowns": {
     "510300": "20261013",
     "513800": "20261102",
@@ -924,14 +945,14 @@
     }
   ],
   "_execution_receipt": {
-    "date": "20261210",
+    "date": "20261211",
     "trades": [],
     "expired": [],
     "dividends": [],
     "warnings": []
   },
   "_session": {
-    "date": "20261210",
+    "date": "20261211",
     "stage": "complete"
   },
   "_research": {
@@ -974,7 +995,7 @@
     "reference_start_date": "20261204",
     "reference_initial_capital": 492202.13,
     "reference_strategy_start_assets": 492202.13,
-    "reference_as_of": "20261210"
+    "reference_as_of": "20261211"
   },
   "_research_segments": [
     {
@@ -1000,19 +1021,19 @@
     "buy_date": "20260831",
     "stale_date": "",
     "score_history": [
-      78,
       80,
       75,
       76,
       77,
       76,
+      78,
       78
     ],
     "_last_mark": {
       "price": 1.245,
-      "date": "20261210"
+      "date": "20261211"
     },
-    "_score_date": "20261210",
+    "_score_date": "20261211",
     "lots": [
       {
         "shares": 340.7004689778518,
@@ -1071,20 +1092,20 @@
       }
     ],
     "_last_mark": {
-      "price": 136.734,
-      "date": "20261210"
+      "price": 136.781,
+      "date": "20261211"
     },
     "stale_date": "",
     "score_history": [
-      66,
       71,
       71,
       71,
       72,
       69,
-      68
+      68,
+      66
     ],
-    "_score_date": "20261210"
+    "_score_date": "20261211"
   },
   "511010": {
     "shares": 500,
@@ -1104,20 +1125,20 @@
       }
     ],
     "_last_mark": {
-      "price": 141.824,
-      "date": "20261210"
+      "price": 141.927,
+      "date": "20261211"
     },
     "stale_date": "",
     "score_history": [
-      61,
       61,
       64,
       69,
       70,
       63,
-      63
+      63,
+      64
     ],
-    "_score_date": "20261210"
+    "_score_date": "20261211"
   },
   "513800": {
     "shares": 17900,
@@ -1137,19 +1158,19 @@
       }
     ],
     "_last_mark": {
-      "price": 1.756,
-      "date": "20261210"
+      "price": 1.702,
+      "date": "20261211"
     },
     "stale_date": "",
     "score_history": [
-      66,
       61,
       70,
       65,
       65,
       73,
-      65
+      65,
+      67
     ],
-    "_score_date": "20261210"
+    "_score_date": "20261211"
   }
 }
