@@ -1,0 +1,4648 @@
+{
+  "date": "20261214",
+  "timestamp": "2026-12-14T18:12:49.582128",
+  "type": "paper",
+  "stale_codes": [],
+  "timing": {
+    "bull_signals": 1,
+    "total_signals": 7,
+    "signal_detail": {
+      "S1_HS300_above_MA20": false,
+      "S2_HS300_MA60_up": false,
+      "S3_NorthFlow_5d_positive": true,
+      "S4_Volume_active": false,
+      "S5_LimitDown_low": null,
+      "S6_Margin_increasing": null,
+      "S7_Bond_low": null
+    },
+    "base_position": 0.2,
+    "force_capped": true,
+    "north_flow_5d": 1230.0,
+    "advice": "择时数据不足：暂停新增买入及普通目标降仓；有效行情下止损与熔断仍保留",
+    "regime": "CHOPPY",
+    "regime_name": "震荡整理",
+    "regime_confidence": 0.4,
+    "regime_signals": [
+      "综合判定为震荡"
+    ],
+    "regime_stop_loss": -0.08,
+    "regime_buy_grade_min": "B_买入",
+    "regime_description": "方向不明，缩小头寸+收紧止损",
+    "data_quality": {
+      "valid": 4,
+      "total": 7,
+      "coverage": 0.5714285714285714,
+      "sufficient": false
+    },
+    "data_insufficient": true,
+    "sentiment": {
+      "score": 53,
+      "level": "中性",
+      "signals": {
+        "涨跌比": 0.65,
+        "成交额(亿)": 14895.0,
+        "涨停家数": null,
+        "跌停家数": null,
+        "沪深股通5日均成交(亿)": 1230.0
+      },
+      "estimated": true
+    },
+    "circuit_breaker": {
+      "triggered": false,
+      "drawdown_pct": -1.93
+    }
+  },
+  "scores": [
+    {
+      "code": "510500",
+      "name": "中证500ETF",
+      "score": 62,
+      "technical_score": 65,
+      "cross_sectional_adj": -2.6,
+      "blended_technical": 62,
+      "max_score": 100,
+      "grade": "C_观察",
+      "price": 6.57,
+      "indicators": {
+        "rsi": 62.8,
+        "volatility_pct": 41.3,
+        "sharpe": 0.22,
+        "sortino": 0.35,
+        "max_dd_pct": 34.9,
+        "consecutive_up": 1,
+        "consecutive_down": 0,
+        "ma_alignment": 2,
+        "bb_position": 71.5,
+        "atr_pct": 1.89,
+        "vol_ratio_5d": 0.8,
+        "macd_dif": -0.0106,
+        "macd_hist": 0.095
+      },
+      "returns": {
+        "r5d": 2.9,
+        "r10d": -0.4,
+        "r20d": 3.7,
+        "r60d": -13.7,
+        "r120d": -24.3
+      },
+      "vs_ma": {
+        "pct_ma5": 0.2,
+        "pct_ma10": 0.5,
+        "pct_ma20": 3.1,
+        "pct_ma60": -3.4
+      },
+      "factors": {
+        "F1_趋势强度": 5.7,
+        "F2_动量": 8.0,
+        "F3_反转": 3.0,
+        "F4_RSI": 4.6,
+        "F5_均线偏离": 5.9,
+        "F6_低波动": 4.5,
+        "F7_成交量": 5.3,
+        "F8_回调": 4.0,
+        "F9_Sortino": 4.1,
+        "F10_MaxDD": 2.0,
+        "F11_布林带": 2.3,
+        "F12_多周期": 4.0,
+        "F13_均线排列": 2,
+        "F14_长期": 1.5,
+        "F15_夏普": 3.9,
+        "F16_量价关系": 6.4,
+        "F17_换手率分位": 3.0,
+        "F18_份额申赎": 5.0
+      },
+      "volume_divergence": {
+        "divergence_type": "bullish",
+        "strength": 4,
+        "description": "看涨背离: 价格创新低(-4.5%)但量增21%",
+        "vol_change": 1.21,
+        "price_action": "新低量增"
+      },
+      "premium_multiplier": 1.0,
+      "premium_warning": null,
+      "is_watchlist": true,
+      "is_holding": false,
+      "premium_info": {
+        "premium_pct": 0.6,
+        "nav": 6.5309,
+        "nav_date": "2026-12-11",
+        "data_source": "official_nav",
+        "is_qdii": false
+      },
+      "dca_guidance": {
+        "action": "按你原定计划分批定投；不因单日评分追涨杀跌",
+        "reasons": [
+          "没有触发明显溢价或短期过热条件；该规则不预测涨跌"
+        ],
+        "long_term_fit": "未评级：缺基金费率、跟踪误差、规模及指数成分数据",
+        "score_note": "技术面相对评分，不是未来收益概率，也不代表长期质量",
+        "data_confidence": "中（行情完整；技术时机规则未做收益概率校准）",
+        "budget_context": "参考月投入约1000元（金额可变）；按系统当前最低佣金5元/笔和滑点假设，整月一笔成本约5.1元（0.51%），拆四笔约20.1元（2.01%）。这是系统费率假设，先按你的券商实际费率核对。"
+      }
+    },
+    {
+      "code": "159915",
+      "name": "创业板ETF",
+      "score": 60,
+      "technical_score": 62,
+      "cross_sectional_adj": -2.5,
+      "blended_technical": 60,
+      "max_score": 100,
+      "grade": "C_观察",
+      "price": 2.34,
+      "indicators": {
+        "rsi": 52.9,
+        "volatility_pct": 52.8,
+        "sharpe": 0.14,
+        "sortino": 0.22,
+        "max_dd_pct": 50.0,
+        "consecutive_up": 1,
+        "consecutive_down": 0,
+        "ma_alignment": 1,
+        "bb_position": 46.5,
+        "atr_pct": 2.53,
+        "vol_ratio_5d": 0.74,
+        "macd_dif": -0.0572,
+        "macd_hist": 0.0244
+      },
+      "returns": {
+        "r5d": 0.9,
+        "r10d": -8.5,
+        "r20d": 0.3,
+        "r60d": -30.0,
+        "r120d": -45.2
+      },
+      "vs_ma": {
+        "pct_ma5": -0.0,
+        "pct_ma10": -1.9,
+        "pct_ma20": -0.6,
+        "pct_ma60": -12.8
+      },
+      "factors": {
+        "F1_趋势强度": 3.0,
+        "F2_动量": 8.0,
+        "F3_反转": 3.7,
+        "F4_RSI": 7.3,
+        "F5_均线偏离": 6.0,
+        "F6_低波动": 3.2,
+        "F7_成交量": 4.6,
+        "F8_回调": 4.0,
+        "F9_Sortino": 3.9,
+        "F10_MaxDD": 1.3,
+        "F11_布林带": 4.4,
+        "F12_多周期": 3.2,
+        "F13_均线排列": 1,
+        "F14_长期": 1.0,
+        "F15_夏普": 3.8,
+        "F16_量价关系": 8.0,
+        "F17_换手率分位": 3.0,
+        "F18_份额申赎": 5.0
+      },
+      "volume_divergence": {
+        "divergence_type": "bullish",
+        "strength": 9,
+        "description": "看涨背离: 价格创新低(-4.9%)但量增80%",
+        "vol_change": 1.8,
+        "price_action": "新低量增"
+      },
+      "premium_multiplier": 1.0,
+      "premium_warning": null,
+      "is_watchlist": true,
+      "is_holding": false,
+      "premium_info": {
+        "premium_pct": 0.28,
+        "nav": 2.3334,
+        "nav_date": "2026-12-11",
+        "data_source": "official_nav",
+        "is_qdii": false
+      },
+      "dca_guidance": {
+        "action": "按你原定计划分批定投；不因单日评分追涨杀跌",
+        "reasons": [
+          "没有触发明显溢价或短期过热条件；该规则不预测涨跌"
+        ],
+        "long_term_fit": "未评级：缺基金费率、跟踪误差、规模及指数成分数据",
+        "score_note": "技术面相对评分，不是未来收益概率，也不代表长期质量",
+        "data_confidence": "中（行情完整；技术时机规则未做收益概率校准）",
+        "budget_context": "参考月投入约1000元（金额可变）；按系统当前最低佣金5元/笔和滑点假设，整月一笔成本约5.1元（0.51%），拆四笔约20.1元（2.01%）。这是系统费率假设，先按你的券商实际费率核对。"
+      }
+    },
+    {
+      "code": "513030",
+      "name": "德国DAX30ETF华安",
+      "score": 61,
+      "technical_score": 58,
+      "cross_sectional_adj": 2.8,
+      "blended_technical": 61,
+      "max_score": 100,
+      "grade": "C_观察",
+      "price": 1.671,
+      "indicators": {
+        "rsi": 46.6,
+        "volatility_pct": 23.5,
+        "sharpe": -0.42,
+        "sortino": -0.58,
+        "max_dd_pct": 20.1,
+        "consecutive_up": 1,
+        "consecutive_down": 0,
+        "ma_alignment": 0,
+        "bb_position": 27.4,
+        "atr_pct": 0.87,
+        "vol_ratio_5d": 1.02,
+        "macd_dif": -0.0224,
+        "macd_hist": -0.0001
+      },
+      "returns": {
+        "r5d": -1.8,
+        "r10d": -2.2,
+        "r20d": -8.9,
+        "r60d": -8.5,
+        "r120d": -6.3
+      },
+      "vs_ma": {
+        "pct_ma5": -1.6,
+        "pct_ma10": -1.6,
+        "pct_ma20": -2.0,
+        "pct_ma60": -5.3
+      },
+      "factors": {
+        "F1_趋势强度": 1.4,
+        "F2_动量": 4.0,
+        "F3_反转": 4.9,
+        "F4_RSI": 8.0,
+        "F5_均线偏离": 6.0,
+        "F6_低波动": 6.0,
+        "F7_成交量": 6.0,
+        "F8_回调": 4.0,
+        "F9_Sortino": 3.0,
+        "F10_MaxDD": 3.7,
+        "F11_布林带": 5.4,
+        "F12_多周期": 1.0,
+        "F13_均线排列": 0,
+        "F14_长期": 2.4,
+        "F15_夏普": 3.1,
+        "F16_量价关系": 5.0,
+        "F17_换手率分位": 3.0,
+        "F18_份额申赎": 5.0
+      },
+      "volume_divergence": {
+        "divergence_type": null,
+        "strength": 0,
+        "description": ""
+      },
+      "premium_multiplier": 1.0,
+      "premium_warning": null,
+      "is_watchlist": true,
+      "is_holding": false,
+      "premium_info": {
+        "premium_pct": 0.36,
+        "nav": 1.665,
+        "nav_date": "20261214",
+        "data_source": "iopv",
+        "is_qdii": true,
+        "history": {
+          "has_history": true,
+          "series": [
+            {
+              "date": "2026-09-10",
+              "premium": 1.52
+            },
+            {
+              "date": "2026-09-11",
+              "premium": -0.01
+            },
+            {
+              "date": "2026-09-14",
+              "premium": 0.44
+            },
+            {
+              "date": "2026-09-15",
+              "premium": 0.68
+            },
+            {
+              "date": "2026-09-16",
+              "premium": 0.49
+            },
+            {
+              "date": "2026-09-17",
+              "premium": 0.76
+            },
+            {
+              "date": "2026-09-18",
+              "premium": 3.1
+            },
+            {
+              "date": "2026-09-21",
+              "premium": 1.81
+            },
+            {
+              "date": "2026-09-22",
+              "premium": 2.03
+            },
+            {
+              "date": "2026-09-23",
+              "premium": 2.98
+            },
+            {
+              "date": "2026-09-24",
+              "premium": 1.72
+            },
+            {
+              "date": "2026-09-28",
+              "premium": 1.14
+            },
+            {
+              "date": "2026-09-29",
+              "premium": 0.99
+            },
+            {
+              "date": "2026-09-30",
+              "premium": 2.95
+            },
+            {
+              "date": "2026-10-08",
+              "premium": 3.35
+            },
+            {
+              "date": "2026-10-09",
+              "premium": 2.48
+            },
+            {
+              "date": "2026-10-12",
+              "premium": 1.82
+            },
+            {
+              "date": "2026-10-13",
+              "premium": 2.16
+            },
+            {
+              "date": "2026-10-14",
+              "premium": 1.45
+            },
+            {
+              "date": "2026-10-15",
+              "premium": 0.35
+            },
+            {
+              "date": "2026-10-16",
+              "premium": 0.85
+            },
+            {
+              "date": "2026-10-19",
+              "premium": 2.24
+            },
+            {
+              "date": "2026-10-20",
+              "premium": 0.73
+            },
+            {
+              "date": "2026-10-21",
+              "premium": -0.49
+            },
+            {
+              "date": "2026-10-22",
+              "premium": 0.87
+            },
+            {
+              "date": "2026-10-23",
+              "premium": 1.61
+            },
+            {
+              "date": "2026-10-26",
+              "premium": -0.06
+            },
+            {
+              "date": "2026-10-27",
+              "premium": -0.33
+            },
+            {
+              "date": "2026-10-28",
+              "premium": 0.21
+            },
+            {
+              "date": "2026-10-29",
+              "premium": -0.16
+            },
+            {
+              "date": "2026-10-30",
+              "premium": 1.67
+            },
+            {
+              "date": "2026-11-02",
+              "premium": 0.49
+            },
+            {
+              "date": "2026-11-03",
+              "premium": 0.45
+            },
+            {
+              "date": "2026-11-04",
+              "premium": -0.91
+            },
+            {
+              "date": "2026-11-05",
+              "premium": 2.27
+            },
+            {
+              "date": "2026-11-06",
+              "premium": 2.21
+            },
+            {
+              "date": "2026-11-09",
+              "premium": 0.29
+            },
+            {
+              "date": "2026-11-10",
+              "premium": 2.36
+            },
+            {
+              "date": "2026-11-11",
+              "premium": 1.51
+            },
+            {
+              "date": "2026-11-12",
+              "premium": 3.46
+            },
+            {
+              "date": "2026-11-13",
+              "premium": 3.38
+            },
+            {
+              "date": "2026-11-16",
+              "premium": 2.57
+            },
+            {
+              "date": "2026-11-17",
+              "premium": 4.91
+            },
+            {
+              "date": "2026-11-18",
+              "premium": 2.22
+            },
+            {
+              "date": "2026-11-19",
+              "premium": 1.65
+            },
+            {
+              "date": "2026-11-20",
+              "premium": 0.84
+            },
+            {
+              "date": "2026-11-23",
+              "premium": -1.63
+            },
+            {
+              "date": "2026-11-24",
+              "premium": 1.18
+            },
+            {
+              "date": "2026-11-25",
+              "premium": 0.9
+            },
+            {
+              "date": "2026-11-26",
+              "premium": -0.16
+            },
+            {
+              "date": "2026-11-27",
+              "premium": 0.11
+            },
+            {
+              "date": "2026-11-30",
+              "premium": 1.08
+            },
+            {
+              "date": "2026-12-01",
+              "premium": -0.09
+            },
+            {
+              "date": "2026-12-02",
+              "premium": -0.92
+            },
+            {
+              "date": "2026-12-03",
+              "premium": 0.1
+            },
+            {
+              "date": "2026-12-04",
+              "premium": -0.5
+            },
+            {
+              "date": "2026-12-07",
+              "premium": -0.07
+            },
+            {
+              "date": "2026-12-08",
+              "premium": 0.97
+            },
+            {
+              "date": "2026-12-09",
+              "premium": -0.49
+            },
+            {
+              "date": "2026-12-10",
+              "premium": 1.29
+            }
+          ],
+          "current": 0.36,
+          "current_source": "iopv",
+          "median": 0.98,
+          "mean": 1.15,
+          "max": 4.91,
+          "percentile": 30.0,
+          "trend_10d": 0.15,
+          "trend_60d": 1.15,
+          "trend_gap": -1.0,
+          "n": 60
+        }
+      },
+      "dca_guidance": {
+        "action": "按你原定计划分批定投；不因单日评分追涨杀跌",
+        "reasons": [
+          "没有触发明显溢价或短期过热条件；该规则不预测涨跌"
+        ],
+        "long_term_fit": "未评级：缺基金费率、跟踪误差、规模及指数成分数据",
+        "score_note": "技术面相对评分，不是未来收益概率，也不代表长期质量",
+        "data_confidence": "中（行情完整；技术时机规则未做收益概率校准）",
+        "budget_context": "参考月投入约1000元（金额可变）；按系统当前最低佣金5元/笔和滑点假设，整月一笔成本约5.1元（0.51%），拆四笔约20.1元（2.01%）。这是系统费率假设，先按你的券商实际费率核对。"
+      }
+    },
+    {
+      "code": "588000",
+      "name": "科创50ETF",
+      "score": 69,
+      "technical_score": 71,
+      "cross_sectional_adj": -2.3,
+      "blended_technical": 69,
+      "max_score": 100,
+      "grade": "B_买入",
+      "price": 1.41,
+      "indicators": {
+        "rsi": 57.2,
+        "volatility_pct": 71.3,
+        "sharpe": 0.57,
+        "sortino": 0.98,
+        "max_dd_pct": 48.2,
+        "consecutive_up": 0,
+        "consecutive_down": 2,
+        "ma_alignment": 1,
+        "bb_position": 56.8,
+        "atr_pct": 3.2,
+        "vol_ratio_5d": 0.94,
+        "macd_dif": 0.0172,
+        "macd_hist": 0.0135
+      },
+      "returns": {
+        "r5d": 0.6,
+        "r10d": -5.9,
+        "r20d": 10.0,
+        "r60d": -14.0,
+        "r120d": -30.1
+      },
+      "vs_ma": {
+        "pct_ma5": -2.3,
+        "pct_ma10": -2.4,
+        "pct_ma20": 1.6,
+        "pct_ma60": -2.3
+      },
+      "factors": {
+        "F1_趋势强度": 10.0,
+        "F2_动量": 8.0,
+        "F3_反转": 3.8,
+        "F4_RSI": 6.2,
+        "F5_均线偏离": 6.0,
+        "F6_低波动": 1.7,
+        "F7_成交量": 6.0,
+        "F8_回调": 8.0,
+        "F9_Sortino": 5.3,
+        "F10_MaxDD": 1.3,
+        "F11_布林带": 3.8,
+        "F12_多周期": 3.6,
+        "F13_均线排列": 1,
+        "F14_长期": 1.3,
+        "F15_夏普": 4.5,
+        "F16_量价关系": 3.6,
+        "F17_换手率分位": 3.0,
+        "F18_份额申赎": 5.0
+      },
+      "volume_divergence": {
+        "divergence_type": "panic_sell",
+        "strength": 7,
+        "description": "放量下跌: 价格下跌+量暴增至159%，恐慌抛售中(RSI=57)",
+        "vol_change": 1.59,
+        "price_action": "放量下跌"
+      },
+      "premium_multiplier": 1.0,
+      "premium_warning": null,
+      "is_watchlist": true,
+      "is_holding": false,
+      "premium_info": {
+        "premium_pct": -1.21,
+        "nav": 1.4272,
+        "nav_date": "2026-12-11",
+        "data_source": "official_nav",
+        "is_qdii": false
+      },
+      "dca_guidance": {
+        "action": "按你原定计划分批定投；不因单日评分追涨杀跌",
+        "reasons": [
+          "没有触发明显溢价或短期过热条件；该规则不预测涨跌"
+        ],
+        "long_term_fit": "未评级：缺基金费率、跟踪误差、规模及指数成分数据",
+        "score_note": "技术面相对评分，不是未来收益概率，也不代表长期质量",
+        "data_confidence": "中（行情完整；技术时机规则未做收益概率校准）",
+        "budget_context": "参考月投入约1000元（金额可变）；按系统当前最低佣金5元/笔和滑点假设，整月一笔成本约5.1元（0.51%），拆四笔约20.1元（2.01%）。这是系统费率假设，先按你的券商实际费率核对。"
+      }
+    },
+    {
+      "code": "513530",
+      "name": "港股通红利ETF华泰柏瑞",
+      "score": 58,
+      "technical_score": 60,
+      "cross_sectional_adj": 2.3,
+      "blended_technical": 62,
+      "max_score": 100,
+      "grade": "C_观察",
+      "price": 1.46,
+      "indicators": {
+        "rsi": 49.2,
+        "volatility_pct": 11.5,
+        "sharpe": -0.63,
+        "sortino": -0.93,
+        "max_dd_pct": 19.2,
+        "consecutive_up": 1,
+        "consecutive_down": 0,
+        "ma_alignment": 0,
+        "bb_position": 34.2,
+        "atr_pct": 0.6,
+        "vol_ratio_5d": 1.37,
+        "macd_dif": -0.0126,
+        "macd_hist": 0.0004
+      },
+      "returns": {
+        "r5d": -0.3,
+        "r10d": -0.3,
+        "r20d": -3.9,
+        "r60d": -6.2,
+        "r120d": -0.1
+      },
+      "vs_ma": {
+        "pct_ma5": -0.0,
+        "pct_ma10": -0.3,
+        "pct_ma20": -0.8,
+        "pct_ma60": -3.0
+      },
+      "factors": {
+        "F1_趋势强度": 1.8,
+        "F2_动量": 6.1,
+        "F3_反转": 4.1,
+        "F4_RSI": 8.0,
+        "F5_均线偏离": 6.0,
+        "F6_低波动": 5.5,
+        "F7_成交量": 4.3,
+        "F8_回调": 4.0,
+        "F9_Sortino": 2.8,
+        "F10_MaxDD": 3.8,
+        "F11_布林带": 5.0,
+        "F12_多周期": 1.0,
+        "F13_均线排列": 0,
+        "F14_长期": 3.0,
+        "F15_夏普": 2.9,
+        "F16_量价关系": 8.0,
+        "F17_换手率分位": 3.0,
+        "F18_份额申赎": 5.0
+      },
+      "volume_divergence": {
+        "divergence_type": "bullish",
+        "strength": 10,
+        "description": "看涨背离: 价格创新低(-7.3%)但量增104%",
+        "vol_change": 2.04,
+        "price_action": "新低量增"
+      },
+      "premium_multiplier": 0.94,
+      "premium_warning": "🚨 历史分位100%（中枢-1.9%），溢价处自身极高位",
+      "is_watchlist": true,
+      "is_holding": false,
+      "premium_info": {
+        "premium_pct": 0.04,
+        "nav": 1.4614,
+        "nav_date": "20261214",
+        "data_source": "iopv",
+        "is_qdii": true,
+        "history": {
+          "has_history": true,
+          "series": [
+            {
+              "date": "2026-09-11",
+              "premium": -3.28
+            },
+            {
+              "date": "2026-09-14",
+              "premium": -2.67
+            },
+            {
+              "date": "2026-09-15",
+              "premium": -2.75
+            },
+            {
+              "date": "2026-09-16",
+              "premium": -2.7
+            },
+            {
+              "date": "2026-09-17",
+              "premium": -2.93
+            },
+            {
+              "date": "2026-09-18",
+              "premium": -2.33
+            },
+            {
+              "date": "2026-09-21",
+              "premium": -2.58
+            },
+            {
+              "date": "2026-09-22",
+              "premium": -2.63
+            },
+            {
+              "date": "2026-09-23",
+              "premium": -2.23
+            },
+            {
+              "date": "2026-09-24",
+              "premium": -2.52
+            },
+            {
+              "date": "2026-09-28",
+              "premium": -2.23
+            },
+            {
+              "date": "2026-09-29",
+              "premium": -2.29
+            },
+            {
+              "date": "2026-09-30",
+              "premium": -2.38
+            },
+            {
+              "date": "2026-10-08",
+              "premium": -2.23
+            },
+            {
+              "date": "2026-10-09",
+              "premium": -2.58
+            },
+            {
+              "date": "2026-10-12",
+              "premium": -2.37
+            },
+            {
+              "date": "2026-10-13",
+              "premium": -2.58
+            },
+            {
+              "date": "2026-10-14",
+              "premium": -2.27
+            },
+            {
+              "date": "2026-10-15",
+              "premium": -2.81
+            },
+            {
+              "date": "2026-10-16",
+              "premium": -2.23
+            },
+            {
+              "date": "2026-10-19",
+              "premium": -1.19
+            },
+            {
+              "date": "2026-10-20",
+              "premium": -1.61
+            },
+            {
+              "date": "2026-10-21",
+              "premium": -1.72
+            },
+            {
+              "date": "2026-10-22",
+              "premium": -1.81
+            },
+            {
+              "date": "2026-10-23",
+              "premium": -1.59
+            },
+            {
+              "date": "2026-10-26",
+              "premium": -1.84
+            },
+            {
+              "date": "2026-10-27",
+              "premium": -1.99
+            },
+            {
+              "date": "2026-10-28",
+              "premium": -2.24
+            },
+            {
+              "date": "2026-10-29",
+              "premium": -1.93
+            },
+            {
+              "date": "2026-10-30",
+              "premium": -2.54
+            },
+            {
+              "date": "2026-11-02",
+              "premium": -2.48
+            },
+            {
+              "date": "2026-11-03",
+              "premium": -2.6
+            },
+            {
+              "date": "2026-11-04",
+              "premium": -2.43
+            },
+            {
+              "date": "2026-11-05",
+              "premium": -2.23
+            },
+            {
+              "date": "2026-11-06",
+              "premium": -1.95
+            },
+            {
+              "date": "2026-11-09",
+              "premium": -1.79
+            },
+            {
+              "date": "2026-11-10",
+              "premium": -2.04
+            },
+            {
+              "date": "2026-11-11",
+              "premium": -1.66
+            },
+            {
+              "date": "2026-11-12",
+              "premium": -1.88
+            },
+            {
+              "date": "2026-11-13",
+              "premium": -1.56
+            },
+            {
+              "date": "2026-11-16",
+              "premium": -1.45
+            },
+            {
+              "date": "2026-11-17",
+              "premium": -1.16
+            },
+            {
+              "date": "2026-11-18",
+              "premium": -1.15
+            },
+            {
+              "date": "2026-11-19",
+              "premium": -1.58
+            },
+            {
+              "date": "2026-11-20",
+              "premium": -1.42
+            },
+            {
+              "date": "2026-11-23",
+              "premium": -1.12
+            },
+            {
+              "date": "2026-11-24",
+              "premium": -0.89
+            },
+            {
+              "date": "2026-11-25",
+              "premium": -1.12
+            },
+            {
+              "date": "2026-11-26",
+              "premium": -1.05
+            },
+            {
+              "date": "2026-11-27",
+              "premium": -1.21
+            },
+            {
+              "date": "2026-11-30",
+              "premium": -1.5
+            },
+            {
+              "date": "2026-12-01",
+              "premium": -1.49
+            },
+            {
+              "date": "2026-12-02",
+              "premium": -1.3
+            },
+            {
+              "date": "2026-12-03",
+              "premium": -1.13
+            },
+            {
+              "date": "2026-12-04",
+              "premium": -0.92
+            },
+            {
+              "date": "2026-12-07",
+              "premium": -1.08
+            },
+            {
+              "date": "2026-12-08",
+              "premium": -1.07
+            },
+            {
+              "date": "2026-12-09",
+              "premium": -1.34
+            },
+            {
+              "date": "2026-12-10",
+              "premium": -0.66
+            },
+            {
+              "date": "2026-12-11",
+              "premium": -0.98
+            }
+          ],
+          "current": 0.04,
+          "current_source": "iopv",
+          "median": -1.9,
+          "mean": -1.89,
+          "max": -0.66,
+          "percentile": 100.0,
+          "trend_10d": -1.15,
+          "trend_60d": -1.89,
+          "trend_gap": 0.74,
+          "n": 60
+        }
+      },
+      "dca_guidance": {
+        "action": "按你原定计划分批定投；不因单日评分追涨杀跌",
+        "reasons": [
+          "没有触发明显溢价或短期过热条件；该规则不预测涨跌"
+        ],
+        "long_term_fit": "未评级：缺基金费率、跟踪误差、规模及指数成分数据",
+        "score_note": "技术面相对评分，不是未来收益概率，也不代表长期质量",
+        "data_confidence": "中（行情完整；技术时机规则未做收益概率校准）",
+        "budget_context": "参考月投入约1000元（金额可变）；按系统当前最低佣金5元/笔和滑点假设，整月一笔成本约5.1元（0.51%），拆四笔约20.1元（2.01%）。这是系统费率假设，先按你的券商实际费率核对。"
+      }
+    },
+    {
+      "code": "511010",
+      "name": "国债ETF国泰",
+      "score": 65,
+      "technical_score": 65,
+      "cross_sectional_adj": -0.3,
+      "blended_technical": 65,
+      "max_score": 100,
+      "grade": "B_买入",
+      "price": 142.04,
+      "indicators": {
+        "rsi": 82.6,
+        "volatility_pct": 0.8,
+        "sharpe": -0.21,
+        "sortino": -0.23,
+        "max_dd_pct": 0.7,
+        "consecutive_up": 6,
+        "consecutive_down": 0,
+        "ma_alignment": 3,
+        "bb_position": 109.9,
+        "atr_pct": 0.05,
+        "vol_ratio_5d": 0.85,
+        "macd_dif": 0.1737,
+        "macd_hist": 0.0756
+      },
+      "returns": {
+        "r5d": 0.3,
+        "r10d": 0.4,
+        "r20d": 0.6,
+        "r60d": 1.1,
+        "r120d": 1.5
+      },
+      "vs_ma": {
+        "pct_ma5": 0.1,
+        "pct_ma10": 0.2,
+        "pct_ma20": 0.3,
+        "pct_ma60": 0.6
+      },
+      "factors": {
+        "F1_趋势强度": 7.5,
+        "F2_动量": 8.0,
+        "F3_反转": 3.9,
+        "F4_RSI": 0.8,
+        "F5_均线偏离": 5.9,
+        "F6_低波动": 3.0,
+        "F7_成交量": 6.0,
+        "F8_回调": 1.0,
+        "F9_Sortino": 3.3,
+        "F10_MaxDD": 6.0,
+        "F11_布林带": 0.5,
+        "F12_多周期": 4.9,
+        "F13_均线排列": 3,
+        "F14_长期": 3.1,
+        "F15_夏普": 3.4,
+        "F16_量价关系": 5.0,
+        "F17_换手率分位": 3.0,
+        "F18_份额申赎": 5.0
+      },
+      "volume_divergence": {
+        "divergence_type": null,
+        "strength": 0,
+        "description": ""
+      },
+      "premium_multiplier": 1.0,
+      "premium_warning": null,
+      "is_watchlist": true,
+      "is_holding": true,
+      "premium_info": {
+        "premium_pct": 0.08,
+        "nav": 141.926,
+        "nav_date": "2026-12-11",
+        "data_source": "official_nav",
+        "is_qdii": false
+      },
+      "dca_guidance": {
+        "action": "基础定投可照常；暂不追涨或额外加码",
+        "reasons": [
+          "RSI 83偏热"
+        ],
+        "long_term_fit": "未评级：缺基金费率、跟踪误差、规模及指数成分数据",
+        "score_note": "技术面相对评分，不是未来收益概率，也不代表长期质量",
+        "data_confidence": "中（行情完整；技术时机规则未做收益概率校准）",
+        "budget_context": "参考月投入约1000元（金额可变）；按系统当前最低佣金5元/笔和滑点假设，整月一笔成本约5.1元（0.51%），拆四笔约20.1元（2.01%）。这是系统费率假设，先按你的券商实际费率核对。"
+      }
+    },
+    {
+      "code": "159659",
+      "name": "纳斯达克100ETF招商",
+      "score": 30,
+      "technical_score": 64,
+      "cross_sectional_adj": 4.7,
+      "blended_technical": 69,
+      "max_score": 100,
+      "grade": "E_回避",
+      "price": 2.238,
+      "indicators": {
+        "rsi": 47.6,
+        "volatility_pct": 30.6,
+        "sharpe": 0.75,
+        "sortino": 1.22,
+        "max_dd_pct": 15.8,
+        "consecutive_up": 1,
+        "consecutive_down": 0,
+        "ma_alignment": 1,
+        "bb_position": 34.8,
+        "atr_pct": 1.46,
+        "vol_ratio_5d": 0.9,
+        "macd_dif": -0.0241,
+        "macd_hist": -0.0029
+      },
+      "returns": {
+        "r5d": -1.0,
+        "r10d": -3.2,
+        "r20d": -3.5,
+        "r60d": -4.0,
+        "r120d": -6.2
+      },
+      "vs_ma": {
+        "pct_ma5": -0.4,
+        "pct_ma10": -1.5,
+        "pct_ma20": -1.2,
+        "pct_ma60": -4.8
+      },
+      "factors": {
+        "F1_趋势强度": 0.5,
+        "F2_动量": 6.3,
+        "F3_反转": 4.5,
+        "F4_RSI": 8.0,
+        "F5_均线偏离": 6.0,
+        "F6_低波动": 5.9,
+        "F7_成交量": 6.0,
+        "F8_回调": 4.0,
+        "F9_Sortino": 5.6,
+        "F10_MaxDD": 4.3,
+        "F11_布林带": 5.0,
+        "F12_多周期": 1.0,
+        "F13_均线排列": 1,
+        "F14_长期": 2.4,
+        "F15_夏普": 4.9,
+        "F16_量价关系": 1.5,
+        "F17_换手率分位": 3.0,
+        "F18_份额申赎": 5.0
+      },
+      "volume_divergence": {
+        "divergence_type": "bearish",
+        "strength": 10,
+        "description": "看跌背离: 价格创新高(+19.7%)但量缩16%",
+        "vol_change": 0.84,
+        "price_action": "新高量缩"
+      },
+      "premium_multiplier": 0.4278,
+      "premium_warning": "🚨 溢价17.7%极度危险！市价远超净值，面临停牌+溢价回归双重风险；⚠️ 历史分位80%（中枢14.23%），偏高；⚠️ 近10日溢价17.66%快速扩大（+3.3pp）",
+      "is_watchlist": true,
+      "is_holding": false,
+      "premium_info": {
+        "premium_pct": 17.69,
+        "nav": 1.9016,
+        "nav_date": "20261214",
+        "data_source": "iopv",
+        "is_qdii": true,
+        "history": {
+          "has_history": true,
+          "series": [
+            {
+              "date": "2026-09-10",
+              "premium": 10.42
+            },
+            {
+              "date": "2026-09-11",
+              "premium": 8.85
+            },
+            {
+              "date": "2026-09-14",
+              "premium": 9.13
+            },
+            {
+              "date": "2026-09-15",
+              "premium": 9.69
+            },
+            {
+              "date": "2026-09-16",
+              "premium": 10.06
+            },
+            {
+              "date": "2026-09-17",
+              "premium": 8.64
+            },
+            {
+              "date": "2026-09-18",
+              "premium": 9.87
+            },
+            {
+              "date": "2026-09-21",
+              "premium": 7.56
+            },
+            {
+              "date": "2026-09-22",
+              "premium": 8.95
+            },
+            {
+              "date": "2026-09-23",
+              "premium": 10.92
+            },
+            {
+              "date": "2026-09-24",
+              "premium": 9.36
+            },
+            {
+              "date": "2026-09-28",
+              "premium": 9.72
+            },
+            {
+              "date": "2026-09-29",
+              "premium": 10.0
+            },
+            {
+              "date": "2026-09-30",
+              "premium": 11.3
+            },
+            {
+              "date": "2026-10-08",
+              "premium": 11.17
+            },
+            {
+              "date": "2026-10-09",
+              "premium": 11.81
+            },
+            {
+              "date": "2026-10-12",
+              "premium": 13.8
+            },
+            {
+              "date": "2026-10-13",
+              "premium": 13.14
+            },
+            {
+              "date": "2026-10-14",
+              "premium": 16.06
+            },
+            {
+              "date": "2026-10-15",
+              "premium": 12.1
+            },
+            {
+              "date": "2026-10-16",
+              "premium": 16.96
+            },
+            {
+              "date": "2026-10-19",
+              "premium": 14.8
+            },
+            {
+              "date": "2026-10-20",
+              "premium": 13.75
+            },
+            {
+              "date": "2026-10-21",
+              "premium": 12.45
+            },
+            {
+              "date": "2026-10-22",
+              "premium": 14.07
+            },
+            {
+              "date": "2026-10-23",
+              "premium": 13.15
+            },
+            {
+              "date": "2026-10-26",
+              "premium": 11.92
+            },
+            {
+              "date": "2026-10-27",
+              "premium": 10.58
+            },
+            {
+              "date": "2026-10-28",
+              "premium": 12.96
+            },
+            {
+              "date": "2026-10-29",
+              "premium": 13.3
+            },
+            {
+              "date": "2026-10-30",
+              "premium": 14.81
+            },
+            {
+              "date": "2026-11-02",
+              "premium": 16.72
+            },
+            {
+              "date": "2026-11-03",
+              "premium": 13.37
+            },
+            {
+              "date": "2026-11-04",
+              "premium": 14.4
+            },
+            {
+              "date": "2026-11-05",
+              "premium": 21.45
+            },
+            {
+              "date": "2026-11-06",
+              "premium": 15.92
+            },
+            {
+              "date": "2026-11-09",
+              "premium": 11.85
+            },
+            {
+              "date": "2026-11-10",
+              "premium": 16.84
+            },
+            {
+              "date": "2026-11-11",
+              "premium": 15.95
+            },
+            {
+              "date": "2026-11-12",
+              "premium": 15.49
+            },
+            {
+              "date": "2026-11-13",
+              "premium": 17.59
+            },
+            {
+              "date": "2026-11-16",
+              "premium": 17.99
+            },
+            {
+              "date": "2026-11-17",
+              "premium": 17.52
+            },
+            {
+              "date": "2026-11-18",
+              "premium": 17.72
+            },
+            {
+              "date": "2026-11-19",
+              "premium": 20.96
+            },
+            {
+              "date": "2026-11-20",
+              "premium": 22.58
+            },
+            {
+              "date": "2026-11-23",
+              "premium": 13.32
+            },
+            {
+              "date": "2026-11-24",
+              "premium": 19.27
+            },
+            {
+              "date": "2026-11-25",
+              "premium": 15.88
+            },
+            {
+              "date": "2026-11-26",
+              "premium": 17.51
+            },
+            {
+              "date": "2026-11-27",
+              "premium": 18.25
+            },
+            {
+              "date": "2026-11-30",
+              "premium": 18.25
+            },
+            {
+              "date": "2026-12-01",
+              "premium": 15.81
+            },
+            {
+              "date": "2026-12-02",
+              "premium": 16.95
+            },
+            {
+              "date": "2026-12-03",
+              "premium": 16.72
+            },
+            {
+              "date": "2026-12-04",
+              "premium": 17.69
+            },
+            {
+              "date": "2026-12-07",
+              "premium": 18.24
+            },
+            {
+              "date": "2026-12-08",
+              "premium": 18.25
+            },
+            {
+              "date": "2026-12-09",
+              "premium": 16.12
+            },
+            {
+              "date": "2026-12-10",
+              "premium": 20.32
+            }
+          ],
+          "current": 17.69,
+          "current_source": "iopv",
+          "median": 14.23,
+          "mean": 14.34,
+          "max": 22.58,
+          "percentile": 80.0,
+          "trend_10d": 17.66,
+          "trend_60d": 14.34,
+          "trend_gap": 3.32,
+          "n": 60
+        }
+      },
+      "dca_guidance": {
+        "action": "本期先跳过该ETF，等溢价回落后再看",
+        "reasons": [
+          "实时/当前估值溢价17.7%，买入会先承担较高净值偏离成本"
+        ],
+        "long_term_fit": "未评级：缺基金费率、跟踪误差、规模及指数成分数据",
+        "score_note": "技术面相对评分，不是未来收益概率，也不代表长期质量",
+        "data_confidence": "中（行情完整；技术时机规则未做收益概率校准）",
+        "budget_context": "参考月投入约1000元（金额可变）；按系统当前最低佣金5元/笔和滑点假设，整月一笔成本约5.1元（0.51%），拆四笔约20.1元（2.01%）。这是系统费率假设，先按你的券商实际费率核对。"
+      }
+    },
+    {
+      "code": "512100",
+      "name": "中证1000ETF南方",
+      "score": 56,
+      "technical_score": 60,
+      "cross_sectional_adj": -3.5,
+      "blended_technical": 56,
+      "max_score": 100,
+      "grade": "C_观察",
+      "price": 2.52,
+      "indicators": {
+        "rsi": 60.6,
+        "volatility_pct": 49.4,
+        "sharpe": -0.13,
+        "sortino": -0.19,
+        "max_dd_pct": 37.5,
+        "consecutive_up": 1,
+        "consecutive_down": 0,
+        "ma_alignment": 2,
+        "bb_position": 68.9,
+        "atr_pct": 2.22,
+        "vol_ratio_5d": 0.7,
+        "macd_dif": -0.0253,
+        "macd_hist": 0.0408
+      },
+      "returns": {
+        "r5d": 3.7,
+        "r10d": -1.1,
+        "r20d": 0.5,
+        "r60d": -16.4,
+        "r120d": -28.9
+      },
+      "vs_ma": {
+        "pct_ma5": 0.4,
+        "pct_ma10": 0.4,
+        "pct_ma20": 2.9,
+        "pct_ma60": -6.2
+      },
+      "factors": {
+        "F1_趋势强度": 3.8,
+        "F2_动量": 8.0,
+        "F3_反转": 2.7,
+        "F4_RSI": 5.3,
+        "F5_均线偏离": 5.7,
+        "F6_低波动": 3.6,
+        "F7_成交量": 4.0,
+        "F8_回调": 4.0,
+        "F9_Sortino": 3.4,
+        "F10_MaxDD": 1.9,
+        "F11_布林带": 2.6,
+        "F12_多周期": 3.7,
+        "F13_均线排列": 2,
+        "F14_长期": 1.4,
+        "F15_夏普": 3.5,
+        "F16_量价关系": 8.0,
+        "F17_换手率分位": 3.0,
+        "F18_份额申赎": 5.0
+      },
+      "volume_divergence": {
+        "divergence_type": "bullish",
+        "strength": 10,
+        "description": "看涨背离: 价格创新低(-16.7%)但量增111%",
+        "vol_change": 2.11,
+        "price_action": "新低量增"
+      },
+      "premium_multiplier": 1.0,
+      "premium_warning": null,
+      "is_watchlist": true,
+      "is_holding": false,
+      "premium_info": {
+        "premium_pct": 0.71,
+        "nav": 2.5023,
+        "nav_date": "2026-12-11",
+        "data_source": "official_nav",
+        "is_qdii": false
+      },
+      "dca_guidance": {
+        "action": "按你原定计划分批定投；不因单日评分追涨杀跌",
+        "reasons": [
+          "没有触发明显溢价或短期过热条件；该规则不预测涨跌"
+        ],
+        "long_term_fit": "未评级：缺基金费率、跟踪误差、规模及指数成分数据",
+        "score_note": "技术面相对评分，不是未来收益概率，也不代表长期质量",
+        "data_confidence": "中（行情完整；技术时机规则未做收益概率校准）",
+        "budget_context": "参考月投入约1000元（金额可变）；按系统当前最低佣金5元/笔和滑点假设，整月一笔成本约5.1元（0.51%），拆四笔约20.1元（2.01%）。这是系统费率假设，先按你的券商实际费率核对。"
+      }
+    },
+    {
+      "code": "161226",
+      "name": "白银基金",
+      "score": 31,
+      "technical_score": 60,
+      "cross_sectional_adj": 0.6,
+      "blended_technical": 61,
+      "max_score": 100,
+      "grade": "E_回避",
+      "price": 1.288,
+      "indicators": {
+        "rsi": 53.1,
+        "volatility_pct": 45.2,
+        "sharpe": 0.52,
+        "sortino": 0.82,
+        "max_dd_pct": 77.0,
+        "consecutive_up": 1,
+        "consecutive_down": 0,
+        "ma_alignment": 2,
+        "bb_position": 42.4,
+        "atr_pct": 2.34,
+        "vol_ratio_5d": 0.7,
+        "macd_dif": -0.0497,
+        "macd_hist": 0.03
+      },
+      "returns": {
+        "r5d": -3.0,
+        "r10d": -1.2,
+        "r20d": -7.5,
+        "r60d": -32.7,
+        "r120d": -35.3
+      },
+      "vs_ma": {
+        "pct_ma5": -2.3,
+        "pct_ma10": -2.0,
+        "pct_ma20": -1.1,
+        "pct_ma60": -17.4
+      },
+      "factors": {
+        "F1_趋势强度": 3.8,
+        "F2_动量": 4.6,
+        "F3_反转": 5.3,
+        "F4_RSI": 7.2,
+        "F5_均线偏离": 6.0,
+        "F6_低波动": 4.0,
+        "F7_成交量": 4.0,
+        "F8_回调": 4.0,
+        "F9_Sortino": 5.0,
+        "F10_MaxDD": 1.0,
+        "F11_布林带": 4.6,
+        "F12_多周期": 1.0,
+        "F13_均线排列": 2,
+        "F14_长期": 1.2,
+        "F15_夏普": 4.4,
+        "F16_量价关系": 5.0,
+        "F17_换手率分位": 3.0,
+        "F18_份额申赎": 5.0
+      },
+      "volume_divergence": {
+        "divergence_type": null,
+        "strength": 0,
+        "description": ""
+      },
+      "premium_multiplier": 0.5004799999999998,
+      "premium_warning": "🚨 溢价8.5%极度危险！市价远超净值，面临停牌+溢价回归双重风险",
+      "is_watchlist": true,
+      "is_holding": false,
+      "premium_info": {
+        "premium_pct": 8.46,
+        "nav": 1.1875,
+        "nav_date": "2026-12-11",
+        "data_source": "official_nav",
+        "is_qdii": false
+      },
+      "dca_guidance": {
+        "action": "本期先跳过该ETF，等溢价回落后再看",
+        "reasons": [
+          "实时/当前估值溢价8.5%，买入会先承担较高净值偏离成本"
+        ],
+        "long_term_fit": "未评级：缺基金费率、跟踪误差、规模及指数成分数据",
+        "score_note": "技术面相对评分，不是未来收益概率，也不代表长期质量",
+        "data_confidence": "中（行情完整；技术时机规则未做收益概率校准）",
+        "budget_context": "参考月投入约1000元（金额可变）；按系统当前最低佣金5元/笔和滑点假设，整月一笔成本约5.1元（0.51%），拆四笔约20.1元（2.01%）。这是系统费率假设，先按你的券商实际费率核对。"
+      }
+    },
+    {
+      "code": "159529",
+      "name": "标普消费ETF景顺",
+      "score": 65,
+      "technical_score": 61,
+      "cross_sectional_adj": 3.9,
+      "blended_technical": 65,
+      "max_score": 100,
+      "grade": "B_买入",
+      "price": 1.317,
+      "indicators": {
+        "rsi": 44.7,
+        "volatility_pct": 27.7,
+        "sharpe": -0.55,
+        "sortino": -0.81,
+        "max_dd_pct": 18.5,
+        "consecutive_up": 1,
+        "consecutive_down": 0,
+        "ma_alignment": 2,
+        "bb_position": 19.2,
+        "atr_pct": 1.18,
+        "vol_ratio_5d": 0.76,
+        "macd_dif": -0.0068,
+        "macd_hist": -0.0123
+      },
+      "returns": {
+        "r5d": -4.4,
+        "r10d": -4.6,
+        "r20d": -6.5,
+        "r60d": 4.9,
+        "r120d": 2.3
+      },
+      "vs_ma": {
+        "pct_ma5": -1.0,
+        "pct_ma10": -2.5,
+        "pct_ma20": -2.4,
+        "pct_ma60": -1.4
+      },
+      "factors": {
+        "F1_趋势强度": 1.1,
+        "F2_动量": 5.0,
+        "F3_反转": 5.8,
+        "F4_RSI": 8.0,
+        "F5_均线偏离": 6.0,
+        "F6_低波动": 6.0,
+        "F7_成交量": 4.8,
+        "F8_回调": 4.0,
+        "F9_Sortino": 2.8,
+        "F10_MaxDD": 3.9,
+        "F11_布林带": 5.8,
+        "F12_多周期": 1.0,
+        "F13_均线排列": 2,
+        "F14_长期": 3.2,
+        "F15_夏普": 3.0,
+        "F16_量价关系": 5.0,
+        "F17_换手率分位": 3.0,
+        "F18_份额申赎": 5.0
+      },
+      "volume_divergence": {
+        "divergence_type": null,
+        "strength": 0,
+        "description": ""
+      },
+      "premium_multiplier": 1.0,
+      "premium_warning": null,
+      "is_watchlist": true,
+      "is_holding": false,
+      "premium_info": {
+        "premium_pct": 2.05,
+        "nav": 1.2905,
+        "nav_date": "20261214",
+        "data_source": "iopv",
+        "is_qdii": true,
+        "history": {
+          "has_history": true,
+          "series": [
+            {
+              "date": "2026-09-10",
+              "premium": 2.45
+            },
+            {
+              "date": "2026-09-11",
+              "premium": 0.91
+            },
+            {
+              "date": "2026-09-14",
+              "premium": 0.37
+            },
+            {
+              "date": "2026-09-15",
+              "premium": 1.63
+            },
+            {
+              "date": "2026-09-16",
+              "premium": 2.26
+            },
+            {
+              "date": "2026-09-17",
+              "premium": 1.54
+            },
+            {
+              "date": "2026-09-18",
+              "premium": 2.66
+            },
+            {
+              "date": "2026-09-21",
+              "premium": 2.65
+            },
+            {
+              "date": "2026-09-22",
+              "premium": 3.37
+            },
+            {
+              "date": "2026-09-23",
+              "premium": 3.99
+            },
+            {
+              "date": "2026-09-24",
+              "premium": 3.15
+            },
+            {
+              "date": "2026-09-28",
+              "premium": 3.41
+            },
+            {
+              "date": "2026-09-29",
+              "premium": 3.42
+            },
+            {
+              "date": "2026-09-30",
+              "premium": 5.0
+            },
+            {
+              "date": "2026-10-08",
+              "premium": 1.44
+            },
+            {
+              "date": "2026-10-09",
+              "premium": 3.66
+            },
+            {
+              "date": "2026-10-12",
+              "premium": 4.35
+            },
+            {
+              "date": "2026-10-13",
+              "premium": 3.5
+            },
+            {
+              "date": "2026-10-14",
+              "premium": 2.46
+            },
+            {
+              "date": "2026-10-15",
+              "premium": 4.19
+            },
+            {
+              "date": "2026-10-16",
+              "premium": 7.15
+            },
+            {
+              "date": "2026-10-19",
+              "premium": 8.87
+            },
+            {
+              "date": "2026-10-20",
+              "premium": 8.94
+            },
+            {
+              "date": "2026-10-21",
+              "premium": 6.85
+            },
+            {
+              "date": "2026-10-22",
+              "premium": 4.27
+            },
+            {
+              "date": "2026-10-23",
+              "premium": 7.48
+            },
+            {
+              "date": "2026-10-26",
+              "premium": 7.2
+            },
+            {
+              "date": "2026-10-27",
+              "premium": 6.96
+            },
+            {
+              "date": "2026-10-28",
+              "premium": 6.53
+            },
+            {
+              "date": "2026-10-29",
+              "premium": 6.81
+            },
+            {
+              "date": "2026-10-30",
+              "premium": 4.91
+            },
+            {
+              "date": "2026-11-02",
+              "premium": 1.21
+            },
+            {
+              "date": "2026-11-03",
+              "premium": 5.1
+            },
+            {
+              "date": "2026-11-04",
+              "premium": -0.57
+            },
+            {
+              "date": "2026-11-05",
+              "premium": 7.71
+            },
+            {
+              "date": "2026-11-06",
+              "premium": 3.26
+            },
+            {
+              "date": "2026-11-09",
+              "premium": 2.88
+            },
+            {
+              "date": "2026-11-10",
+              "premium": 3.68
+            },
+            {
+              "date": "2026-11-11",
+              "premium": 3.41
+            },
+            {
+              "date": "2026-11-12",
+              "premium": 4.06
+            },
+            {
+              "date": "2026-11-13",
+              "premium": 3.73
+            },
+            {
+              "date": "2026-11-16",
+              "premium": 5.52
+            },
+            {
+              "date": "2026-11-17",
+              "premium": 4.4
+            },
+            {
+              "date": "2026-11-18",
+              "premium": 2.48
+            },
+            {
+              "date": "2026-11-19",
+              "premium": 5.66
+            },
+            {
+              "date": "2026-11-20",
+              "premium": 1.81
+            },
+            {
+              "date": "2026-11-23",
+              "premium": -0.66
+            },
+            {
+              "date": "2026-11-24",
+              "premium": 0.87
+            },
+            {
+              "date": "2026-11-25",
+              "premium": 0.09
+            },
+            {
+              "date": "2026-11-26",
+              "premium": 0.38
+            },
+            {
+              "date": "2026-11-27",
+              "premium": 0.35
+            },
+            {
+              "date": "2026-11-30",
+              "premium": 2.75
+            },
+            {
+              "date": "2026-12-01",
+              "premium": 1.69
+            },
+            {
+              "date": "2026-12-02",
+              "premium": 0.98
+            },
+            {
+              "date": "2026-12-03",
+              "premium": 2.54
+            },
+            {
+              "date": "2026-12-04",
+              "premium": 1.45
+            },
+            {
+              "date": "2026-12-07",
+              "premium": 4.12
+            },
+            {
+              "date": "2026-12-08",
+              "premium": 2.32
+            },
+            {
+              "date": "2026-12-09",
+              "premium": 2.35
+            },
+            {
+              "date": "2026-12-10",
+              "premium": 3.71
+            }
+          ],
+          "current": 2.05,
+          "current_source": "iopv",
+          "median": 3.39,
+          "mean": 3.49,
+          "max": 8.94,
+          "percentile": 26.7,
+          "trend_10d": 2.23,
+          "trend_60d": 3.49,
+          "trend_gap": -1.26,
+          "n": 60
+        }
+      },
+      "dca_guidance": {
+        "action": "按你原定计划分批定投；不因单日评分追涨杀跌",
+        "reasons": [
+          "没有触发明显溢价或短期过热条件；该规则不预测涨跌"
+        ],
+        "long_term_fit": "未评级：缺基金费率、跟踪误差、规模及指数成分数据",
+        "score_note": "技术面相对评分，不是未来收益概率，也不代表长期质量",
+        "data_confidence": "中（行情完整；技术时机规则未做收益概率校准）",
+        "budget_context": "参考月投入约1000元（金额可变）；按系统当前最低佣金5元/笔和滑点假设，整月一笔成本约5.1元（0.51%），拆四笔约20.1元（2.01%）。这是系统费率假设，先按你的券商实际费率核对。"
+      }
+    },
+    {
+      "code": "511260",
+      "name": "十年国债ETF国泰",
+      "score": 66,
+      "technical_score": 65,
+      "cross_sectional_adj": 0.6,
+      "blended_technical": 66,
+      "max_score": 100,
+      "grade": "B_买入",
+      "price": 136.95,
+      "indicators": {
+        "rsi": 73.8,
+        "volatility_pct": 1.8,
+        "sharpe": 0.18,
+        "sortino": 0.17,
+        "max_dd_pct": 1.7,
+        "consecutive_up": 6,
+        "consecutive_down": 0,
+        "ma_alignment": 3,
+        "bb_position": 102.2,
+        "atr_pct": 0.1,
+        "vol_ratio_5d": 0.68,
+        "macd_dif": 0.2952,
+        "macd_hist": 0.1152
+      },
+      "returns": {
+        "r5d": 0.4,
+        "r10d": 0.7,
+        "r20d": 1.1,
+        "r60d": 1.8,
+        "r120d": 2.6
+      },
+      "vs_ma": {
+        "pct_ma5": 0.2,
+        "pct_ma10": 0.3,
+        "pct_ma20": 0.5,
+        "pct_ma60": 1.0
+      },
+      "factors": {
+        "F1_趋势强度": 8.5,
+        "F2_动量": 8.0,
+        "F3_反转": 3.9,
+        "F4_RSI": 1.8,
+        "F5_均线偏离": 5.9,
+        "F6_低波动": 3.0,
+        "F7_成交量": 3.9,
+        "F8_回调": 1.0,
+        "F9_Sortino": 3.8,
+        "F10_MaxDD": 6.0,
+        "F11_布林带": 0.5,
+        "F12_多周期": 5.2,
+        "F13_均线排列": 3,
+        "F14_长期": 3.3,
+        "F15_夏普": 3.9,
+        "F16_量价关系": 3.6,
+        "F17_换手率分位": 3.0,
+        "F18_份额申赎": 5.0
+      },
+      "volume_divergence": {
+        "divergence_type": "bearish",
+        "strength": 4,
+        "description": "看跌背离: 价格创新高(+3.4%)但量缩24%",
+        "vol_change": 0.76,
+        "price_action": "新高量缩"
+      },
+      "premium_multiplier": 1.0,
+      "premium_warning": null,
+      "is_watchlist": true,
+      "is_holding": true,
+      "premium_info": {
+        "premium_pct": 0.1,
+        "nav": 136.814,
+        "nav_date": "2026-12-11",
+        "data_source": "official_nav",
+        "is_qdii": false
+      },
+      "dca_guidance": {
+        "action": "基础定投可照常；暂不追涨或额外加码",
+        "reasons": [
+          "RSI 74偏热"
+        ],
+        "long_term_fit": "未评级：缺基金费率、跟踪误差、规模及指数成分数据",
+        "score_note": "技术面相对评分，不是未来收益概率，也不代表长期质量",
+        "data_confidence": "中（行情完整；技术时机规则未做收益概率校准）",
+        "budget_context": "参考月投入约1000元（金额可变）；按系统当前最低佣金5元/笔和滑点假设，整月一笔成本约5.1元（0.51%），拆四笔约20.1元（2.01%）。这是系统费率假设，先按你的券商实际费率核对。"
+      }
+    },
+    {
+      "code": "513500",
+      "name": "标普500ETF",
+      "score": 29,
+      "technical_score": 65,
+      "cross_sectional_adj": 4.0,
+      "blended_technical": 69,
+      "max_score": 100,
+      "grade": "E_回避",
+      "price": 2.54,
+      "indicators": {
+        "rsi": 52.0,
+        "volatility_pct": 22.3,
+        "sharpe": 0.6,
+        "sortino": 0.82,
+        "max_dd_pct": 13.6,
+        "consecutive_up": 1,
+        "consecutive_down": 0,
+        "ma_alignment": 1,
+        "bb_position": 52.0,
+        "atr_pct": 0.86,
+        "vol_ratio_5d": 0.67,
+        "macd_dif": -0.0177,
+        "macd_hist": 0.0081
+      },
+      "returns": {
+        "r5d": 0.2,
+        "r10d": -0.7,
+        "r20d": -2.4,
+        "r60d": -4.5,
+        "r120d": -0.9
+      },
+      "vs_ma": {
+        "pct_ma5": -0.1,
+        "pct_ma10": -0.4,
+        "pct_ma20": 0.1,
+        "pct_ma60": -3.2
+      },
+      "factors": {
+        "F1_趋势强度": 3.0,
+        "F2_动量": 6.8,
+        "F3_反转": 3.9,
+        "F4_RSI": 7.5,
+        "F5_均线偏离": 6.0,
+        "F6_低波动": 6.0,
+        "F7_成交量": 3.9,
+        "F8_回调": 4.0,
+        "F9_Sortino": 5.0,
+        "F10_MaxDD": 4.5,
+        "F11_布林带": 4.1,
+        "F12_多周期": 1.0,
+        "F13_均线排列": 1,
+        "F14_长期": 2.9,
+        "F15_夏普": 4.6,
+        "F16_量价关系": 5.0,
+        "F17_换手率分位": 3.0,
+        "F18_份额申赎": 5.0
+      },
+      "volume_divergence": {
+        "divergence_type": null,
+        "strength": 0,
+        "description": ""
+      },
+      "premium_multiplier": 0.423,
+      "premium_warning": "🚨 溢价13.5%极度危险！市价远超净值，面临停牌+溢价回归双重风险；🚨 历史分位98%（中枢9.87%），溢价处自身极高位",
+      "is_watchlist": true,
+      "is_holding": false,
+      "premium_info": {
+        "premium_pct": 13.47,
+        "nav": 2.2411,
+        "nav_date": "20261214",
+        "data_source": "iopv",
+        "is_qdii": true,
+        "history": {
+          "has_history": true,
+          "series": [
+            {
+              "date": "2026-09-11",
+              "premium": 8.43
+            },
+            {
+              "date": "2026-09-14",
+              "premium": 8.82
+            },
+            {
+              "date": "2026-09-15",
+              "premium": 8.69
+            },
+            {
+              "date": "2026-09-16",
+              "premium": 10.08
+            },
+            {
+              "date": "2026-09-17",
+              "premium": 8.82
+            },
+            {
+              "date": "2026-09-18",
+              "premium": 9.84
+            },
+            {
+              "date": "2026-09-21",
+              "premium": 8.4
+            },
+            {
+              "date": "2026-09-22",
+              "premium": 10.01
+            },
+            {
+              "date": "2026-09-23",
+              "premium": 10.68
+            },
+            {
+              "date": "2026-09-24",
+              "premium": 9.08
+            },
+            {
+              "date": "2026-09-28",
+              "premium": 9.52
+            },
+            {
+              "date": "2026-09-29",
+              "premium": 9.94
+            },
+            {
+              "date": "2026-09-30",
+              "premium": 10.21
+            },
+            {
+              "date": "2026-10-08",
+              "premium": 9.16
+            },
+            {
+              "date": "2026-10-09",
+              "premium": 9.49
+            },
+            {
+              "date": "2026-10-12",
+              "premium": 9.95
+            },
+            {
+              "date": "2026-10-13",
+              "premium": 10.75
+            },
+            {
+              "date": "2026-10-14",
+              "premium": 11.53
+            },
+            {
+              "date": "2026-10-15",
+              "premium": 7.88
+            },
+            {
+              "date": "2026-10-16",
+              "premium": 9.98
+            },
+            {
+              "date": "2026-10-19",
+              "premium": 9.47
+            },
+            {
+              "date": "2026-10-20",
+              "premium": 8.04
+            },
+            {
+              "date": "2026-10-21",
+              "premium": 7.71
+            },
+            {
+              "date": "2026-10-22",
+              "premium": 8.15
+            },
+            {
+              "date": "2026-10-23",
+              "premium": 7.54
+            },
+            {
+              "date": "2026-10-26",
+              "premium": 6.77
+            },
+            {
+              "date": "2026-10-27",
+              "premium": 8.59
+            },
+            {
+              "date": "2026-10-28",
+              "premium": 9.85
+            },
+            {
+              "date": "2026-10-29",
+              "premium": 9.67
+            },
+            {
+              "date": "2026-10-30",
+              "premium": 10.43
+            },
+            {
+              "date": "2026-11-02",
+              "premium": 10.87
+            },
+            {
+              "date": "2026-11-03",
+              "premium": 7.72
+            },
+            {
+              "date": "2026-11-04",
+              "premium": 7.02
+            },
+            {
+              "date": "2026-11-05",
+              "premium": 13.26
+            },
+            {
+              "date": "2026-11-06",
+              "premium": 10.44
+            },
+            {
+              "date": "2026-11-09",
+              "premium": 8.56
+            },
+            {
+              "date": "2026-11-10",
+              "premium": 11.04
+            },
+            {
+              "date": "2026-11-11",
+              "premium": 9.98
+            },
+            {
+              "date": "2026-11-12",
+              "premium": 9.84
+            },
+            {
+              "date": "2026-11-13",
+              "premium": 10.9
+            },
+            {
+              "date": "2026-11-16",
+              "premium": 10.53
+            },
+            {
+              "date": "2026-11-17",
+              "premium": 10.42
+            },
+            {
+              "date": "2026-11-18",
+              "premium": 10.43
+            },
+            {
+              "date": "2026-11-19",
+              "premium": 12.81
+            },
+            {
+              "date": "2026-11-20",
+              "premium": 12.77
+            },
+            {
+              "date": "2026-11-23",
+              "premium": 6.86
+            },
+            {
+              "date": "2026-11-24",
+              "premium": 10.62
+            },
+            {
+              "date": "2026-11-25",
+              "premium": 8.67
+            },
+            {
+              "date": "2026-11-26",
+              "premium": 9.23
+            },
+            {
+              "date": "2026-11-27",
+              "premium": 9.88
+            },
+            {
+              "date": "2026-11-30",
+              "premium": 9.81
+            },
+            {
+              "date": "2026-12-01",
+              "premium": 8.33
+            },
+            {
+              "date": "2026-12-02",
+              "premium": 9.3
+            },
+            {
+              "date": "2026-12-03",
+              "premium": 10.26
+            },
+            {
+              "date": "2026-12-04",
+              "premium": 10.66
+            },
+            {
+              "date": "2026-12-07",
+              "premium": 10.67
+            },
+            {
+              "date": "2026-12-08",
+              "premium": 11.03
+            },
+            {
+              "date": "2026-12-09",
+              "premium": 10.59
+            },
+            {
+              "date": "2026-12-10",
+              "premium": 13.98
+            },
+            {
+              "date": "2026-12-11",
+              "premium": 12.79
+            }
+          ],
+          "current": 13.47,
+          "current_source": "iopv",
+          "median": 9.87,
+          "mean": 9.78,
+          "max": 13.98,
+          "percentile": 98.3,
+          "trend_10d": 10.74,
+          "trend_60d": 9.78,
+          "trend_gap": 0.96,
+          "n": 60
+        }
+      },
+      "dca_guidance": {
+        "action": "本期先跳过该ETF，等溢价回落后再看",
+        "reasons": [
+          "实时/当前估值溢价13.5%，买入会先承担较高净值偏离成本",
+          "当前溢价处历史98%分位"
+        ],
+        "long_term_fit": "未评级：缺基金费率、跟踪误差、规模及指数成分数据",
+        "score_note": "技术面相对评分，不是未来收益概率，也不代表长期质量",
+        "data_confidence": "中（行情完整；技术时机规则未做收益概率校准）",
+        "budget_context": "参考月投入约1000元（金额可变）；按系统当前最低佣金5元/笔和滑点假设，整月一笔成本约5.1元（0.51%），拆四笔约20.1元（2.01%）。这是系统费率假设，先按你的券商实际费率核对。"
+      }
+    },
+    {
+      "code": "512890",
+      "name": "红利低波ETF华泰柏瑞",
+      "score": 78,
+      "technical_score": 73,
+      "cross_sectional_adj": 5.0,
+      "blended_technical": 78,
+      "max_score": 100,
+      "grade": "A_强烈买入",
+      "price": 1.25,
+      "indicators": {
+        "rsi": 46.4,
+        "volatility_pct": 8.0,
+        "sharpe": 0.13,
+        "sortino": 0.2,
+        "max_dd_pct": 14.2,
+        "consecutive_up": 1,
+        "consecutive_down": 0,
+        "ma_alignment": 2,
+        "bb_position": 46.0,
+        "atr_pct": 0.39,
+        "vol_ratio_5d": 0.93,
+        "macd_dif": 0.0024,
+        "macd_hist": -0.0032
+      },
+      "returns": {
+        "r5d": 0.1,
+        "r10d": 0.7,
+        "r20d": -1.0,
+        "r60d": 3.9,
+        "r120d": 12.1
+      },
+      "vs_ma": {
+        "pct_ma5": 0.4,
+        "pct_ma10": 0.4,
+        "pct_ma20": -0.1,
+        "pct_ma60": 1.8
+      },
+      "factors": {
+        "F1_趋势强度": 6.3,
+        "F2_动量": 7.5,
+        "F3_反转": 4.0,
+        "F4_RSI": 8.0,
+        "F5_均线偏离": 5.8,
+        "F6_低波动": 5.0,
+        "F7_成交量": 6.0,
+        "F8_回调": 4.0,
+        "F9_Sortino": 3.9,
+        "F10_MaxDD": 4.5,
+        "F11_布林带": 4.4,
+        "F12_多周期": 2.8,
+        "F13_均线排列": 2,
+        "F14_长期": 4.0,
+        "F15_夏普": 3.8,
+        "F16_量价关系": 6.8,
+        "F17_换手率分位": 3.0,
+        "F18_份额申赎": 5.0
+      },
+      "volume_divergence": {
+        "divergence_type": "bullish",
+        "strength": 5,
+        "description": "看涨背离: 价格创新低(-6.3%)但量增22%",
+        "vol_change": 1.22,
+        "price_action": "新低量增"
+      },
+      "premium_multiplier": 1.0,
+      "premium_warning": null,
+      "is_watchlist": true,
+      "is_holding": true,
+      "premium_info": {
+        "premium_pct": 0.68,
+        "nav": 1.2415,
+        "nav_date": "2026-12-11",
+        "data_source": "official_nav",
+        "is_qdii": false
+      },
+      "dca_guidance": {
+        "action": "按你原定计划分批定投；不因单日评分追涨杀跌",
+        "reasons": [
+          "没有触发明显溢价或短期过热条件；该规则不预测涨跌"
+        ],
+        "long_term_fit": "未评级：缺基金费率、跟踪误差、规模及指数成分数据",
+        "score_note": "技术面相对评分，不是未来收益概率，也不代表长期质量",
+        "data_confidence": "中（行情完整；技术时机规则未做收益概率校准）",
+        "budget_context": "参考月投入约1000元（金额可变）；按系统当前最低佣金5元/笔和滑点假设，整月一笔成本约5.1元（0.51%），拆四笔约20.1元（2.01%）。这是系统费率假设，先按你的券商实际费率核对。"
+      }
+    },
+    {
+      "code": "518880",
+      "name": "黄金ETF华安",
+      "score": 62,
+      "technical_score": 62,
+      "cross_sectional_adj": 0.1,
+      "blended_technical": 62,
+      "max_score": 100,
+      "grade": "C_观察",
+      "price": 7.57,
+      "indicators": {
+        "rsi": 55.8,
+        "volatility_pct": 30.5,
+        "sharpe": 0.1,
+        "sortino": 0.12,
+        "max_dd_pct": 39.8,
+        "consecutive_up": 1,
+        "consecutive_down": 0,
+        "ma_alignment": 2,
+        "bb_position": 59.2,
+        "atr_pct": 1.47,
+        "vol_ratio_5d": 0.95,
+        "macd_dif": -0.1178,
+        "macd_hist": 0.1032
+      },
+      "returns": {
+        "r5d": -1.2,
+        "r10d": 1.7,
+        "r20d": -3.6,
+        "r60d": -15.4,
+        "r120d": -15.0
+      },
+      "vs_ma": {
+        "pct_ma5": -0.7,
+        "pct_ma10": 0.3,
+        "pct_ma20": 0.9,
+        "pct_ma60": -7.0
+      },
+      "factors": {
+        "F1_趋势强度": 3.8,
+        "F2_动量": 6.2,
+        "F3_反转": 4.6,
+        "F4_RSI": 6.6,
+        "F5_均线偏离": 6.0,
+        "F6_低波动": 5.9,
+        "F7_成交量": 6.0,
+        "F8_回调": 4.0,
+        "F9_Sortino": 3.8,
+        "F10_MaxDD": 1.8,
+        "F11_布林带": 3.6,
+        "F12_多周期": 1.0,
+        "F13_均线排列": 2,
+        "F14_长期": 1.8,
+        "F15_夏普": 3.7,
+        "F16_量价关系": 5.0,
+        "F17_换手率分位": 3.0,
+        "F18_份额申赎": 5.0
+      },
+      "volume_divergence": {
+        "divergence_type": null,
+        "strength": 0,
+        "description": ""
+      },
+      "premium_multiplier": 1.0,
+      "premium_warning": null,
+      "is_watchlist": true,
+      "is_holding": false,
+      "premium_info": {
+        "premium_pct": 0.9,
+        "nav": 7.5026,
+        "nav_date": "2026-12-11",
+        "data_source": "official_nav",
+        "is_qdii": false
+      },
+      "dca_guidance": {
+        "action": "按你原定计划分批定投；不因单日评分追涨杀跌",
+        "reasons": [
+          "没有触发明显溢价或短期过热条件；该规则不预测涨跌"
+        ],
+        "long_term_fit": "未评级：缺基金费率、跟踪误差、规模及指数成分数据",
+        "score_note": "技术面相对评分，不是未来收益概率，也不代表长期质量",
+        "data_confidence": "中（行情完整；技术时机规则未做收益概率校准）",
+        "budget_context": "参考月投入约1000元（金额可变）；按系统当前最低佣金5元/笔和滑点假设，整月一笔成本约5.1元（0.51%），拆四笔约20.1元（2.01%）。这是系统费率假设，先按你的券商实际费率核对。"
+      }
+    },
+    {
+      "code": "563360",
+      "name": "A500ETF华泰柏瑞",
+      "score": 61,
+      "technical_score": 62,
+      "cross_sectional_adj": -0.7,
+      "blended_technical": 61,
+      "max_score": 100,
+      "grade": "C_观察",
+      "price": 1.091,
+      "indicators": {
+        "rsi": 56.8,
+        "volatility_pct": 24.7,
+        "sharpe": -0.04,
+        "sortino": -0.07,
+        "max_dd_pct": 27.0,
+        "consecutive_up": 1,
+        "consecutive_down": 0,
+        "ma_alignment": 1,
+        "bb_position": 56.3,
+        "atr_pct": 1.15,
+        "vol_ratio_5d": 0.99,
+        "macd_dif": -0.0064,
+        "macd_hist": 0.0064
+      },
+      "returns": {
+        "r5d": 0.7,
+        "r10d": -2.6,
+        "r20d": 1.0,
+        "r60d": -13.0,
+        "r120d": -21.9
+      },
+      "vs_ma": {
+        "pct_ma5": -0.2,
+        "pct_ma10": -0.5,
+        "pct_ma20": 0.5,
+        "pct_ma60": -4.1
+      },
+      "factors": {
+        "F1_趋势强度": 3.2,
+        "F2_动量": 8.0,
+        "F3_反转": 3.8,
+        "F4_RSI": 6.3,
+        "F5_均线偏离": 6.0,
+        "F6_低波动": 6.0,
+        "F7_成交量": 6.0,
+        "F8_回调": 4.0,
+        "F9_Sortino": 3.5,
+        "F10_MaxDD": 2.8,
+        "F11_布林带": 3.9,
+        "F12_多周期": 3.5,
+        "F13_均线排列": 1,
+        "F14_长期": 1.6,
+        "F15_夏普": 3.6,
+        "F16_量价关系": 2.6,
+        "F17_换手率分位": 3.0,
+        "F18_份额申赎": 5.0
+      },
+      "volume_divergence": {
+        "divergence_type": "bearish",
+        "strength": 7,
+        "description": "看跌背离: 价格创新高(+7.0%)但量缩33%",
+        "vol_change": 0.67,
+        "price_action": "新高量缩"
+      },
+      "premium_multiplier": 1.0,
+      "premium_warning": null,
+      "is_watchlist": true,
+      "is_holding": false,
+      "premium_info": {
+        "premium_pct": 0.18,
+        "nav": 1.089,
+        "nav_date": "2026-12-11",
+        "data_source": "official_nav",
+        "is_qdii": false
+      },
+      "dca_guidance": {
+        "action": "按你原定计划分批定投；不因单日评分追涨杀跌",
+        "reasons": [
+          "没有触发明显溢价或短期过热条件；该规则不预测涨跌"
+        ],
+        "long_term_fit": "未评级：缺基金费率、跟踪误差、规模及指数成分数据",
+        "score_note": "技术面相对评分，不是未来收益概率，也不代表长期质量",
+        "data_confidence": "中（行情完整；技术时机规则未做收益概率校准）",
+        "budget_context": "参考月投入约1000元（金额可变）；按系统当前最低佣金5元/笔和滑点假设，整月一笔成本约5.1元（0.51%），拆四笔约20.1元（2.01%）。这是系统费率假设，先按你的券商实际费率核对。"
+      }
+    },
+    {
+      "code": "513520",
+      "name": "日经ETF",
+      "score": 64,
+      "technical_score": 64,
+      "cross_sectional_adj": 3.1,
+      "blended_technical": 67,
+      "max_score": 100,
+      "grade": "C_观察",
+      "price": 1.966,
+      "indicators": {
+        "rsi": 46.2,
+        "volatility_pct": 35.4,
+        "sharpe": 0.67,
+        "sortino": 1.06,
+        "max_dd_pct": 26.2,
+        "consecutive_up": 1,
+        "consecutive_down": 0,
+        "ma_alignment": 1,
+        "bb_position": 33.3,
+        "atr_pct": 1.64,
+        "vol_ratio_5d": 0.69,
+        "macd_dif": -0.0339,
+        "macd_hist": 0.0068
+      },
+      "returns": {
+        "r5d": -1.6,
+        "r10d": -3.7,
+        "r20d": -3.8,
+        "r60d": -13.1,
+        "r120d": -22.2
+      },
+      "vs_ma": {
+        "pct_ma5": -0.9,
+        "pct_ma10": -2.0,
+        "pct_ma20": -1.4,
+        "pct_ma60": -8.3
+      },
+      "factors": {
+        "F1_趋势强度": 3.0,
+        "F2_动量": 6.2,
+        "F3_反转": 4.8,
+        "F4_RSI": 8.0,
+        "F5_均线偏离": 6.0,
+        "F6_低波动": 5.3,
+        "F7_成交量": 4.0,
+        "F8_回调": 4.0,
+        "F9_Sortino": 5.4,
+        "F10_MaxDD": 2.9,
+        "F11_布林带": 5.1,
+        "F12_多周期": 1.0,
+        "F13_均线排列": 1,
+        "F14_长期": 1.6,
+        "F15_夏普": 4.7,
+        "F16_量价关系": 5.0,
+        "F17_换手率分位": 3.0,
+        "F18_份额申赎": 5.0
+      },
+      "volume_divergence": {
+        "divergence_type": null,
+        "strength": 0,
+        "description": ""
+      },
+      "premium_multiplier": 0.9559,
+      "premium_warning": "⚡ 溢价3.1%，略高于安全线，关注溢价收敛趋势",
+      "is_watchlist": true,
+      "is_holding": false,
+      "premium_info": {
+        "premium_pct": 3.13,
+        "nav": 1.9063,
+        "nav_date": "20261214",
+        "data_source": "iopv",
+        "is_qdii": true,
+        "history": {
+          "has_history": true,
+          "series": [
+            {
+              "date": "2026-09-11",
+              "premium": 3.89
+            },
+            {
+              "date": "2026-09-14",
+              "premium": 3.25
+            },
+            {
+              "date": "2026-09-15",
+              "premium": 3.35
+            },
+            {
+              "date": "2026-09-16",
+              "premium": 4.19
+            },
+            {
+              "date": "2026-09-17",
+              "premium": 3.92
+            },
+            {
+              "date": "2026-09-18",
+              "premium": 4.54
+            },
+            {
+              "date": "2026-09-21",
+              "premium": 4.76
+            },
+            {
+              "date": "2026-09-22",
+              "premium": 6.6
+            },
+            {
+              "date": "2026-09-23",
+              "premium": 8.19
+            },
+            {
+              "date": "2026-09-24",
+              "premium": 4.38
+            },
+            {
+              "date": "2026-09-28",
+              "premium": 3.8
+            },
+            {
+              "date": "2026-09-29",
+              "premium": 4.05
+            },
+            {
+              "date": "2026-09-30",
+              "premium": 4.71
+            },
+            {
+              "date": "2026-10-08",
+              "premium": 4.3
+            },
+            {
+              "date": "2026-10-09",
+              "premium": 4.24
+            },
+            {
+              "date": "2026-10-12",
+              "premium": 4.13
+            },
+            {
+              "date": "2026-10-13",
+              "premium": 3.86
+            },
+            {
+              "date": "2026-10-14",
+              "premium": 4.13
+            },
+            {
+              "date": "2026-10-15",
+              "premium": 3.93
+            },
+            {
+              "date": "2026-10-16",
+              "premium": 3.79
+            },
+            {
+              "date": "2026-10-19",
+              "premium": 4.41
+            },
+            {
+              "date": "2026-10-20",
+              "premium": 4.32
+            },
+            {
+              "date": "2026-10-21",
+              "premium": 3.92
+            },
+            {
+              "date": "2026-10-22",
+              "premium": 3.77
+            },
+            {
+              "date": "2026-10-23",
+              "premium": 3.98
+            },
+            {
+              "date": "2026-10-26",
+              "premium": 3.84
+            },
+            {
+              "date": "2026-10-27",
+              "premium": 3.64
+            },
+            {
+              "date": "2026-10-28",
+              "premium": 4.63
+            },
+            {
+              "date": "2026-10-29",
+              "premium": 3.8
+            },
+            {
+              "date": "2026-10-30",
+              "premium": 3.97
+            },
+            {
+              "date": "2026-11-02",
+              "premium": 4.27
+            },
+            {
+              "date": "2026-11-03",
+              "premium": 2.26
+            },
+            {
+              "date": "2026-11-04",
+              "premium": 4.29
+            },
+            {
+              "date": "2026-11-05",
+              "premium": 4.48
+            },
+            {
+              "date": "2026-11-06",
+              "premium": 4.77
+            },
+            {
+              "date": "2026-11-09",
+              "premium": 4.21
+            },
+            {
+              "date": "2026-11-10",
+              "premium": 3.96
+            },
+            {
+              "date": "2026-11-11",
+              "premium": 4.25
+            },
+            {
+              "date": "2026-11-12",
+              "premium": 3.87
+            },
+            {
+              "date": "2026-11-13",
+              "premium": 4.35
+            },
+            {
+              "date": "2026-11-16",
+              "premium": 3.97
+            },
+            {
+              "date": "2026-11-17",
+              "premium": 3.87
+            },
+            {
+              "date": "2026-11-18",
+              "premium": 4.06
+            },
+            {
+              "date": "2026-11-19",
+              "premium": 4.0
+            },
+            {
+              "date": "2026-11-20",
+              "premium": 3.44
+            },
+            {
+              "date": "2026-11-23",
+              "premium": 3.01
+            },
+            {
+              "date": "2026-11-24",
+              "premium": 3.82
+            },
+            {
+              "date": "2026-11-25",
+              "premium": 2.6
+            },
+            {
+              "date": "2026-11-26",
+              "premium": 2.32
+            },
+            {
+              "date": "2026-11-27",
+              "premium": 3.91
+            },
+            {
+              "date": "2026-11-30",
+              "premium": 3.78
+            },
+            {
+              "date": "2026-12-01",
+              "premium": 2.83
+            },
+            {
+              "date": "2026-12-02",
+              "premium": 3.0
+            },
+            {
+              "date": "2026-12-03",
+              "premium": 3.17
+            },
+            {
+              "date": "2026-12-04",
+              "premium": 2.52
+            },
+            {
+              "date": "2026-12-07",
+              "premium": 3.01
+            },
+            {
+              "date": "2026-12-08",
+              "premium": 3.08
+            },
+            {
+              "date": "2026-12-09",
+              "premium": 2.96
+            },
+            {
+              "date": "2026-12-10",
+              "premium": 2.74
+            },
+            {
+              "date": "2026-12-11",
+              "premium": 3.76
+            }
+          ],
+          "current": 3.13,
+          "current_source": "iopv",
+          "median": 3.92,
+          "mean": 3.91,
+          "max": 8.19,
+          "percentile": 18.3,
+          "trend_10d": 3.08,
+          "trend_60d": 3.91,
+          "trend_gap": -0.83,
+          "n": 60
+        }
+      },
+      "dca_guidance": {
+        "action": "只考虑原定小额定投，暂不额外加码",
+        "reasons": [
+          "溢价偏高，避免一次性扩大买入",
+          "没有触发明显溢价或短期过热条件；该规则不预测涨跌"
+        ],
+        "long_term_fit": "未评级：缺基金费率、跟踪误差、规模及指数成分数据",
+        "score_note": "技术面相对评分，不是未来收益概率，也不代表长期质量",
+        "data_confidence": "中（行情完整；技术时机规则未做收益概率校准）",
+        "budget_context": "参考月投入约1000元（金额可变）；按系统当前最低佣金5元/笔和滑点假设，整月一笔成本约5.1元（0.51%），拆四笔约20.1元（2.01%）。这是系统费率假设，先按你的券商实际费率核对。"
+      }
+    },
+    {
+      "code": "159750",
+      "name": "港股科技50ETF招商",
+      "score": 47,
+      "technical_score": 52,
+      "cross_sectional_adj": -4.1,
+      "blended_technical": 48,
+      "max_score": 100,
+      "grade": "D_谨慎",
+      "price": 0.685,
+      "indicators": {
+        "rsi": 60.8,
+        "volatility_pct": 32.5,
+        "sharpe": -1.2,
+        "sortino": -2.09,
+        "max_dd_pct": 48.3,
+        "consecutive_up": 1,
+        "consecutive_down": 0,
+        "ma_alignment": 1,
+        "bb_position": 71.7,
+        "atr_pct": 1.6,
+        "vol_ratio_5d": 1.12,
+        "macd_dif": -0.0148,
+        "macd_hist": 0.0097
+      },
+      "returns": {
+        "r5d": 2.9,
+        "r10d": -0.7,
+        "r20d": -4.2,
+        "r60d": -15.8,
+        "r120d": -17.6
+      },
+      "vs_ma": {
+        "pct_ma5": 1.6,
+        "pct_ma10": 2.2,
+        "pct_ma20": 2.1,
+        "pct_ma60": -7.2
+      },
+      "factors": {
+        "F1_趋势强度": 3.0,
+        "F2_动量": 6.0,
+        "F3_反转": 3.0,
+        "F4_RSI": 5.2,
+        "F5_均线偏离": 4.9,
+        "F6_低波动": 5.7,
+        "F7_成交量": 6.0,
+        "F8_回调": 4.0,
+        "F9_Sortino": 2.2,
+        "F10_MaxDD": 1.3,
+        "F11_布林带": 2.3,
+        "F12_多周期": 1.0,
+        "F13_均线排列": 1,
+        "F14_长期": 1.7,
+        "F15_夏普": 2.7,
+        "F16_量价关系": 5.0,
+        "F17_换手率分位": 3.0,
+        "F18_份额申赎": 5.0
+      },
+      "volume_divergence": {
+        "divergence_type": null,
+        "strength": 0,
+        "description": ""
+      },
+      "premium_multiplier": 0.98,
+      "premium_warning": "⚠️ 历史分位77%（中枢-0.45%），偏高",
+      "is_watchlist": true,
+      "is_holding": false,
+      "premium_info": {
+        "premium_pct": -0.12,
+        "nav": 0.6858,
+        "nav_date": "20261214",
+        "data_source": "iopv",
+        "is_qdii": true,
+        "history": {
+          "has_history": true,
+          "series": [
+            {
+              "date": "2026-09-11",
+              "premium": -0.36
+            },
+            {
+              "date": "2026-09-14",
+              "premium": -0.77
+            },
+            {
+              "date": "2026-09-15",
+              "premium": -0.01
+            },
+            {
+              "date": "2026-09-16",
+              "premium": -0.4
+            },
+            {
+              "date": "2026-09-17",
+              "premium": -0.65
+            },
+            {
+              "date": "2026-09-18",
+              "premium": -0.52
+            },
+            {
+              "date": "2026-09-21",
+              "premium": -0.81
+            },
+            {
+              "date": "2026-09-22",
+              "premium": -0.89
+            },
+            {
+              "date": "2026-09-23",
+              "premium": -0.72
+            },
+            {
+              "date": "2026-09-24",
+              "premium": -0.68
+            },
+            {
+              "date": "2026-09-28",
+              "premium": -0.23
+            },
+            {
+              "date": "2026-09-29",
+              "premium": -0.26
+            },
+            {
+              "date": "2026-09-30",
+              "premium": -0.55
+            },
+            {
+              "date": "2026-10-08",
+              "premium": 0.08
+            },
+            {
+              "date": "2026-10-09",
+              "premium": -0.81
+            },
+            {
+              "date": "2026-10-12",
+              "premium": -0.28
+            },
+            {
+              "date": "2026-10-13",
+              "premium": -0.85
+            },
+            {
+              "date": "2026-10-14",
+              "premium": 0.14
+            },
+            {
+              "date": "2026-10-15",
+              "premium": -0.8
+            },
+            {
+              "date": "2026-10-16",
+              "premium": -0.45
+            },
+            {
+              "date": "2026-10-19",
+              "premium": -0.68
+            },
+            {
+              "date": "2026-10-20",
+              "premium": -0.12
+            },
+            {
+              "date": "2026-10-21",
+              "premium": -0.04
+            },
+            {
+              "date": "2026-10-22",
+              "premium": -0.24
+            },
+            {
+              "date": "2026-10-23",
+              "premium": 0.2
+            },
+            {
+              "date": "2026-10-26",
+              "premium": -0.31
+            },
+            {
+              "date": "2026-10-27",
+              "premium": -0.63
+            },
+            {
+              "date": "2026-10-28",
+              "premium": -0.75
+            },
+            {
+              "date": "2026-10-29",
+              "premium": 0.07
+            },
+            {
+              "date": "2026-10-30",
+              "premium": -0.48
+            },
+            {
+              "date": "2026-11-02",
+              "premium": -0.54
+            },
+            {
+              "date": "2026-11-03",
+              "premium": -1.1
+            },
+            {
+              "date": "2026-11-04",
+              "premium": -0.72
+            },
+            {
+              "date": "2026-11-05",
+              "premium": -0.75
+            },
+            {
+              "date": "2026-11-06",
+              "premium": -0.66
+            },
+            {
+              "date": "2026-11-09",
+              "premium": -0.17
+            },
+            {
+              "date": "2026-11-10",
+              "premium": -0.57
+            },
+            {
+              "date": "2026-11-11",
+              "premium": -0.45
+            },
+            {
+              "date": "2026-11-12",
+              "premium": -0.5
+            },
+            {
+              "date": "2026-11-13",
+              "premium": -0.37
+            },
+            {
+              "date": "2026-11-16",
+              "premium": -0.64
+            },
+            {
+              "date": "2026-11-17",
+              "premium": -0.41
+            },
+            {
+              "date": "2026-11-18",
+              "premium": -1.01
+            },
+            {
+              "date": "2026-11-19",
+              "premium": -0.88
+            },
+            {
+              "date": "2026-11-20",
+              "premium": -0.77
+            },
+            {
+              "date": "2026-11-23",
+              "premium": 0.09
+            },
+            {
+              "date": "2026-11-24",
+              "premium": -0.32
+            },
+            {
+              "date": "2026-11-25",
+              "premium": 0.38
+            },
+            {
+              "date": "2026-11-26",
+              "premium": 0.68
+            },
+            {
+              "date": "2026-11-27",
+              "premium": -0.39
+            },
+            {
+              "date": "2026-11-30",
+              "premium": -0.53
+            },
+            {
+              "date": "2026-12-01",
+              "premium": -0.81
+            },
+            {
+              "date": "2026-12-02",
+              "premium": -0.16
+            },
+            {
+              "date": "2026-12-03",
+              "premium": -0.07
+            },
+            {
+              "date": "2026-12-04",
+              "premium": -0.61
+            },
+            {
+              "date": "2026-12-07",
+              "premium": 0.45
+            },
+            {
+              "date": "2026-12-08",
+              "premium": 0.22
+            },
+            {
+              "date": "2026-12-09",
+              "premium": -0.4
+            },
+            {
+              "date": "2026-12-10",
+              "premium": 0.09
+            },
+            {
+              "date": "2026-12-11",
+              "premium": -0.39
+            }
+          ],
+          "current": -0.12,
+          "current_source": "iopv",
+          "median": -0.45,
+          "mean": -0.4,
+          "max": 0.68,
+          "percentile": 76.7,
+          "trend_10d": -0.22,
+          "trend_60d": -0.4,
+          "trend_gap": 0.18,
+          "n": 60
+        }
+      },
+      "dca_guidance": {
+        "action": "按你原定计划分批定投；不因单日评分追涨杀跌",
+        "reasons": [
+          "没有触发明显溢价或短期过热条件；该规则不预测涨跌"
+        ],
+        "long_term_fit": "未评级：缺基金费率、跟踪误差、规模及指数成分数据",
+        "score_note": "技术面相对评分，不是未来收益概率，也不代表长期质量",
+        "data_confidence": "中（行情完整；技术时机规则未做收益概率校准）",
+        "budget_context": "参考月投入约1000元（金额可变）；按系统当前最低佣金5元/笔和滑点假设，整月一笔成本约5.1元（0.51%），拆四笔约20.1元（2.01%）。这是系统费率假设，先按你的券商实际费率核对。"
+      }
+    },
+    {
+      "code": "159920",
+      "name": "恒生ETF",
+      "score": 55,
+      "technical_score": 58,
+      "cross_sectional_adj": 0.9,
+      "blended_technical": 59,
+      "max_score": 100,
+      "grade": "C_观察",
+      "price": 1.31,
+      "indicators": {
+        "rsi": 54.2,
+        "volatility_pct": 16.5,
+        "sharpe": -0.7,
+        "sortino": -1.2,
+        "max_dd_pct": 23.7,
+        "consecutive_up": 1,
+        "consecutive_down": 0,
+        "ma_alignment": 0,
+        "bb_position": 39.1,
+        "atr_pct": 0.83,
+        "vol_ratio_5d": 1.04,
+        "macd_dif": -0.0183,
+        "macd_hist": 0.0045
+      },
+      "returns": {
+        "r5d": 0.0,
+        "r10d": -1.9,
+        "r20d": -5.8,
+        "r60d": -10.1,
+        "r120d": -6.5
+      },
+      "vs_ma": {
+        "pct_ma5": -0.3,
+        "pct_ma10": -0.4,
+        "pct_ma20": -0.7,
+        "pct_ma60": -5.2
+      },
+      "factors": {
+        "F1_趋势强度": 3.0,
+        "F2_动量": 5.3,
+        "F3_反转": 4.0,
+        "F4_RSI": 6.9,
+        "F5_均线偏离": 6.0,
+        "F6_低波动": 6.0,
+        "F7_成交量": 6.0,
+        "F8_回调": 4.0,
+        "F9_Sortino": 2.7,
+        "F10_MaxDD": 3.2,
+        "F11_布林带": 4.8,
+        "F12_多周期": 1.0,
+        "F13_均线排列": 0,
+        "F14_长期": 2.4,
+        "F15_夏普": 2.9,
+        "F16_量价关系": 5.0,
+        "F17_换手率分位": 3.0,
+        "F18_份额申赎": 5.0
+      },
+      "volume_divergence": {
+        "divergence_type": null,
+        "strength": 0,
+        "description": ""
+      },
+      "premium_multiplier": 0.94,
+      "premium_warning": "🚨 历史分位90%（中枢-0.7%），溢价处自身极高位",
+      "is_watchlist": true,
+      "is_holding": false,
+      "premium_info": {
+        "premium_pct": -0.2,
+        "nav": 1.3136,
+        "nav_date": "20261214",
+        "data_source": "iopv",
+        "is_qdii": true,
+        "history": {
+          "has_history": true,
+          "series": [
+            {
+              "date": "2026-09-11",
+              "premium": -1.13
+            },
+            {
+              "date": "2026-09-14",
+              "premium": -1.16
+            },
+            {
+              "date": "2026-09-15",
+              "premium": -0.8
+            },
+            {
+              "date": "2026-09-16",
+              "premium": -0.98
+            },
+            {
+              "date": "2026-09-17",
+              "premium": -1.17
+            },
+            {
+              "date": "2026-09-18",
+              "premium": -0.91
+            },
+            {
+              "date": "2026-09-21",
+              "premium": -1.36
+            },
+            {
+              "date": "2026-09-22",
+              "premium": -0.73
+            },
+            {
+              "date": "2026-09-23",
+              "premium": -0.65
+            },
+            {
+              "date": "2026-09-24",
+              "premium": -0.85
+            },
+            {
+              "date": "2026-09-28",
+              "premium": -0.33
+            },
+            {
+              "date": "2026-09-29",
+              "premium": -0.37
+            },
+            {
+              "date": "2026-09-30",
+              "premium": -0.58
+            },
+            {
+              "date": "2026-10-08",
+              "premium": -0.13
+            },
+            {
+              "date": "2026-10-09",
+              "premium": -0.64
+            },
+            {
+              "date": "2026-10-12",
+              "premium": -0.47
+            },
+            {
+              "date": "2026-10-13",
+              "premium": -0.77
+            },
+            {
+              "date": "2026-10-14",
+              "premium": -0.08
+            },
+            {
+              "date": "2026-10-15",
+              "premium": -0.67
+            },
+            {
+              "date": "2026-10-16",
+              "premium": -0.55
+            },
+            {
+              "date": "2026-10-19",
+              "premium": -0.53
+            },
+            {
+              "date": "2026-10-20",
+              "premium": -0.34
+            },
+            {
+              "date": "2026-10-21",
+              "premium": -0.35
+            },
+            {
+              "date": "2026-10-22",
+              "premium": -0.52
+            },
+            {
+              "date": "2026-10-23",
+              "premium": -0.15
+            },
+            {
+              "date": "2026-10-26",
+              "premium": -0.59
+            },
+            {
+              "date": "2026-10-27",
+              "premium": -0.86
+            },
+            {
+              "date": "2026-10-28",
+              "premium": -0.86
+            },
+            {
+              "date": "2026-10-29",
+              "premium": -0.5
+            },
+            {
+              "date": "2026-10-30",
+              "premium": -1.03
+            },
+            {
+              "date": "2026-11-02",
+              "premium": -1.15
+            },
+            {
+              "date": "2026-11-03",
+              "premium": -0.97
+            },
+            {
+              "date": "2026-11-04",
+              "premium": -0.8
+            },
+            {
+              "date": "2026-11-05",
+              "premium": -0.58
+            },
+            {
+              "date": "2026-11-06",
+              "premium": -0.17
+            },
+            {
+              "date": "2026-11-09",
+              "premium": -0.12
+            },
+            {
+              "date": "2026-11-10",
+              "premium": -0.34
+            },
+            {
+              "date": "2026-11-11",
+              "premium": -0.17
+            },
+            {
+              "date": "2026-11-12",
+              "premium": -0.44
+            },
+            {
+              "date": "2026-11-13",
+              "premium": -0.62
+            },
+            {
+              "date": "2026-11-16",
+              "premium": -0.66
+            },
+            {
+              "date": "2026-11-17",
+              "premium": -0.77
+            },
+            {
+              "date": "2026-11-18",
+              "premium": -1.09
+            },
+            {
+              "date": "2026-11-19",
+              "premium": -1.16
+            },
+            {
+              "date": "2026-11-20",
+              "premium": -1.3
+            },
+            {
+              "date": "2026-11-23",
+              "premium": -0.8
+            },
+            {
+              "date": "2026-11-24",
+              "premium": -0.95
+            },
+            {
+              "date": "2026-11-25",
+              "premium": -0.6
+            },
+            {
+              "date": "2026-11-26",
+              "premium": -0.44
+            },
+            {
+              "date": "2026-11-27",
+              "premium": -0.93
+            },
+            {
+              "date": "2026-11-30",
+              "premium": -1.08
+            },
+            {
+              "date": "2026-12-01",
+              "premium": -1.19
+            },
+            {
+              "date": "2026-12-02",
+              "premium": -1.0
+            },
+            {
+              "date": "2026-12-03",
+              "premium": -0.98
+            },
+            {
+              "date": "2026-12-04",
+              "premium": -0.89
+            },
+            {
+              "date": "2026-12-07",
+              "premium": -0.74
+            },
+            {
+              "date": "2026-12-08",
+              "premium": -0.62
+            },
+            {
+              "date": "2026-12-09",
+              "premium": -1.03
+            },
+            {
+              "date": "2026-12-10",
+              "premium": -0.32
+            },
+            {
+              "date": "2026-12-11",
+              "premium": -0.59
+            }
+          ],
+          "current": -0.2,
+          "current_source": "iopv",
+          "median": -0.7,
+          "mean": -0.71,
+          "max": -0.08,
+          "percentile": 90.0,
+          "trend_10d": -0.84,
+          "trend_60d": -0.71,
+          "trend_gap": -0.13,
+          "n": 60
+        }
+      },
+      "dca_guidance": {
+        "action": "按你原定计划分批定投；不因单日评分追涨杀跌",
+        "reasons": [
+          "没有触发明显溢价或短期过热条件；该规则不预测涨跌"
+        ],
+        "long_term_fit": "未评级：缺基金费率、跟踪误差、规模及指数成分数据",
+        "score_note": "技术面相对评分，不是未来收益概率，也不代表长期质量",
+        "data_confidence": "中（行情完整；技术时机规则未做收益概率校准）",
+        "budget_context": "参考月投入约1000元（金额可变）；按系统当前最低佣金5元/笔和滑点假设，整月一笔成本约5.1元（0.51%），拆四笔约20.1元（2.01%）。这是系统费率假设，先按你的券商实际费率核对。"
+      }
+    },
+    {
+      "code": "513800",
+      "name": "日本东证指数ETF南方",
+      "score": 68,
+      "technical_score": 65,
+      "cross_sectional_adj": 3.8,
+      "blended_technical": 69,
+      "max_score": 100,
+      "grade": "B_买入",
+      "price": 1.72,
+      "indicators": {
+        "rsi": 50.0,
+        "volatility_pct": 25.2,
+        "sharpe": 0.38,
+        "sortino": 0.53,
+        "max_dd_pct": 15.5,
+        "consecutive_up": 1,
+        "consecutive_down": 0,
+        "ma_alignment": 1,
+        "bb_position": 36.7,
+        "atr_pct": 1.17,
+        "vol_ratio_5d": 0.77,
+        "macd_dif": -0.0148,
+        "macd_hist": 0.0018
+      },
+      "returns": {
+        "r5d": -2.1,
+        "r10d": -2.4,
+        "r20d": -3.0,
+        "r60d": -9.3,
+        "r120d": -7.5
+      },
+      "vs_ma": {
+        "pct_ma5": -0.9,
+        "pct_ma10": -1.9,
+        "pct_ma20": -1.0,
+        "pct_ma60": -5.2
+      },
+      "factors": {
+        "F1_趋势强度": 2.4,
+        "F2_动量": 6.5,
+        "F3_反转": 5.0,
+        "F4_RSI": 8.0,
+        "F5_均线偏离": 6.0,
+        "F6_低波动": 6.0,
+        "F7_成交量": 5.0,
+        "F8_回调": 4.0,
+        "F9_Sortino": 4.5,
+        "F10_MaxDD": 4.3,
+        "F11_布林带": 4.9,
+        "F12_多周期": 1.0,
+        "F13_均线排列": 1,
+        "F14_长期": 2.2,
+        "F15_夏普": 4.2,
+        "F16_量价关系": 5.0,
+        "F17_换手率分位": 3.0,
+        "F18_份额申赎": 5.0
+      },
+      "volume_divergence": {
+        "divergence_type": null,
+        "strength": 0,
+        "description": ""
+      },
+      "premium_multiplier": 0.98,
+      "premium_warning": "⚠️ 历史分位77%（中枢-0.46%），偏高",
+      "is_watchlist": true,
+      "is_holding": true,
+      "premium_info": {
+        "premium_pct": -0.1,
+        "nav": 1.7207,
+        "nav_date": "20261214",
+        "data_source": "iopv",
+        "is_qdii": true,
+        "history": {
+          "has_history": true,
+          "series": [
+            {
+              "date": "2026-09-11",
+              "premium": 0.04
+            },
+            {
+              "date": "2026-09-14",
+              "premium": -0.84
+            },
+            {
+              "date": "2026-09-15",
+              "premium": -0.9
+            },
+            {
+              "date": "2026-09-16",
+              "premium": -0.67
+            },
+            {
+              "date": "2026-09-17",
+              "premium": -0.07
+            },
+            {
+              "date": "2026-09-18",
+              "premium": -0.62
+            },
+            {
+              "date": "2026-09-21",
+              "premium": 0.02
+            },
+            {
+              "date": "2026-09-22",
+              "premium": 0.79
+            },
+            {
+              "date": "2026-09-23",
+              "premium": 1.68
+            },
+            {
+              "date": "2026-09-24",
+              "premium": -0.55
+            },
+            {
+              "date": "2026-09-28",
+              "premium": -0.46
+            },
+            {
+              "date": "2026-09-29",
+              "premium": -0.11
+            },
+            {
+              "date": "2026-09-30",
+              "premium": 0.03
+            },
+            {
+              "date": "2026-10-08",
+              "premium": -0.78
+            },
+            {
+              "date": "2026-10-09",
+              "premium": -0.28
+            },
+            {
+              "date": "2026-10-12",
+              "premium": 0.24
+            },
+            {
+              "date": "2026-10-13",
+              "premium": 0.3
+            },
+            {
+              "date": "2026-10-14",
+              "premium": 0.02
+            },
+            {
+              "date": "2026-10-15",
+              "premium": -0.01
+            },
+            {
+              "date": "2026-10-16",
+              "premium": 0.01
+            },
+            {
+              "date": "2026-10-19",
+              "premium": -0.36
+            },
+            {
+              "date": "2026-10-20",
+              "premium": 0.41
+            },
+            {
+              "date": "2026-10-21",
+              "premium": -0.35
+            },
+            {
+              "date": "2026-10-22",
+              "premium": 0.3
+            },
+            {
+              "date": "2026-10-23",
+              "premium": -0.64
+            },
+            {
+              "date": "2026-10-26",
+              "premium": -0.67
+            },
+            {
+              "date": "2026-10-27",
+              "premium": -0.69
+            },
+            {
+              "date": "2026-10-28",
+              "premium": -0.3
+            },
+            {
+              "date": "2026-10-29",
+              "premium": -0.38
+            },
+            {
+              "date": "2026-10-30",
+              "premium": -0.55
+            },
+            {
+              "date": "2026-11-02",
+              "premium": -0.74
+            },
+            {
+              "date": "2026-11-03",
+              "premium": -0.42
+            },
+            {
+              "date": "2026-11-04",
+              "premium": 0.17
+            },
+            {
+              "date": "2026-11-05",
+              "premium": -0.16
+            },
+            {
+              "date": "2026-11-06",
+              "premium": -0.28
+            },
+            {
+              "date": "2026-11-09",
+              "premium": -0.71
+            },
+            {
+              "date": "2026-11-10",
+              "premium": -0.64
+            },
+            {
+              "date": "2026-11-11",
+              "premium": -0.75
+            },
+            {
+              "date": "2026-11-12",
+              "premium": -0.99
+            },
+            {
+              "date": "2026-11-13",
+              "premium": -0.79
+            },
+            {
+              "date": "2026-11-16",
+              "premium": -0.79
+            },
+            {
+              "date": "2026-11-17",
+              "premium": -0.47
+            },
+            {
+              "date": "2026-11-18",
+              "premium": -0.41
+            },
+            {
+              "date": "2026-11-19",
+              "premium": -0.37
+            },
+            {
+              "date": "2026-11-20",
+              "premium": -0.59
+            },
+            {
+              "date": "2026-11-23",
+              "premium": -1.05
+            },
+            {
+              "date": "2026-11-24",
+              "premium": -0.6
+            },
+            {
+              "date": "2026-11-25",
+              "premium": -0.91
+            },
+            {
+              "date": "2026-11-26",
+              "premium": -0.99
+            },
+            {
+              "date": "2026-11-27",
+              "premium": -0.79
+            },
+            {
+              "date": "2026-11-30",
+              "premium": -0.66
+            },
+            {
+              "date": "2026-12-01",
+              "premium": -0.85
+            },
+            {
+              "date": "2026-12-02",
+              "premium": -0.94
+            },
+            {
+              "date": "2026-12-03",
+              "premium": -0.59
+            },
+            {
+              "date": "2026-12-04",
+              "premium": -0.2
+            },
+            {
+              "date": "2026-12-07",
+              "premium": -0.3
+            },
+            {
+              "date": "2026-12-08",
+              "premium": -0.14
+            },
+            {
+              "date": "2026-12-09",
+              "premium": -0.92
+            },
+            {
+              "date": "2026-12-10",
+              "premium": -0.53
+            },
+            {
+              "date": "2026-12-11",
+              "premium": -0.22
+            }
+          ],
+          "current": -0.1,
+          "current_source": "iopv",
+          "median": -0.46,
+          "mean": -0.38,
+          "max": 1.68,
+          "percentile": 76.7,
+          "trend_10d": -0.53,
+          "trend_60d": -0.38,
+          "trend_gap": -0.15,
+          "n": 60
+        }
+      },
+      "dca_guidance": {
+        "action": "按你原定计划分批定投；不因单日评分追涨杀跌",
+        "reasons": [
+          "没有触发明显溢价或短期过热条件；该规则不预测涨跌"
+        ],
+        "long_term_fit": "未评级：缺基金费率、跟踪误差、规模及指数成分数据",
+        "score_note": "技术面相对评分，不是未来收益概率，也不代表长期质量",
+        "data_confidence": "中（行情完整；技术时机规则未做收益概率校准）",
+        "budget_context": "参考月投入约1000元（金额可变）；按系统当前最低佣金5元/笔和滑点假设，整月一笔成本约5.1元（0.51%），拆四笔约20.1元（2.01%）。这是系统费率假设，先按你的券商实际费率核对。"
+      }
+    },
+    {
+      "code": "513180",
+      "name": "恒生科技ETF",
+      "score": 44,
+      "technical_score": 51,
+      "cross_sectional_adj": -4.0,
+      "blended_technical": 47,
+      "max_score": 100,
+      "grade": "D_谨慎",
+      "price": 0.453,
+      "indicators": {
+        "rsi": 60.0,
+        "volatility_pct": 33.2,
+        "sharpe": -1.39,
+        "sortino": -2.45,
+        "max_dd_pct": 51.6,
+        "consecutive_up": 1,
+        "consecutive_down": 0,
+        "ma_alignment": 1,
+        "bb_position": 68.0,
+        "atr_pct": 1.66,
+        "vol_ratio_5d": 0.99,
+        "macd_dif": -0.0108,
+        "macd_hist": 0.0063
+      },
+      "returns": {
+        "r5d": 3.4,
+        "r10d": -1.1,
+        "r20d": -5.2,
+        "r60d": -17.2,
+        "r120d": -21.9
+      },
+      "vs_ma": {
+        "pct_ma5": 2.1,
+        "pct_ma10": 2.6,
+        "pct_ma20": 1.9,
+        "pct_ma60": -7.5
+      },
+      "factors": {
+        "F1_趋势强度": 3.0,
+        "F2_动量": 5.5,
+        "F3_反转": 2.8,
+        "F4_RSI": 5.4,
+        "F5_均线偏离": 4.6,
+        "F6_低波动": 5.6,
+        "F7_成交量": 6.0,
+        "F8_回调": 4.0,
+        "F9_Sortino": 2.0,
+        "F10_MaxDD": 1.2,
+        "F11_布林带": 2.7,
+        "F12_多周期": 1.0,
+        "F13_均线排列": 1,
+        "F14_长期": 1.6,
+        "F15_夏普": 2.6,
+        "F16_量价关系": 5.0,
+        "F17_换手率分位": 3.0,
+        "F18_份额申赎": 5.0
+      },
+      "volume_divergence": {
+        "divergence_type": null,
+        "strength": 0,
+        "description": ""
+      },
+      "premium_multiplier": 0.94,
+      "premium_warning": "🚨 历史分位95%（中枢-0.48%），溢价处自身极高位",
+      "is_watchlist": true,
+      "is_holding": false,
+      "premium_info": {
+        "premium_pct": 0.09,
+        "nav": 0.4526,
+        "nav_date": "20261214",
+        "data_source": "iopv",
+        "is_qdii": true,
+        "history": {
+          "has_history": true,
+          "series": [
+            {
+              "date": "2026-09-11",
+              "premium": -0.26
+            },
+            {
+              "date": "2026-09-14",
+              "premium": -0.49
+            },
+            {
+              "date": "2026-09-15",
+              "premium": 0.0
+            },
+            {
+              "date": "2026-09-16",
+              "premium": -0.35
+            },
+            {
+              "date": "2026-09-17",
+              "premium": -0.68
+            },
+            {
+              "date": "2026-09-18",
+              "premium": -0.75
+            },
+            {
+              "date": "2026-09-21",
+              "premium": -0.91
+            },
+            {
+              "date": "2026-09-22",
+              "premium": -0.46
+            },
+            {
+              "date": "2026-09-23",
+              "premium": -0.25
+            },
+            {
+              "date": "2026-09-24",
+              "premium": -0.44
+            },
+            {
+              "date": "2026-09-28",
+              "premium": -0.06
+            },
+            {
+              "date": "2026-09-29",
+              "premium": -0.09
+            },
+            {
+              "date": "2026-09-30",
+              "premium": -0.47
+            },
+            {
+              "date": "2026-10-08",
+              "premium": 0.45
+            },
+            {
+              "date": "2026-10-09",
+              "premium": -0.76
+            },
+            {
+              "date": "2026-10-12",
+              "premium": -0.42
+            },
+            {
+              "date": "2026-10-13",
+              "premium": -0.58
+            },
+            {
+              "date": "2026-10-14",
+              "premium": 0.11
+            },
+            {
+              "date": "2026-10-15",
+              "premium": -0.22
+            },
+            {
+              "date": "2026-10-16",
+              "premium": -0.54
+            },
+            {
+              "date": "2026-10-19",
+              "premium": -0.72
+            },
+            {
+              "date": "2026-10-20",
+              "premium": 0.04
+            },
+            {
+              "date": "2026-10-21",
+              "premium": -0.26
+            },
+            {
+              "date": "2026-10-22",
+              "premium": -0.44
+            },
+            {
+              "date": "2026-10-23",
+              "premium": -0.04
+            },
+            {
+              "date": "2026-10-26",
+              "premium": -0.64
+            },
+            {
+              "date": "2026-10-27",
+              "premium": -0.61
+            },
+            {
+              "date": "2026-10-28",
+              "premium": -0.93
+            },
+            {
+              "date": "2026-10-29",
+              "premium": -0.13
+            },
+            {
+              "date": "2026-10-30",
+              "premium": -0.85
+            },
+            {
+              "date": "2026-11-02",
+              "premium": -0.73
+            },
+            {
+              "date": "2026-11-03",
+              "premium": -1.03
+            },
+            {
+              "date": "2026-11-04",
+              "premium": -0.77
+            },
+            {
+              "date": "2026-11-05",
+              "premium": -1.0
+            },
+            {
+              "date": "2026-11-06",
+              "premium": -0.62
+            },
+            {
+              "date": "2026-11-09",
+              "premium": -0.12
+            },
+            {
+              "date": "2026-11-10",
+              "premium": -0.7
+            },
+            {
+              "date": "2026-11-11",
+              "premium": -0.28
+            },
+            {
+              "date": "2026-11-12",
+              "premium": -0.67
+            },
+            {
+              "date": "2026-11-13",
+              "premium": -0.25
+            },
+            {
+              "date": "2026-11-16",
+              "premium": 0.08
+            },
+            {
+              "date": "2026-11-17",
+              "premium": 0.0
+            },
+            {
+              "date": "2026-11-18",
+              "premium": -0.47
+            },
+            {
+              "date": "2026-11-19",
+              "premium": -0.5
+            },
+            {
+              "date": "2026-11-20",
+              "premium": -0.52
+            },
+            {
+              "date": "2026-11-23",
+              "premium": -0.23
+            },
+            {
+              "date": "2026-11-24",
+              "premium": -0.83
+            },
+            {
+              "date": "2026-11-25",
+              "premium": 0.02
+            },
+            {
+              "date": "2026-11-26",
+              "premium": 0.21
+            },
+            {
+              "date": "2026-11-27",
+              "premium": -0.59
+            },
+            {
+              "date": "2026-11-30",
+              "premium": -0.74
+            },
+            {
+              "date": "2026-12-01",
+              "premium": -1.06
+            },
+            {
+              "date": "2026-12-02",
+              "premium": -0.76
+            },
+            {
+              "date": "2026-12-03",
+              "premium": -0.61
+            },
+            {
+              "date": "2026-12-04",
+              "premium": -0.6
+            },
+            {
+              "date": "2026-12-07",
+              "premium": 0.05
+            },
+            {
+              "date": "2026-12-08",
+              "premium": -0.34
+            },
+            {
+              "date": "2026-12-09",
+              "premium": -0.84
+            },
+            {
+              "date": "2026-12-10",
+              "premium": 0.02
+            },
+            {
+              "date": "2026-12-11",
+              "premium": -0.76
+            }
+          ],
+          "current": 0.09,
+          "current_source": "iopv",
+          "median": -0.48,
+          "mean": -0.44,
+          "max": 0.45,
+          "percentile": 95.0,
+          "trend_10d": -0.56,
+          "trend_60d": -0.44,
+          "trend_gap": -0.12,
+          "n": 60
+        }
+      },
+      "dca_guidance": {
+        "action": "按你原定计划分批定投；不因单日评分追涨杀跌",
+        "reasons": [
+          "没有触发明显溢价或短期过热条件；该规则不预测涨跌"
+        ],
+        "long_term_fit": "未评级：缺基金费率、跟踪误差、规模及指数成分数据",
+        "score_note": "技术面相对评分，不是未来收益概率，也不代表长期质量",
+        "data_confidence": "中（行情完整；技术时机规则未做收益概率校准）",
+        "budget_context": "参考月投入约1000元（金额可变）；按系统当前最低佣金5元/笔和滑点假设，整月一笔成本约5.1元（0.51%），拆四笔约20.1元（2.01%）。这是系统费率假设，先按你的券商实际费率核对。"
+      }
+    }
+  ],
+  "plan": {
+    "buy_list": [],
+    "sell_list": [],
+    "hold_list": [
+      {
+        "code": "512890",
+        "name": "红利低波ETF华泰柏瑞",
+        "score": 78,
+        "grade": "A_强烈买入",
+        "pnl_pct": 1.3,
+        "premium_pct": null
+      },
+      {
+        "code": "511260",
+        "name": "十年国债ETF国泰",
+        "score": 66,
+        "grade": "B_买入",
+        "pnl_pct": 0.7,
+        "premium_pct": null
+      },
+      {
+        "code": "511010",
+        "name": "国债ETF国泰",
+        "score": 65,
+        "grade": "B_买入",
+        "pnl_pct": 0.4,
+        "premium_pct": null
+      },
+      {
+        "code": "513800",
+        "name": "日本东证指数ETF南方",
+        "score": 68,
+        "grade": "B_买入",
+        "pnl_pct": -2.3,
+        "premium_pct": null
+      }
+    ],
+    "target_position": 0.2,
+    "available": 247943.91,
+    "timing_advice": "择时数据不足：暂停新增买入及普通目标降仓；有效行情下止损与熔断仍保留",
+    "data_warnings": [
+      "择时数据不足，未把缺失信号当作市场看跌"
+    ],
+    "expired_pending": []
+  },
+  "executed_trades": [
+    {
+      "date": "20261214",
+      "code": "512890",
+      "name": "红利低波ETF华泰柏瑞",
+      "action": "SELL",
+      "price": 1.243,
+      "shares": 3800,
+      "amount": 4717.93,
+      "fee": 5.47,
+      "pnl_pct": 0.53,
+      "realized_pnl": 24.9679,
+      "reason": "目标仓位收敛(51%→40%, 超额53672元, 本日减17891元)",
+      "order_id": "5227b25098fdb9ae1a1bb8eb",
+      "price_basis": "unadjusted",
+      "commission": 5.0,
+      "slippage": 0.4723,
+      "requested_shares": 3800
+    },
+    {
+      "date": "20261214",
+      "code": "513800",
+      "name": "日本东证指数ETF南方",
+      "action": "SELL",
+      "price": 1.721,
+      "shares": 1200,
+      "amount": 2059.99,
+      "fee": 5.21,
+      "pnl_pct": -2.5,
+      "realized_pnl": -52.7457,
+      "reason": "目标仓位收敛(51%→40%, 超额53672元, 本日减17891元)",
+      "order_id": "19b312b08c04b8745f321162",
+      "price_basis": "unadjusted",
+      "commission": 5.0,
+      "slippage": 0.2065,
+      "requested_shares": 1200
+    }
+  ],
+  "expired_pending": [],
+  "pending": [],
+  "portfolio": {
+    "holdings": [
+      {
+        "code": "512890",
+        "name": "红利低波ETF华泰柏瑞",
+        "shares": 49800,
+        "cost": 1.234559942279649,
+        "price": 1.251,
+        "prev_close": 1.245,
+        "value": 62299.8,
+        "pnl": 818.71,
+        "pnl_pct": 1.33,
+        "daily_pnl": 298.8,
+        "daily_pnl_pct": 0.48,
+        "score": 78,
+        "grade": "A_强烈买入",
+        "weight": 12.7
+      },
+      {
+        "code": "511260",
+        "name": "十年国债ETF国泰",
+        "shares": 600,
+        "cost": 136.00222222222223,
+        "price": 136.95,
+        "prev_close": 136.781,
+        "value": 82170.0,
+        "pnl": 568.67,
+        "pnl_pct": 0.7,
+        "daily_pnl": 101.4,
+        "daily_pnl_pct": 0.12,
+        "score": 66,
+        "grade": "B_买入",
+        "weight": 16.7
+      },
+      {
+        "code": "511010",
+        "name": "国债ETF国泰",
+        "shares": 500,
+        "cost": 141.474,
+        "price": 142.04,
+        "prev_close": 141.927,
+        "value": 71020.0,
+        "pnl": 283.0,
+        "pnl_pct": 0.4,
+        "daily_pnl": 56.5,
+        "daily_pnl_pct": 0.08,
+        "score": 65,
+        "grade": "B_买入",
+        "weight": 14.4
+      },
+      {
+        "code": "513800",
+        "name": "日本东证指数ETF南方",
+        "shares": 16700,
+        "cost": 1.76,
+        "price": 1.719,
+        "prev_close": 1.702,
+        "value": 28707.3,
+        "pnl": -684.7,
+        "pnl_pct": -2.33,
+        "daily_pnl": 283.9,
+        "daily_pnl_pct": 1.0,
+        "score": 68,
+        "grade": "B_买入",
+        "weight": 5.8
+      }
+    ],
+    "available_cash": 247943.90761000005,
+    "total_value": 244197.1,
+    "total_cost": 243211.42,
+    "total_assets": 492141.01,
+    "total_pnl": 985.68,
+    "total_pnl_pct": 0.41,
+    "total_daily_pnl": 745.12,
+    "cash_ratio": 50.38066378780343,
+    "stale_codes": [],
+    "total_invested": 500000.0,
+    "total_deposits": 500000.0,
+    "total_withdrawals": 0,
+    "total_pnl_all": -7858.99,
+    "total_pnl_all_pct": -1.571798,
+    "lifetime_invested": null,
+    "lifetime_pnl": null,
+    "total_invested_note": null,
+    "dividend_receivable": 0,
+    "pnl_period_label": "归档区间损益（20261211→20261214）"
+  },
+  "benchmark": {
+    "start_date": "20260812",
+    "portfolio_start_value": 500000.0,
+    "benchmark_start": 4690.92,
+    "benchmark_end": 3998.25,
+    "benchmark_return": -0.1476618659026374,
+    "benchmark_name": "沪深300 (000300)",
+    "has_history": true,
+    "available": true,
+    "basis_note": "沪深300价格指数市场参照，不含分红，不是跨资产组合的完整业绩基准",
+    "portfolio_return": -0.0157,
+    "net_cash_outflow": 0.0,
+    "excess_return": 0.1319,
+    "beat_benchmark": true,
+    "message": "模拟组合 -1.57% vs 沪深300 -14.77%，超额 +13.19% ✅ 跑赢基准"
+  },
+  "account": {
+    "initial_capital": 500000.0,
+    "total_assets": 492141.01,
+    "total_return_pct": -1.57
+  },
+  "report": "模拟盘日报 | 20261214\n上证指数 +0.1% · 深证成指 +0.6% · 创业板指 +0.2% · 沪深300 +0.2% · 成交额 1.5万亿（估算）\n大盘数据不足，市场状态暂不作结论。\n本期有1项数据或执行提醒：择时数据不足，未把缺失信号当作市场看跌\n\nETF观察池 · 技术分从高到低\n红利低波ETF华泰柏瑞(512890) 78.0分 · 高分待确认 · 5日+0.1%\n纳斯达克100ETF招商(159659) 69.0分 · 高分待确认 · 5日-1.0%\n标普500ETF(513500) 69.0分 · 偏强 · 高溢价 · 5日+0.2%\n日本东证指数ETF南方(513800) 69.0分 · 高分待确认 · 5日-2.1%\n科创50ETF(588000) 69.0分 · 偏乐观 · 5日+0.6%\n日经ETF(513520) 67.0分 · 高分待确认 · 5日-1.6%\n十年国债ETF国泰(511260) 66.0分 · 偏乐观 · 5日+0.4%\n标普消费ETF景顺(159529) 65.0分 · 高分待确认 · 5日-4.4%\n国债ETF国泰(511010) 65.0分 · 偏乐观 · 5日+0.3%\n中证500ETF(510500) 62.0分 · 中性观察 · 5日+2.9%\n港股通红利ETF华泰柏瑞(513530) 62.0分 · 中性观察 · 5日-0.3%\n黄金ETF华安(518880) 62.0分 · 中性观察 · 5日-1.2%\n白银基金(161226) 61.0分 · 中性观察 · 5日-3.0%\n德国DAX30ETF华安(513030) 61.0分 · 中性观察 · 5日-1.8%\nA500ETF华泰柏瑞(563360) 61.0分 · 中性观察 · 5日+0.7%\n创业板ETF(159915) 60.0分 · 中性观察 · 5日+0.9%\n恒生ETF(159920) 59.0分 · 中性观察 · 5日+0.0%\n中证1000ETF南方(512100) 56.0分 · 中性观察 · 5日+3.7%\n港股科技50ETF招商(159750) 48.0分 · 偏弱 · 5日+2.9%\n恒生科技ETF(513180) 47.0分 · 偏弱 · 5日+3.4%\n\n账户 492,141.0元 · 本期盈亏 +745.1元\n模拟盘总盈亏 -7858.99元\n技术分反映走势强弱；偏乐观需趋势配合，不代表收益预测。",
+  "execution_warnings": [
+    "择时数据不足，未把缺失信号当作市场看跌"
+  ],
+  "order_events": [
+    {
+      "order_id": "5227b25098fdb9ae1a1bb8eb",
+      "code": "512890",
+      "status": "filled",
+      "reason": "按现金与仓位约束成交；余量取消",
+      "date": "20261214",
+      "filled_shares": 3800
+    },
+    {
+      "order_id": "19b312b08c04b8745f321162",
+      "code": "513800",
+      "status": "filled",
+      "reason": "按现金与仓位约束成交；余量取消",
+      "date": "20261214",
+      "filled_shares": 1200
+    }
+  ],
+  "corporate_actions": [],
+  "research": {
+    "identity": {
+      "model": "paper-2026-10-15-v2",
+      "fingerprint": "cce11ffb0419d257",
+      "code_commit": "2cbfafe33a273a348ed487f02d8e11a3fd9328ee",
+      "pool": [
+        "159529",
+        "159659",
+        "159750",
+        "159915",
+        "159920",
+        "161226",
+        "510500",
+        "511010",
+        "511260",
+        "512100",
+        "512890",
+        "513030",
+        "513180",
+        "513500",
+        "513520",
+        "513530",
+        "513800",
+        "518880",
+        "563360",
+        "588000"
+      ],
+      "sizing": "volatility_risk_budget",
+      "risk_budget": 0.01,
+      "risk_horizon_sessions": 20,
+      "max_single": 0.25
+    },
+    "segment_start": "20261204",
+    "segment_return_pct": -0.01241766263790911,
+    "segment_max_drawdown_pct": -0.20262245899667075,
+    "reference": {
+      "start_date": "20261204",
+      "weights": {
+        "510300": 0.3,
+        "513500": 0.25,
+        "513800": 0.15,
+        "518880": 0.15
+      },
+      "cash_weight": 0.15000000000000002,
+      "return_pct": -0.36580881313942326,
+      "verified": true,
+      "strategy_same_period_return_pct": -0.01241766263790911,
+      "note": "独立实验参照：一次整手建仓、费用后买入持有，现金不计息；非个人目标配置"
+    },
+    "interval": {
+      "from": "20261211",
+      "to": "20261214",
+      "label": "相邻归档区间（不一定是单日）",
+      "net_pnl": 745.1199999999953,
+      "costs": 10.678799999999999,
+      "dividend_accrual": 0,
+      "price_pnl_residual": 755.7987999999954,
+      "same_strategy": true,
+      "note": "价格损益为净值变动加回成本、扣除新增应收分红的余额；不是独立选基或择时alpha"
+    },
+    "attribution": {
+      "available": true,
+      "hold_price_pnl": 783.7999999999801,
+      "trade_timing_pnl": -27.99999999999918,
+      "by_etf_price_pnl": {
+        "512890": 291.1999999999892,
+        "511260": 101.39999999998963,
+        "511010": 56.49999999999977,
+        "513800": 306.70000000000226
+      },
+      "dividends": 0,
+      "costs": 10.678799999999999,
+      "cash_interest": 0.0,
+      "unexplained": -0.0011999999854879206,
+      "note": "持仓价格变化＋当期开盘交易相对不交易的影响＋分红−成本；交易影响不是长期择时alpha。拆分或缺档对不上时不宣称精确归因"
+    },
+    "warnings": [],
+    "interpretation": "沪深300只作市场参照；高现金少跌不等于选基能力。新版本从本段起点重新观察，不追溯改写旧成绩。"
+  },
+  "market_snapshot": [
+    {
+      "code": "000001",
+      "name": "上证指数",
+      "date": "20261214",
+      "change_pct": 0.09616709376980559
+    },
+    {
+      "code": "399001",
+      "name": "深证成指",
+      "date": "20261214",
+      "change_pct": 0.6038733251219508
+    },
+    {
+      "code": "399006",
+      "name": "创业板指",
+      "date": "20261214",
+      "change_pct": 0.24514881568951097
+    },
+    {
+      "code": "000300",
+      "name": "沪深300",
+      "date": "20261214",
+      "change_pct": 0.21304593019613183
+    }
+  ]
+}
