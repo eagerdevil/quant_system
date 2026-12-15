@@ -16,7 +16,38 @@
       "note": "8/13策略转向全球宽基ETF，清空待执行行业ETF订单（512800/515650/510880/513800/515220）"
     }
   ],
-  "_pending": [],
+  "_pending": [
+    {
+      "code": "512890",
+      "name": "红利低波ETF华泰柏瑞",
+      "action": "SELL",
+      "shares": 9900,
+      "signal_date": "20261215",
+      "retries": 0,
+      "reason": "目标仓位收敛(50%→20%, 超额145597元, 本日减48532元)",
+      "order_id": "f2fc072e0b3287c08413bbd4"
+    },
+    {
+      "code": "511260",
+      "name": "十年国债ETF国泰",
+      "action": "SELL",
+      "shares": 100,
+      "signal_date": "20261215",
+      "retries": 0,
+      "reason": "目标仓位收敛(50%→20%, 超额145597元, 本日减48532元)",
+      "order_id": "2a74aed3b2e6b84d95745495"
+    },
+    {
+      "code": "513800",
+      "name": "日本东证指数ETF南方",
+      "action": "SELL",
+      "shares": 3300,
+      "signal_date": "20261215",
+      "retries": 0,
+      "reason": "目标仓位收敛(50%→20%, 超额145597元, 本日减48532元)",
+      "order_id": "092b3d180648e112bd38523d"
+    }
+  ],
   "_cooldowns": {
     "510300": "20261013",
     "513800": "20261102",
@@ -723,7 +754,8 @@
   "_applied_actions": [
     "7a8fda66f69baf1e7ea50a00",
     "1e526ca8841908ec3b8debc6",
-    "beca9933ac70b927339984a0"
+    "beca9933ac70b927339984a0",
+    "f35a33bd1920d74ea25df9a3"
   ],
   "_receivables": [],
   "_order_events": [
@@ -977,51 +1009,14 @@
     }
   ],
   "_execution_receipt": {
-    "date": "20261214",
-    "trades": [
-      {
-        "date": "20261214",
-        "code": "512890",
-        "name": "红利低波ETF华泰柏瑞",
-        "action": "SELL",
-        "price": 1.243,
-        "shares": 3800,
-        "amount": 4717.93,
-        "fee": 5.47,
-        "pnl_pct": 0.53,
-        "realized_pnl": 24.9679,
-        "reason": "目标仓位收敛(51%→40%, 超额53672元, 本日减17891元)",
-        "order_id": "5227b25098fdb9ae1a1bb8eb",
-        "price_basis": "unadjusted",
-        "commission": 5.0,
-        "slippage": 0.4723,
-        "requested_shares": 3800
-      },
-      {
-        "date": "20261214",
-        "code": "513800",
-        "name": "日本东证指数ETF南方",
-        "action": "SELL",
-        "price": 1.721,
-        "shares": 1200,
-        "amount": 2059.99,
-        "fee": 5.21,
-        "pnl_pct": -2.5,
-        "realized_pnl": -52.7457,
-        "reason": "目标仓位收敛(51%→40%, 超额53672元, 本日减17891元)",
-        "order_id": "19b312b08c04b8745f321162",
-        "price_basis": "unadjusted",
-        "commission": 5.0,
-        "slippage": 0.2065,
-        "requested_shares": 1200
-      }
-    ],
+    "date": "20261215",
+    "trades": [],
     "expired": [],
     "dividends": [],
     "warnings": []
   },
   "_session": {
-    "date": "20261214",
+    "date": "20261215",
     "stage": "complete"
   },
   "_research": {
@@ -1066,7 +1061,7 @@
     "reference_start_date": "20261204",
     "reference_initial_capital": 492202.13,
     "reference_strategy_start_assets": 492202.13,
-    "reference_as_of": "20261214"
+    "reference_as_of": "20261215"
   },
   "_research_segments": [
     {
@@ -1092,19 +1087,19 @@
     "buy_date": "20260831",
     "stale_date": "",
     "score_history": [
-      75,
       76,
       77,
       76,
       78,
       78,
-      78
+      78,
+      79
     ],
     "_last_mark": {
-      "price": 1.251,
-      "date": "20261214"
+      "price": 1.25,
+      "date": "20261215"
     },
-    "_score_date": "20261214",
+    "_score_date": "20261215",
     "lots": [
       {
         "shares": 316.54633125181005,
@@ -1163,20 +1158,20 @@
       }
     ],
     "_last_mark": {
-      "price": 136.95,
-      "date": "20261214"
+      "price": 137.008,
+      "date": "20261215"
     },
     "stale_date": "",
     "score_history": [
-      71,
       71,
       72,
       69,
       68,
       66,
-      66
+      66,
+      68
     ],
-    "_score_date": "20261214"
+    "_score_date": "20261215"
   },
   "511010": {
     "shares": 500,
@@ -1196,20 +1191,20 @@
       }
     ],
     "_last_mark": {
-      "price": 142.04,
-      "date": "20261214"
+      "price": 142.107,
+      "date": "20261215"
     },
     "stale_date": "",
     "score_history": [
-      64,
       69,
       70,
       63,
       63,
       64,
+      65,
       65
     ],
-    "_score_date": "20261214"
+    "_score_date": "20261215"
   },
   "513800": {
     "shares": 16700,
@@ -1229,19 +1224,19 @@
       }
     ],
     "_last_mark": {
-      "price": 1.719,
-      "date": "20261214"
+      "price": 1.705,
+      "date": "20261215"
     },
     "stale_date": "",
     "score_history": [
-      70,
       65,
       65,
       73,
       65,
       67,
+      68,
       68
     ],
-    "_score_date": "20261214"
+    "_score_date": "20261215"
   }
 }
