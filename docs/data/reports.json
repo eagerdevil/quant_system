@@ -934,6 +934,17 @@
    "excess_return": 13.05,
    "beat_benchmark": true,
    "stale": ""
+  },
+  {
+   "date": "20261217",
+   "file": "data/report_paper_20261217.json",
+   "updated_at": "2026-12-17T18:17:09.353832",
+   "total_assets": 491380.77,
+   "total_return_pct": -1.72,
+   "benchmark_return": -14.89,
+   "excess_return": 13.16,
+   "beat_benchmark": true,
+   "stale": ""
   }
  ]
 }
