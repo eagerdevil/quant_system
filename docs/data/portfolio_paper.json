@@ -1108,51 +1108,14 @@
     }
   ],
   "_execution_receipt": {
-    "date": "20261217",
-    "trades": [
-      {
-        "date": "20261217",
-        "code": "512890",
-        "name": "红利低波ETF华泰柏瑞",
-        "action": "SELL",
-        "price": 1.237,
-        "shares": 7100,
-        "amount": 8776.82,
-        "fee": 5.88,
-        "pnl_pct": 0.1,
-        "realized_pnl": 8.397,
-        "reason": "目标仓位收敛(43%→20%, 超额113329元, 本日减37776元)",
-        "order_id": "ace1ee905799067082f8ec1d",
-        "price_basis": "unadjusted",
-        "commission": 5.0,
-        "slippage": 0.8783,
-        "requested_shares": 7100
-      },
-      {
-        "date": "20261217",
-        "code": "513800",
-        "name": "日本东证指数ETF南方",
-        "action": "SELL",
-        "price": 1.707,
-        "shares": 2300,
-        "amount": 3920.71,
-        "fee": 5.39,
-        "pnl_pct": -3.18,
-        "realized_pnl": -128.7094,
-        "reason": "目标仓位收敛(43%→20%, 超额113329元, 本日减37776元)",
-        "order_id": "08dec7add128e0148fdab4d1",
-        "price_basis": "unadjusted",
-        "commission": 5.0,
-        "slippage": 0.3926,
-        "requested_shares": 2300
-      }
-    ],
+    "date": "20261218",
+    "trades": [],
     "expired": [],
     "dividends": [],
     "warnings": []
   },
   "_session": {
-    "date": "20261217",
+    "date": "20261218",
     "stage": "complete"
   },
   "_research": {
@@ -1197,7 +1160,7 @@
     "reference_start_date": "20261204",
     "reference_initial_capital": 492202.13,
     "reference_strategy_start_assets": 492202.13,
-    "reference_as_of": "20261217"
+    "reference_as_of": "20261218"
   },
   "_research_segments": [
     {
@@ -1223,19 +1186,19 @@
     "buy_date": "20260831",
     "stale_date": "",
     "score_history": [
-      76,
       78,
       78,
       78,
       79,
       79,
-      74
+      74,
+      72
     ],
     "_last_mark": {
-      "price": 1.231,
-      "date": "20261217"
+      "price": 1.237,
+      "date": "20261218"
     },
-    "_score_date": "20261217",
+    "_score_date": "20261218",
     "lots": [
       {
         "shares": 208.48834668793913,
@@ -1294,20 +1257,20 @@
       }
     ],
     "_last_mark": {
-      "price": 137.143,
-      "date": "20261217"
+      "price": 136.981,
+      "date": "20261218"
     },
     "stale_date": "",
     "score_history": [
-      69,
       68,
       66,
       66,
       68,
       67,
-      65
+      65,
+      71
     ],
-    "_score_date": "20261217"
+    "_score_date": "20261218"
   },
   "511010": {
     "shares": 500,
@@ -1327,20 +1290,20 @@
       }
     ],
     "_last_mark": {
-      "price": 142.14,
-      "date": "20261217"
+      "price": 142.013,
+      "date": "20261218"
     },
     "stale_date": "",
     "score_history": [
-      63,
       63,
       64,
       65,
       65,
       69,
-      68
+      68,
+      71
     ],
-    "_score_date": "20261217"
+    "_score_date": "20261218"
   },
   "513800": {
     "shares": 11100,
@@ -1360,19 +1323,19 @@
       }
     ],
     "_last_mark": {
-      "price": 1.722,
-      "date": "20261217"
+      "price": 1.738,
+      "date": "20261218"
     },
     "stale_date": "",
     "score_history": [
-      73,
       65,
       67,
       68,
       68,
       69,
+      66,
       66
     ],
-    "_score_date": "20261217"
+    "_score_date": "20261218"
   }
 }
