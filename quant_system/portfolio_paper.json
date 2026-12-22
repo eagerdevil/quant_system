@@ -16,7 +16,28 @@
       "note": "8/13策略转向全球宽基ETF，清空待执行行业ETF订单（512800/515650/510880/513800/515220）"
     }
   ],
-  "_pending": [],
+  "_pending": [
+    {
+      "code": "512890",
+      "name": "红利低波ETF华泰柏瑞",
+      "action": "SELL",
+      "shares": 5500,
+      "signal_date": "20261222",
+      "retries": 0,
+      "reason": "目标仓位收敛(40%→20%, 超额99982元, 本日减33327元)",
+      "order_id": "24f975cb28afcbe3746e3cca"
+    },
+    {
+      "code": "513800",
+      "name": "日本东证指数ETF南方",
+      "action": "SELL",
+      "shares": 1800,
+      "signal_date": "20261222",
+      "retries": 0,
+      "reason": "目标仓位收敛(40%→20%, 超额99982元, 本日减33327元)",
+      "order_id": "24090f1eb4f9984e6f6b1231"
+    }
+  ],
   "_cooldowns": {
     "510300": "20261013",
     "513800": "20261102",
@@ -814,9 +835,24 @@
     "7a8fda66f69baf1e7ea50a00",
     "1e526ca8841908ec3b8debc6",
     "beca9933ac70b927339984a0",
-    "f35a33bd1920d74ea25df9a3"
+    "f35a33bd1920d74ea25df9a3",
+    "e05770f34a114acbc534ab4d",
+    "13824cd17dc517698ce411e8"
   ],
-  "_receivables": [],
+  "_receivables": [
+    {
+      "event_id": "e05770f34a114acbc534ab4d",
+      "code": "511010",
+      "amount": 554.2,
+      "pay_date": "20261225"
+    },
+    {
+      "event_id": "13824cd17dc517698ce411e8",
+      "code": "511260",
+      "amount": 1019.05,
+      "pay_date": "20261223"
+    }
+  ],
   "_order_events": [
     {
       "order_id": "560d2bf4658e9e93b06be56d",
@@ -1108,14 +1144,39 @@
     }
   ],
   "_execution_receipt": {
-    "date": "20261221",
+    "date": "20261222",
     "trades": [],
     "expired": [],
-    "dividends": [],
+    "dividends": [
+      {
+        "code": "511010",
+        "kind": "dividend",
+        "record_date": "20261221",
+        "ex_date": "20261222",
+        "pay_date": "20261225",
+        "cash_per_share": 1.1084,
+        "source_url": "https://fundf10.eastmoney.com/fhsp_511010.html",
+        "event_id": "e05770f34a114acbc534ab4d",
+        "eligible_shares": 500,
+        "amount": 554.2
+      },
+      {
+        "code": "511260",
+        "kind": "dividend",
+        "record_date": "20261222",
+        "ex_date": "20261222",
+        "pay_date": "20261223",
+        "cash_per_share": 2.0381,
+        "source_url": "https://fundf10.eastmoney.com/fhsp_511260.html",
+        "event_id": "13824cd17dc517698ce411e8",
+        "eligible_shares": 500,
+        "amount": 1019.05
+      }
+    ],
     "warnings": []
   },
   "_session": {
-    "date": "20261221",
+    "date": "20261222",
     "stage": "complete"
   },
   "_research": {
@@ -1153,14 +1214,16 @@
         "buy_date": "20261204"
       },
       "_applied_actions": [
-        "beca9933ac70b927339984a0"
+        "beca9933ac70b927339984a0",
+        "e05770f34a114acbc534ab4d",
+        "13824cd17dc517698ce411e8"
       ],
       "_receivables": []
     },
     "reference_start_date": "20261204",
     "reference_initial_capital": 492202.13,
     "reference_strategy_start_assets": 492202.13,
-    "reference_as_of": "20261221"
+    "reference_as_of": "20261222"
   },
   "_research_segments": [
     {
@@ -1187,18 +1250,18 @@
     "stale_date": "",
     "score_history": [
       78,
-      78,
       79,
       79,
       74,
       72,
-      74
+      74,
+      71
     ],
     "_last_mark": {
-      "price": 1.226,
-      "date": "20261221"
+      "price": 1.237,
+      "date": "20261222"
     },
-    "_score_date": "20261221",
+    "_score_date": "20261222",
     "lots": [
       {
         "shares": 208.48834668793913,
@@ -1238,7 +1301,7 @@
     "name": "十年国债ETF国泰",
     "buy_date": "20261112",
     "economic_cost": 136.04982299999998,
-    "stop_reference_cost": 136.00222222222223,
+    "stop_reference_cost": 133.96412222222222,
     "last_buy_date": "20261201",
     "lots": [
       {
@@ -1257,20 +1320,20 @@
       }
     ],
     "_last_mark": {
-      "price": 136.784,
-      "date": "20261221"
+      "price": 134.905,
+      "date": "20261222"
     },
     "stale_date": "",
     "score_history": [
-      66,
       66,
       68,
       67,
       65,
       71,
-      75
+      75,
+      70
     ],
-    "_score_date": "20261221"
+    "_score_date": "20261222"
   },
   "511010": {
     "shares": 500,
@@ -1278,7 +1341,7 @@
     "name": "国债ETF国泰",
     "buy_date": "20261201",
     "economic_cost": 141.5235159,
-    "stop_reference_cost": 141.474,
+    "stop_reference_cost": 140.3656,
     "last_buy_date": "20261201",
     "lots": [
       {
@@ -1290,20 +1353,20 @@
       }
     ],
     "_last_mark": {
-      "price": 141.922,
-      "date": "20261221"
+      "price": 140.799,
+      "date": "20261222"
     },
     "stale_date": "",
     "score_history": [
-      64,
       65,
       65,
       69,
       68,
       71,
-      73
+      73,
+      72
     ],
-    "_score_date": "20261221"
+    "_score_date": "20261222"
   },
   "513800": {
     "shares": 11100,
@@ -1323,19 +1386,19 @@
       }
     ],
     "_last_mark": {
-      "price": 1.763,
-      "date": "20261221"
+      "price": 1.767,
+      "date": "20261222"
     },
     "stale_date": "",
     "score_history": [
-      67,
       68,
       68,
       69,
       66,
       66,
+      65,
       65
     ],
-    "_score_date": "20261221"
+    "_score_date": "20261222"
   }
 }
