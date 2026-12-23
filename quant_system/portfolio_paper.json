@@ -1,7 +1,7 @@
 {
   "_comment": "模拟盘虚拟账户（与 portfolio.json 完全隔离）| 初始资金10万 | 由 paper_trading.py 每日18:10自动运行",
   "_initial_capital": 500000.0,
-  "_available_cash": 292248.27423000004,
+  "_available_cash": 303229.42692000006,
   "_cash_flows": [
     {
       "date": "20260812",
@@ -21,21 +21,21 @@
       "code": "512890",
       "name": "红利低波ETF华泰柏瑞",
       "action": "SELL",
-      "shares": 5500,
-      "signal_date": "20261222",
+      "shares": 4300,
+      "signal_date": "20261223",
       "retries": 0,
-      "reason": "目标仓位收敛(40%→20%, 超额99982元, 本日减33327元)",
-      "order_id": "24f975cb28afcbe3746e3cca"
+      "reason": "目标仓位收敛(38%→20%, 超额89827元, 本日减29942元)",
+      "order_id": "5e2f18a77ceef9700268a28e"
     },
     {
       "code": "513800",
       "name": "日本东证指数ETF南方",
       "action": "SELL",
-      "shares": 1800,
-      "signal_date": "20261222",
+      "shares": 1400,
+      "signal_date": "20261223",
       "retries": 0,
-      "reason": "目标仓位收敛(40%→20%, 超额99982元, 本日减33327元)",
-      "order_id": "24090f1eb4f9984e6f6b1231"
+      "reason": "目标仓位收敛(38%→20%, 超额89827元, 本日减29942元)",
+      "order_id": "23f623fea3160cba4118bd1c"
     }
   ],
   "_cooldowns": {
@@ -828,6 +828,42 @@
       "commission": 5.0,
       "slippage": 0.3926,
       "requested_shares": 2300
+    },
+    {
+      "date": "20261223",
+      "code": "512890",
+      "name": "红利低波ETF华泰柏瑞",
+      "action": "SELL",
+      "price": 1.235,
+      "shares": 5500,
+      "amount": 6786.82,
+      "fee": 5.68,
+      "pnl_pct": -0.08,
+      "realized_pnl": -5.621,
+      "reason": "目标仓位收敛(40%→20%, 超额99982元, 本日减33327元)",
+      "order_id": "24f975cb28afcbe3746e3cca",
+      "price_basis": "unadjusted",
+      "commission": 5.0,
+      "slippage": 0.6793,
+      "requested_shares": 5500
+    },
+    {
+      "date": "20261223",
+      "code": "513800",
+      "name": "日本东证指数ETF南方",
+      "action": "SELL",
+      "price": 1.767,
+      "shares": 1800,
+      "amount": 3175.28,
+      "fee": 5.32,
+      "pnl_pct": 0.19,
+      "realized_pnl": 6.1731,
+      "reason": "目标仓位收敛(40%→20%, 超额99982元, 本日减33327元)",
+      "order_id": "24090f1eb4f9984e6f6b1231",
+      "price_basis": "unadjusted",
+      "commission": 5.0,
+      "slippage": 0.3181,
+      "requested_shares": 1800
     }
   ],
   "_corporate_action_start": "20261014",
@@ -845,12 +881,6 @@
       "code": "511010",
       "amount": 554.2,
       "pay_date": "20261225"
-    },
-    {
-      "event_id": "13824cd17dc517698ce411e8",
-      "code": "511260",
-      "amount": 1019.05,
-      "pay_date": "20261223"
     }
   ],
   "_order_events": [
@@ -1141,42 +1171,70 @@
       "reason": "按现金与仓位约束成交；余量取消",
       "date": "20261217",
       "filled_shares": 2300
+    },
+    {
+      "order_id": "24f975cb28afcbe3746e3cca",
+      "code": "512890",
+      "status": "filled",
+      "reason": "按现金与仓位约束成交；余量取消",
+      "date": "20261223",
+      "filled_shares": 5500
+    },
+    {
+      "order_id": "24090f1eb4f9984e6f6b1231",
+      "code": "513800",
+      "status": "filled",
+      "reason": "按现金与仓位约束成交；余量取消",
+      "date": "20261223",
+      "filled_shares": 1800
     }
   ],
   "_execution_receipt": {
-    "date": "20261222",
-    "trades": [],
-    "expired": [],
-    "dividends": [
+    "date": "20261223",
+    "trades": [
       {
-        "code": "511010",
-        "kind": "dividend",
-        "record_date": "20261221",
-        "ex_date": "20261222",
-        "pay_date": "20261225",
-        "cash_per_share": 1.1084,
-        "source_url": "https://fundf10.eastmoney.com/fhsp_511010.html",
-        "event_id": "e05770f34a114acbc534ab4d",
-        "eligible_shares": 500,
-        "amount": 554.2
+        "date": "20261223",
+        "code": "512890",
+        "name": "红利低波ETF华泰柏瑞",
+        "action": "SELL",
+        "price": 1.235,
+        "shares": 5500,
+        "amount": 6786.82,
+        "fee": 5.68,
+        "pnl_pct": -0.08,
+        "realized_pnl": -5.621,
+        "reason": "目标仓位收敛(40%→20%, 超额99982元, 本日减33327元)",
+        "order_id": "24f975cb28afcbe3746e3cca",
+        "price_basis": "unadjusted",
+        "commission": 5.0,
+        "slippage": 0.6793,
+        "requested_shares": 5500
       },
       {
-        "code": "511260",
-        "kind": "dividend",
-        "record_date": "20261222",
-        "ex_date": "20261222",
-        "pay_date": "20261223",
-        "cash_per_share": 2.0381,
-        "source_url": "https://fundf10.eastmoney.com/fhsp_511260.html",
-        "event_id": "13824cd17dc517698ce411e8",
-        "eligible_shares": 500,
-        "amount": 1019.05
+        "date": "20261223",
+        "code": "513800",
+        "name": "日本东证指数ETF南方",
+        "action": "SELL",
+        "price": 1.767,
+        "shares": 1800,
+        "amount": 3175.28,
+        "fee": 5.32,
+        "pnl_pct": 0.19,
+        "realized_pnl": 6.1731,
+        "reason": "目标仓位收敛(40%→20%, 超额99982元, 本日减33327元)",
+        "order_id": "24090f1eb4f9984e6f6b1231",
+        "price_basis": "unadjusted",
+        "commission": 5.0,
+        "slippage": 0.3181,
+        "requested_shares": 1800
       }
     ],
+    "expired": [],
+    "dividends": [],
     "warnings": []
   },
   "_session": {
-    "date": "20261222",
+    "date": "20261223",
     "stage": "complete"
   },
   "_research": {
@@ -1223,7 +1281,7 @@
     "reference_start_date": "20261204",
     "reference_initial_capital": 492202.13,
     "reference_strategy_start_assets": 492202.13,
-    "reference_as_of": "20261222"
+    "reference_as_of": "20261223"
   },
   "_research_segments": [
     {
@@ -1243,48 +1301,48 @@
     }
   ],
   "512890": {
-    "shares": 32800,
+    "shares": 27300,
     "cost": 1.234559942279649,
     "name": "红利低波ETF华泰柏瑞",
     "buy_date": "20260831",
     "stale_date": "",
     "score_history": [
-      78,
       79,
       79,
       74,
       72,
       74,
-      71
+      71,
+      69
     ],
     "_last_mark": {
-      "price": 1.237,
-      "date": "20261222"
+      "price": 1.246,
+      "date": "20261223"
     },
-    "_score_date": "20261222",
+    "_score_date": "20261223",
     "lots": [
       {
-        "shares": 208.48834668793913,
+        "shares": 173.5284105055103,
         "cost": 1.184,
         "date": "20260831",
         "note": "迁移旧持仓；旧买入费用未追溯分摊"
       },
       {
-        "shares": 10785.797135322719,
+        "shares": 8977.203103485068,
         "cost": 1.232,
         "date": "20261109",
         "order_id": "e6d22a664fa9759e3f150333",
         "fee": 33.46112000000721
       },
       {
-        "shares": 2835.4415149559727,
+        "shares": 2359.986382874941,
         "cost": 1.225,
         "date": "20261112",
         "order_id": "6d4942cb0097e6a01263cd53",
         "fee": 8.746500000001106
       },
       {
-        "shares": 18970.273003033362,
+        "shares": 15789.282103134474,
         "cost": 1.238,
         "date": "20261201",
         "order_id": "cdf2df07f1c38f9c3941b9ed",
@@ -1320,20 +1378,20 @@
       }
     ],
     "_last_mark": {
-      "price": 134.905,
-      "date": "20261222"
+      "price": 134.764,
+      "date": "20261223"
     },
     "stale_date": "",
     "score_history": [
-      66,
       68,
       67,
       65,
       71,
       75,
-      70
+      70,
+      71
     ],
-    "_score_date": "20261222"
+    "_score_date": "20261223"
   },
   "511010": {
     "shares": 500,
@@ -1353,23 +1411,23 @@
       }
     ],
     "_last_mark": {
-      "price": 140.799,
-      "date": "20261222"
+      "price": 140.726,
+      "date": "20261223"
     },
     "stale_date": "",
     "score_history": [
-      65,
       65,
       69,
       68,
       71,
       73,
-      72
+      72,
+      74
     ],
-    "_score_date": "20261222"
+    "_score_date": "20261223"
   },
   "513800": {
-    "shares": 11100,
+    "shares": 9300,
     "cost": 1.76,
     "name": "日本东证指数ETF南方",
     "buy_date": "20261201",
@@ -1378,7 +1436,7 @@
     "last_buy_date": "20261201",
     "lots": [
       {
-        "shares": 11100.0,
+        "shares": 9300.0,
         "cost": 1.76,
         "date": "20261201",
         "order_id": "c5626893b1f8fd27736c88f2",
@@ -1386,19 +1444,19 @@
       }
     ],
     "_last_mark": {
-      "price": 1.767,
-      "date": "20261222"
+      "price": 1.756,
+      "date": "20261223"
     },
     "stale_date": "",
     "score_history": [
-      68,
       68,
       69,
       66,
       66,
       65,
-      65
+      65,
+      73
     ],
-    "_score_date": "20261222"
+    "_score_date": "20261223"
   }
 }
