@@ -162,7 +162,7 @@ class TestTotalPnlRendering:
     def test_html_report_contains_total_pnl(self):
         html = generate_html_report(_sample_report())
         assert "总盈亏" in html
-        assert "+5352.84元" in html
+        assert "+5,352.84元" in html
 
     def test_html_report_no_flows_shows_dash(self):
         r = _sample_report()
@@ -176,11 +176,11 @@ class TestTotalPnlRendering:
     def test_wechat_markdown_contains_total_pnl(self):
         md = generate_wechat_markdown(_sample_report())
         assert "总盈亏" in md
-        assert "+5352.84元" in md
+        assert "+5,352.84元" in md
 
 
 class TestDcaReportRendering:
-    def test_watchlist_is_rendered_as_dca_reference_not_buy_grade(self):
+    def test_watchlist_and_scores_are_not_rendered_in_brief(self):
         report = _sample_report()
         report["scores"] = [{
             "code": "159659", "name": "纳指ETF", "score": 84, "price": 1.25,
@@ -195,9 +195,9 @@ class TestDcaReportRendering:
         }]
         html = generate_html_report(report)
         md = generate_wechat_markdown(report)
-        assert "ETF 观察池" in html
-        assert "基础定投可照常" not in html
-        assert "数据不足" in html
-        assert "ETF观察池" in md
-        assert "基础定投可照常" not in md
-        assert "🟢可买入" not in md
+        for doc in (html, md):
+            assert "ETF 观察池" not in doc and "ETF观察池" not in doc
+            assert "基础定投可照常" not in doc
+            assert "技术分" not in doc and "评分" not in doc
+            assert "🟢可买入" not in doc
+            assert "总资产" in doc

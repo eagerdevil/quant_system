@@ -173,13 +173,8 @@ async function toggleDetail(item, r) {
     const rep = await fetchJSON(r.file);
     const detail = document.createElement("div");
     detail.className = "report-detail";
-    // 文本版报告 + 关键结构化信息
-    let txt = rep.report || "";
-    if (rep.scores && rep.scores.length) {
-      const top = rep.scores.slice().sort((a, b) => (b.score || 0) - (a.score || 0)).slice(0, 10);
-      txt += "\n\n【评分 TOP10】\n" + top.map(s => `${s.code} ${s.name} 评分${s.score} ${s.grade || ""}`).join("\n");
-    }
-    detail.textContent = txt;
+    // 文本版报告（已改为账户简报，不再附带观察池评分）
+    detail.textContent = rep.report || "";
     item.after(detail);
     detail.scrollIntoView({ block: "nearest" });
   } catch (e) {

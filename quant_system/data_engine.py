@@ -6,7 +6,7 @@
 数据源：东方财富 API（主）+ 腾讯/新浪 API（备用）
 """
 import json, urllib.request, time, sys, re, os, logging
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 import numpy as np
 
 logger = logging.getLogger(__name__)
@@ -271,6 +271,102 @@ def get_all_index_data(days=120):
         if data:
             result[code] = {"name": name, "data": data}
     return result
+
+
+# ============================================================
+# 1b. 隔夜美股主要指数（简报用）
+# ============================================================
+US_INDEX_SYMBOLS = [
+    ("usDJI", "DJI", "道琼斯"),
+    ("usINX", "SPX", "标普500"),
+    ("usIXIC", "IXIC", "纳斯达克"),
+]
+
+
+def _parse_tencent_us_indices(text):
+    """解析腾讯美股指数行情（v_usDJI="200~道琼斯~.DJI~价格~昨收~..."）。"""
+    result = []
+    for symbol, code, default_name in US_INDEX_SYMBOLS:
+        marker = f"v_{symbol}="
+        pos = text.find(marker)
+        if pos < 0:
+            continue
+        start = text.find('"', pos)
+        end = text.find('"', start + 1)
+        if start < 0 or end < 0:
+            continue
+        fields = text[start + 1:end].split("~")
+        if len(fields) < 33:
+            continue
+        price = _to_float(fields[3])
+        prev_close = _to_float(fields[4])
+        change_pct = _to_float(fields[32])
+        if change_pct == 0 and price > 0 and prev_close > 0:
+            change_pct = (price / prev_close - 1) * 100
+        if price <= 0:
+            continue
+        raw_date = fields[30][:10] if len(fields[30]) >= 10 else ""
+        result.append({
+            "code": code,
+            "name": fields[1] or default_name,
+            "price": round(price, 2),
+            "change_pct": round(change_pct, 2),
+            "date": raw_date.replace("-", ""),
+            "source": "tencent",
+        })
+    return result
+
+
+def fetch_us_index_snapshot():
+    """获取最近一个美股交易日三大指数涨跌（道指/标普500/纳指综合）。
+
+    腾讯行情为主（含美东交易日日期，且对 GitHub Actions 美国 IP 友好），
+    东方财富为备用。失败返回空列表，不阻塞日报其余内容。
+    """
+    try:
+        url = "https://qt.gtimg.cn/q=usDJI,usINX,usIXIC"
+        req = urllib.request.Request(url, headers={
+            "User-Agent": "Mozilla/5.0", "Referer": "https://gu.qq.com/"})
+        with urllib.request.urlopen(req, timeout=8) as resp:
+            text = resp.read().decode("gbk", errors="ignore")
+        rows = _parse_tencent_us_indices(text)
+        if rows:
+            return rows
+    except Exception as e:
+        logger.info(f"  [US MARKET] 腾讯获取失败: {e}")
+
+    try:
+        url = ("https://push2.eastmoney.com/api/qt/ulist.np/get?fltt=2"
+               "&secids=100.DJIA,100.SPX,100.NDX&fields=f2,f3,f4,f12,f14,f124")
+        req = urllib.request.Request(url, headers={
+            "User-Agent": "Mozilla/5.0", "Referer": "https://quote.eastmoney.com/"})
+        with urllib.request.urlopen(req, timeout=8) as resp:
+            payload = json.loads(resp.read().decode("utf-8", errors="ignore"))
+        rows = []
+        for item in ((payload.get("data") or {}).get("diff") or []):
+            price = _to_float(item.get("f2"))
+            if price <= 0:
+                continue
+            date = ""
+            ts = item.get("f124")
+            if isinstance(ts, (int, float)) and ts > 0:
+                date = (datetime.fromtimestamp(ts, timezone.utc)
+                        - timedelta(hours=5)).strftime("%Y%m%d")
+            rows.append({
+                "code": item.get("f12"),
+                "name": item.get("f14") or item.get("f12"),
+                "price": round(price, 2),
+                "change_pct": round(_to_float(item.get("f3")), 2),
+                "date": date,
+                "source": "eastmoney",
+            })
+        order = {"DJIA": 0, "SPX": 1, "NDX": 2}
+        rows.sort(key=lambda r: order.get(r["code"], 9))
+        if rows:
+            return rows
+    except Exception as e:
+        logger.info(f"  [US MARKET] 东财备用失败: {e}")
+    return []
 
 # ============================================================
 # 2. 申万一级行业指数
@@ -1572,6 +1668,10 @@ def collect_all_data(etf_codes=None, stock_codes=None, sequential=True, stock_na
     # P1修复: 60根不够quant_engine S2信号(需>=61根算MA60今昨对比), 60根时S2恒缺失→force_cap压仓死代码
     logger.info("  -> 指数日线...")
     result["indices"] = get_all_index_data(70)
+
+    # 隔夜美股（供每日简报展示；失败不影响主流程）
+    logger.info("  -> 隔夜美股...")
+    result["us_market"] = fetch_us_index_snapshot()
 
     # 宏观数据
     logger.info("  -> 宏观数据...")

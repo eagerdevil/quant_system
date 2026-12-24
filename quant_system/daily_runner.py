@@ -118,6 +118,7 @@ def assemble_long_term_output(scores, timing, portfolio, port_summary, all_data,
     from daily_brief import market_snapshot, render_daily_text
     output = {'date': today, 'timestamp': datetime.now().isoformat(), 'mode': 'long_term',
             'market_snapshot': market_snapshot(all_data.get('indices', {}), today),
+            'us_market': all_data.get('us_market') or [],
             'timing': timing, 'scores': scores, 'portfolio': port_summary,
             'stale_codes': sorted(stale), 'plan': long_term['plan'], 'long_term': long_term,
             'benchmark': {'available': False, 'message': '跨资产组合暂不与沪深300直接比较；使用同现金流定投对照研究'},

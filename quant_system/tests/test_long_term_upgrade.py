@@ -43,7 +43,7 @@ def test_start_day_deposit_not_double_subtracted():
 
 
 @pytest.mark.parametrize('flows', [
-    [{'date': '20261013', 'type': 'withdraw', 'amount': 12.34, 'note': '占位待核对'}],
+    [{'date': '20261013', 'type': 'withdraw', 'amount': 79.95, 'note': '占位待核对'}],
     [{'date': '20261013', 'type': 'deposit', 'amount': float('nan')}],
 ])
 def test_unreconciled_or_invalid_flow_suppresses_performance(flows):
@@ -184,7 +184,7 @@ def test_single_company_concentration_cannot_receive_perfect_score():
 def test_independent_performance_summary_uses_flow_reconciliation(tmp_path):
     from performance_tracker import generate_performance_summary
     (tmp_path/'portfolio.json').write_text(json.dumps({'_cash_flows':[
-        {'date':'20261013','type':'withdraw','amount':12.34,'note':'占位'}]}),encoding='utf-8')
+        {'date':'20261013','type':'withdraw','amount':79.95,'note':'占位'}]}),encoding='utf-8')
     assert '待核对' in generate_performance_summary(str(tmp_path))
 
 
@@ -213,8 +213,12 @@ def test_live_rendering_has_no_legacy_orders_or_probability():
 
 def test_html_escapes_data():
     c,s,*_=setup_account()
-    s['name']='<script>alert(1)</script>'
-    html=render_long_term_html({'long_term':build(score=s)})
+    report={'long_term':build(score=s),'portfolio':{
+        'total_assets':100.0,'total_value':100.0,'available_cash':0.0,
+        'holdings':[{'code':'510300','name':'<script>alert(1)</script>','shares':100,
+                     'cost':1.0,'price':1.0,'prev_close':1.0,'value':100.0,'pnl':0.0,
+                     'pnl_pct':0.0,'daily_pnl':0.0,'daily_pnl_pct':0.0,'weight':100.0}]}}
+    html=render_long_term_html(report)
     assert '<script>' not in html and '&lt;script&gt;' in html
 
 
@@ -249,7 +253,8 @@ def test_live_main_uses_long_term_path_without_orders_or_email(monkeypatch,tmp_p
     assert output['mode']=='long_term'
     assert output['scores'][0]['dca_guidance']['long_term_fit'].startswith('基础资料已核验')
     assert output['plan']['buy_list']==output['plan']['sell_list']==[]
-    assert '长期ETF观察日报' in (tmp_path/'report_20261015.html').read_text(encoding='utf-8')
+    html=(tmp_path/'report_20261015.html').read_text(encoding='utf-8')
+    assert 'A股量化日报' in html and 'ETF 观察池' not in html
 
 
 def dataset():
