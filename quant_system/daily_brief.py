@@ -273,7 +273,11 @@ def us_index_rows(report):
             'code': str(item.get('code') or ''),
             'name': str(item.get('name') or item.get('code') or '美股指数'),
             'price': number(item.get('price')),
+            'prev_close': number(item.get('prev_close')),
+            'change': number(item.get('change')),
             'change_pct': change,
+            'high': number(item.get('high')),
+            'low': number(item.get('low')),
             'date': str(item.get('date') or '').replace('-', ''),
         })
     return rows
@@ -295,13 +299,13 @@ def us_market_comment(report):
     values = [r['change_pct'] for r in rows]
     up = sum(1 for v in values if v > 0.05)
     down = sum(1 for v in values if v < -0.05)
-    prefix = '隔夜美股三大指数' if len(rows) >= 3 else '隔夜美股'
+    prefix = '隔夜美股主要指数' if len(rows) >= 3 else '隔夜美股'
     if all(abs(v) <= 0.05 for v in values):
         headline = prefix + '窄幅波动'
     elif up == len(values):
-        headline = prefix + '收涨'
+        headline = prefix + '全线上涨'
     elif down == len(values):
-        headline = prefix + '收跌'
+        headline = prefix + '全线收跌'
     elif up > down:
         headline = prefix + '多数上涨'
     elif down > up:
@@ -311,10 +315,82 @@ def us_market_comment(report):
     lead = max(rows, key=lambda r: r['change_pct'])
     lag = min(rows, key=lambda r: r['change_pct'])
     if up == len(values) and lead['change_pct'] >= 0.3:
-        headline += f'，{lead["name"]}领涨（{lead["change_pct"]:+.2f}%）'
+        headline += f'，{lead["name"]} {lead["change_pct"]:+.2f}% 领涨'
+        if lag['change_pct'] <= lead['change_pct'] - 0.3 and len(rows) >= 3:
+            headline += f'，{lag["name"]} {lag["change_pct"]:+.2f}% 相对落后'
     elif down == len(values) and lag['change_pct'] <= -0.3:
-        headline += f'，{lag["name"]}跌幅居前（{lag["change_pct"]:+.2f}%）'
+        headline += f'，{lag["name"]} {lag["change_pct"]:+.2f}% 跌幅居前'
+        if lead['change_pct'] >= lag['change_pct'] + 0.3 and len(rows) >= 3:
+            headline += f'，{lead["name"]} {lead["change_pct"]:+.2f}% 相对抗跌'
+    elif len(rows) >= 2:
+        headline += f'，{lead["name"]} {lead["change_pct"]:+.2f}% 领先、{lag["name"]} {lag["change_pct"]:+.2f}% 落后'
+
+    # 风格：纳指/纳指100 与道指对比
+    tech = [r for r in rows if r['code'] in ('NDX100', 'IXIC')]
+    value_row = next((r for r in rows if r['code'] == 'DJI'), None)
+    if tech and value_row and len(rows) >= 3:
+        tech_best = max(r['change_pct'] for r in tech)
+        if tech_best - value_row['change_pct'] >= 0.3 and tech_best > 0:
+            headline += '，科技成长风格更强'
+        elif value_row['change_pct'] - tech_best >= 0.3 and value_row['change_pct'] > 0:
+            headline += '，价值蓝筹相对占优'
+
+    # 收盘位置：用 (收盘-最低)/(最高-最低) 判断是否收在日内高位/低位
+    positions = []
+    for r in rows:
+        if r['price'] is not None and r['high'] is not None and r['low'] is not None and r['high'] > r['low']:
+            positions.append((r['price'] - r['low']) / (r['high'] - r['low']))
+    if positions:
+        avg_pos = sum(positions) / len(positions)
+        if avg_pos >= 0.75:
+            headline += '，尾盘接近日内高位'
+        elif avg_pos <= 0.25:
+            headline += '，尾盘接近日内低位'
+        else:
+            headline += '，收于日内中枢附近'
     return headline + '。'
+
+
+US_EXPOSURE_CODES = {'159529', '513650', '513870', '159659', '513500', '513100', '159941'}
+
+
+def us_holdings_comment(report):
+    rows = holdings_rows(report)
+    us_rows = [r for r in rows if r['code'] in US_EXPOSURE_CODES]
+    if not us_rows:
+        if report.get('type') == 'paper':
+            return '持仓映射：模拟盘当前无美股直接持仓，隔夜美股主要影响 A 股/港股风险偏好。'
+        return '持仓映射：当前持仓无美股直接相关标的。'
+    weight = sum(r['weight'] or 0 for r in us_rows)
+    names = '、'.join(r['name'] for r in us_rows)
+    us_data = us_index_rows(report)
+    if us_data:
+        avg = sum(r['change_pct'] for r in us_data) / len(us_data)
+    else:
+        avg = None
+    if avg is None:
+        effect = '隔夜美股走势会传导至这部分持仓净值'
+    elif avg > 0.3:
+        effect = '隔夜走强对这部分持仓净值偏正面'
+    elif avg < -0.3:
+        effect = '隔夜走弱对这部分持仓净值偏负面'
+    else:
+        effect = '隔夜波动有限，对这部分持仓净值影响中性'
+    text = f'持仓映射：美股相关持仓合计 {weight:.1f}%（{names}），{effect}。'
+    codes = {r['code'] for r in us_rows}
+    premium_names = []
+    for s in report.get('scores') or []:
+        code = str(s.get('code', ''))
+        if code not in codes:
+            continue
+        premium = number((s.get('premium_info') or {}).get('premium_pct'))
+        if premium is not None and premium >= 8.0:
+            premium_names.append((premium, code))
+    if premium_names:
+        text += '部分相关品种溢价偏高，价格波动可能放大，不宜追涨。'
+    elif us_data:
+        text += '当前相关持仓溢价不高，净值传导相对直接。'
+    return text
 
 
 def brief_notes(report):
@@ -430,6 +506,7 @@ def render_daily_text(report):
         lines.append(' · '.join(f"{r['name']} {pct(r['change_pct'])}" for r in us_rows)
                      + f"（{us_session_label(report)}）")
         lines.append(us_market_comment(report))
+        lines.append(us_holdings_comment(report))
     else:
         lines.append('隔夜美股数据暂缺。')
 
@@ -477,11 +554,12 @@ td{padding:11px 8px;border-top:1px solid #eef1f5;text-align:right;white-space:no
 .mhead{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:12px}
 .mdate{font-size:11px;color:#8a94a6;white-space:nowrap}
 .mgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
-.mgrid.us{grid-template-columns:repeat(3,1fr)}
 .mitem{background:#f7f9fb;border-radius:9px;padding:9px 10px;min-width:0}
 .mitem .n{font-size:11px;color:#7c8aa0;white-space:nowrap}
 .mitem .v{font-size:16px;font-weight:700;margin-top:1px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.mitem .p{font-size:10px;color:#8a94a6;margin-top:1px;font-variant-numeric:tabular-nums;white-space:nowrap}
 .comment{font-size:12px;line-height:1.7;color:#5d6878;margin:12px 0 0}
+.comment+.comment{margin-top:5px}
 .advice ul{margin:0;padding:0;list-style:none}
 .advice li{position:relative;padding:8px 0 8px 18px;font-size:13px;line-height:1.65;border-top:1px solid #eef1f5}
 .advice li:first-child{border-top:0;padding-top:2px}
@@ -620,15 +698,26 @@ def render_daily_html(report):
         f'<span class="mdate">{e(us_session_label(report))}</span></div>'
     )
     if us_rows:
-        parts.append('<div class="mgrid us">')
+        parts.append('<div class="mgrid">')
         for r in us_rows:
+            sub_parts = []
+            if r['price'] is not None:
+                sub_parts.append(f"{r['price']:,.2f}")
+            if r['change'] is not None:
+                sub_parts.append(f"{r['change']:+,.2f}")
+            sub_line = ' · '.join(sub_parts)
+            sub_html = f'<div class="p">{e(sub_line)}</div>' if sub_line else ''
             parts.append(f'<div class="mitem"><div class="n">{e(r["name"])}</div>'
-                         f'<div class="v {tone(r["change_pct"])}">{e(pct(r["change_pct"]))}</div></div>')
+                         f'<div class="v {tone(r["change_pct"])}">{e(pct(r["change_pct"]))}</div>'
+                         f'{sub_html}</div>')
         parts.append('</div>')
     else:
-        parts.append('<div class="mgrid us"><div class="mitem"><div class="n">道琼斯 / 标普500 / 纳斯达克</div>'
+        parts.append('<div class="mgrid"><div class="mitem"><div class="n">道琼斯 / 标普500 / 纳斯达克</div>'
                      '<div class="v flat">数据暂缺</div></div></div>')
-    parts.append(f'<p class="comment">{e(us_market_comment(report))}</p></div></section>')
+    parts.append(f'<p class="comment">{e(us_market_comment(report))}</p>')
+    if us_rows:
+        parts.append(f'<p class="comment">{e(us_holdings_comment(report))}</p>')
+    parts.append('</div></section>')
 
     # 4) Short suggestions
     parts.append('<section class="card advice"><h2>今日建议</h2><ul>')

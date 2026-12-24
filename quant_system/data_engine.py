@@ -280,11 +280,12 @@ US_INDEX_SYMBOLS = [
     ("usDJI", "DJI", "道琼斯"),
     ("usINX", "SPX", "标普500"),
     ("usIXIC", "IXIC", "纳斯达克"),
+    ("usNDX", "NDX100", "纳斯达克100"),
 ]
 
 
 def _parse_tencent_us_indices(text):
-    """解析腾讯美股指数行情（v_usDJI="200~道琼斯~.DJI~价格~昨收~..."）。"""
+    """解析腾讯美股指数行情（v_usDJI="200~道琼斯~.DJI~价格~昨收~...~时间~涨跌~涨跌幅~最高~最低"）。"""
     result = []
     for symbol, code, default_name in US_INDEX_SYMBOLS:
         marker = f"v_{symbol}="
@@ -301,16 +302,23 @@ def _parse_tencent_us_indices(text):
         price = _to_float(fields[3])
         prev_close = _to_float(fields[4])
         change_pct = _to_float(fields[32])
+        change = _to_float(fields[31]) if len(fields) > 31 else price - prev_close
         if change_pct == 0 and price > 0 and prev_close > 0:
             change_pct = (price / prev_close - 1) * 100
         if price <= 0:
             continue
+        high = _to_float(fields[33]) if len(fields) > 33 else 0.0
+        low = _to_float(fields[34]) if len(fields) > 34 else 0.0
         raw_date = fields[30][:10] if len(fields[30]) >= 10 else ""
         result.append({
             "code": code,
             "name": fields[1] or default_name,
             "price": round(price, 2),
+            "prev_close": round(prev_close, 2) if prev_close else None,
+            "change": round(change, 2),
             "change_pct": round(change_pct, 2),
+            "high": round(high, 2) if high > 0 else None,
+            "low": round(low, 2) if low > 0 else None,
             "date": raw_date.replace("-", ""),
             "source": "tencent",
         })
@@ -318,13 +326,13 @@ def _parse_tencent_us_indices(text):
 
 
 def fetch_us_index_snapshot():
-    """获取最近一个美股交易日三大指数涨跌（道指/标普500/纳指综合）。
+    """获取最近一个美股交易日主要指数涨跌（道指/标普500/纳指综合/纳指100）。
 
     腾讯行情为主（含美东交易日日期，且对 GitHub Actions 美国 IP 友好），
     东方财富为备用。失败返回空列表，不阻塞日报其余内容。
     """
     try:
-        url = "https://qt.gtimg.cn/q=usDJI,usINX,usIXIC"
+        url = "https://qt.gtimg.cn/q=usDJI,usINX,usIXIC,usNDX"
         req = urllib.request.Request(url, headers={
             "User-Agent": "Mozilla/5.0", "Referer": "https://gu.qq.com/"})
         with urllib.request.urlopen(req, timeout=8) as resp:
@@ -337,7 +345,8 @@ def fetch_us_index_snapshot():
 
     try:
         url = ("https://push2.eastmoney.com/api/qt/ulist.np/get?fltt=2"
-               "&secids=100.DJIA,100.SPX,100.NDX&fields=f2,f3,f4,f12,f14,f124")
+               "&secids=100.DJIA,100.SPX,100.NDX,100.NDX100"
+               "&fields=f2,f3,f4,f12,f14,f15,f16,f18,f124")
         req = urllib.request.Request(url, headers={
             "User-Agent": "Mozilla/5.0", "Referer": "https://quote.eastmoney.com/"})
         with urllib.request.urlopen(req, timeout=8) as resp:
@@ -352,15 +361,21 @@ def fetch_us_index_snapshot():
             if isinstance(ts, (int, float)) and ts > 0:
                 date = (datetime.fromtimestamp(ts, timezone.utc)
                         - timedelta(hours=5)).strftime("%Y%m%d")
+            high = _to_float(item.get("f15"))
+            low = _to_float(item.get("f16"))
             rows.append({
                 "code": item.get("f12"),
                 "name": item.get("f14") or item.get("f12"),
                 "price": round(price, 2),
+                "prev_close": round(_to_float(item.get("f18")), 2) or None,
+                "change": round(_to_float(item.get("f4")), 2),
                 "change_pct": round(_to_float(item.get("f3")), 2),
+                "high": round(high, 2) if high > 0 else None,
+                "low": round(low, 2) if low > 0 else None,
                 "date": date,
                 "source": "eastmoney",
             })
-        order = {"DJIA": 0, "SPX": 1, "NDX": 2}
+        order = {"DJIA": 0, "SPX": 1, "NDX": 2, "NDX100": 3}
         rows.sort(key=lambda r: order.get(r["code"], 9))
         if rows:
             return rows

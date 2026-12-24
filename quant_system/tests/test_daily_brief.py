@@ -43,9 +43,14 @@ def _report(**extra):
                                  'signals': {'成交额(亿)': 12000, '涨跌比': 0.65,
                                              '涨停家数': 32, '跌停家数': 23}}},
         'us_market': [
-            {'code': 'DJI', 'name': '道琼斯', 'change_pct': 0.65, 'date': '20261223'},
-            {'code': 'SPX', 'name': '标普500', 'change_pct': 0.82, 'date': '20261223'},
-            {'code': 'IXIC', 'name': '纳斯达克', 'change_pct': 1.14, 'date': '20261223'},
+            {'code': 'DJI', 'name': '道琼斯', 'price': 50106.46, 'change': 325.23,
+             'change_pct': 0.65, 'high': 50118.84, 'low': 49794.08, 'date': '20261223'},
+            {'code': 'SPX', 'name': '标普500', 'price': 7378.44, 'change': 60.37,
+             'change_pct': 0.82, 'high': 7380.31, 'low': 7301.82, 'date': '20261223'},
+            {'code': 'IXIC', 'name': '纳斯达克', 'price': 25028.96, 'change': 282.98,
+             'change_pct': 1.14, 'high': 25039.29, 'low': 24659.30, 'date': '20261223'},
+            {'code': 'NDX100', 'name': '纳斯达克100', 'price': 27865.04, 'change': 336.78,
+             'change_pct': 1.22, 'high': 27879.91, 'low': 27413.82, 'date': '20261223'},
         ],
         'plan': {'timing_advice': '今天以观察为主；没有已满足条件的加仓候选',
                  'buy_list': [], 'sell_list': []},
@@ -109,8 +114,17 @@ def test_market_sections_cover_a_share_and_us_overnight():
         assert '成交额约1.2万亿（估算）' in doc
         assert '道琼斯' in doc and '+0.65%' in doc
         assert '纳斯达克' in doc and '+1.14%' in doc
+        assert '纳斯达克100' in doc and '+1.22%' in doc
         assert '美东 12.23 收盘' in doc
-        assert '隔夜美股三大指数收涨' in doc
+        assert '隔夜美股主要指数全线上涨' in doc
+        assert '纳斯达克100 +1.22% 领涨' in doc
+        assert '道琼斯 +0.65% 相对落后' in doc
+        assert '科技成长风格更强' in doc
+        assert '尾盘接近日内高位' in doc
+        assert '持仓映射：美股相关持仓合计 20.0%' in doc
+        assert '合计 20.0%（标普消费ETF景顺）' in doc
+    assert '50,106.46 · +325.23' in html
+    assert '27,865.04 · +336.78' in html
 
 
 def test_us_market_missing_is_handled_gracefully():
@@ -152,10 +166,13 @@ def test_minimal_report_does_not_render_none():
 
 def test_tencent_us_index_parser():
     from data_engine import _parse_tencent_us_indices
-    fields = ['0'] * 33
+    fields = ['0'] * 35
     fields[0], fields[1], fields[2] = '200', '道琼斯', '.DJI'
     fields[3], fields[4] = '50106.46', '49781.23'
-    fields[30], fields[32] = '2026-12-23 16:35:03', '0.65'
+    fields[30], fields[31], fields[32] = '2026-12-23 16:35:03', '325.23', '0.65'
+    fields[33], fields[34] = '50118.84', '49794.08'
     rows = _parse_tencent_us_indices('v_usDJI="' + '~'.join(fields) + '";')
     assert rows == [{'code': 'DJI', 'name': '道琼斯', 'price': 50106.46,
-                     'change_pct': 0.65, 'date': '20261223', 'source': 'tencent'}]
+                     'prev_close': 49781.23, 'change': 325.23, 'change_pct': 0.65,
+                     'high': 50118.84, 'low': 49794.08, 'date': '20261223',
+                     'source': 'tencent'}]
