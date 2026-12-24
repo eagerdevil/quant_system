@@ -120,6 +120,9 @@ def account_overview(report):
         'daily_pnl': number(p.get('total_daily_pnl')),
         'total_pnl_all': number(p.get('total_pnl_all')),
         'total_pnl_all_pct': number(p.get('total_pnl_all_pct')),
+        'total_pnl': number(p.get('total_pnl')),
+        'total_pnl_pct': number(p.get('total_pnl_pct')),
+        'dividend_receivable': number(p.get('dividend_receivable')),
         'lifetime_pnl': number(p.get('lifetime_pnl')),
         'initial_capital': number(account.get('initial_capital')),
     }
@@ -455,7 +458,48 @@ def brief_advice(report):
     return list(dict.fromkeys(items))[:3]
 
 
+def paper_realized(report):
+    trades = report.get('executed_trades') or []
+    values = [number(t.get('realized_pnl')) for t in trades if isinstance(t, dict)]
+    values = [v for v in values if v is not None]
+    return len(trades), sum(values)
+
+
+def _paper_notes(report):
+    notes = []
+    if report.get('preview_note'):
+        notes.append(report['preview_note'])
+    if report.get('stale_codes'):
+        notes.append('行情待更新：' + '、'.join(map(str, report['stale_codes'])) + '；相关数值暂不作操作依据。')
+    return notes
+
+
+def _render_paper_text(report):
+    day = display_day(report.get('date') or (report.get('long_term') or {}).get('as_of'))
+    ov = account_overview(report)
+    position = f"{ov['position_pct']:.1f}%" if ov['position_pct'] is not None else '—'
+    lines = [f'模拟盘日报 | {day}']
+    notes = _paper_notes(report)
+    if notes:
+        lines += ['', *['注：' + n for n in notes]]
+    lines += ['', '【账户概况】',
+              f"总资产 {money(ov['total_assets'])} · 今日盈亏 {money(ov['daily_pnl'], signed=True)} · 仓位 {position}",
+              f"累计盈亏 {money(ov['total_pnl_all'], signed=True)}（{pct(ov['total_pnl_all_pct'])}）"
+              f" · 初始资金 {money(ov['initial_capital'])}",
+              f"持仓市值 {money(ov['total_value'])} · 可用现金 {money(ov['cash'])}",
+              '', '【盈亏明细】',
+              f"持仓浮动盈亏 {money(ov['total_pnl'], signed=True)}（{pct(ov['total_pnl_pct'])}）"]
+    n_trades, realized = paper_realized(report)
+    lines.append(f"今日已实现盈亏 {money(realized, signed=True)}（{n_trades}笔成交）" if n_trades else '今日无成交')
+    if ov['dividend_receivable'] is not None:
+        lines.append(f"应收分红 {money(ov['dividend_receivable'])}")
+    lines += ['', '注：仅为模拟盘账户记录，不构成投资建议。']
+    return '\n'.join(lines)
+
+
 def render_daily_text(report):
+    if report.get('type') == 'paper':
+        return _render_paper_text(report)
     paper = report.get('type') == 'paper'
     title = '模拟盘日报' if paper else 'A股量化日报'
     day = display_day(report.get('date') or (report.get('long_term') or {}).get('as_of'))
@@ -589,7 +633,69 @@ th,td{padding-left:5px;padding-right:5px;font-size:12px}
 </style>'''
 
 
+def _render_paper_html(report):
+    e = lambda value: html.escape(str(value))
+    day_raw = report.get('date') or (report.get('long_term') or {}).get('as_of') or ''
+    day = display_day(day_raw)
+    date_text = f'{day} · 收盘' if day else '收盘'
+    ov = account_overview(report)
+    position = f"{ov['position_pct']:.1f}%" if ov['position_pct'] is not None else '—'
+    notes = _paper_notes(report)
+    n_trades, realized = paper_realized(report)
+    realized_val = money(realized, signed=True) if n_trades else '—'
+    realized_sub = f'{n_trades}笔成交' if n_trades else '今日无成交'
+
+    parts = [
+        '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">',
+        '<meta name="viewport" content="width=device-width,initial-scale=1">',
+        f'<title>模拟盘日报 · {e(day)}</title>', _HTML_STYLE,
+        '</head><body><main>',
+        '<header class="hero"><div class="eyebrow">PAPER ACCOUNT</div>'
+        f'<div class="hero-line"><h1>模拟盘日报</h1><div class="date">{e(date_text)}</div></div></header>',
+    ]
+    parts += [f'<div class="notice">{e(n)}</div>' for n in notes]
+
+    parts += [
+        '<section class="card"><div class="kpis">',
+        f'<div class="kpi"><div class="label">总资产</div><div class="value">{e(money(ov["total_assets"]))}</div>'
+        f'<div class="sub">持仓市值 {e(money(ov["total_value"]))}</div></div>',
+        f'<div class="kpi"><div class="label">今日盈亏</div>'
+        f'<div class="value {tone(ov["daily_pnl"])}">{e(money(ov["daily_pnl"], signed=True))}</div>'
+        '<div class="sub">按收盘价估值</div></div>',
+        f'<div class="kpi"><div class="label">累计盈亏</div>'
+        f'<div class="value {tone(ov["total_pnl_all"])}">{e(money(ov["total_pnl_all"], signed=True))}</div>'
+        f'<div class="sub">{e(pct(ov["total_pnl_all_pct"]))} · 相对初始资金</div></div>',
+        f'<div class="kpi"><div class="label">仓位</div><div class="value">{e(position)}</div>'
+        f'<div class="sub">可用现金 {e(money(ov["cash"]))}</div></div>',
+        '</div></section>',
+    ]
+
+    parts += [
+        '<section class="card"><div class="shead"><h2>盈亏明细</h2>'
+        f'<span class="snote">{e(date_text)}</span></div>',
+        '<div class="mgrid">',
+        f'<div class="mitem"><div class="n">持仓浮动盈亏</div>'
+        f'<div class="v {tone(ov["total_pnl"])}">{e(money(ov["total_pnl"], signed=True))}</div>'
+        f'<div class="p">{e(pct(ov["total_pnl_pct"]))}</div></div>',
+        f'<div class="mitem"><div class="n">今日已实现盈亏</div>'
+        f'<div class="v {tone(realized) if n_trades else "flat"}">{e(realized_val)}</div>'
+        f'<div class="p">{e(realized_sub)}</div></div>',
+        f'<div class="mitem"><div class="n">应收分红</div>'
+        f'<div class="v">{e(money(ov["dividend_receivable"]))}</div>'
+        '<div class="p">已确认待到账</div></div>',
+        f'<div class="mitem"><div class="n">初始资金</div>'
+        f'<div class="v">{e(money(ov["initial_capital"]))}</div>'
+        '<div class="p">虚拟账户</div></div>',
+        '</div></section>',
+        '<footer>数据来源：当日收盘行情 · 模拟盘与实盘完全隔离，仅供策略验证，不构成投资建议。</footer>',
+        '</main></body></html>',
+    ]
+    return ''.join(parts)
+
+
 def render_daily_html(report):
+    if report.get('type') == 'paper':
+        return _render_paper_html(report)
     e = lambda value: html.escape(str(value))
     paper = report.get('type') == 'paper'
     title = '模拟盘日报' if paper else 'A股量化日报'

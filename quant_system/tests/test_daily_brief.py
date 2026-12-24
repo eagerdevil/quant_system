@@ -164,6 +164,47 @@ def test_minimal_report_does_not_render_none():
     assert '暂无持仓数据' in rendered
 
 
+def test_paper_brief_only_reports_account_overview_and_pnl():
+    report = {
+        'date': '20261224',
+        'type': 'paper',
+        'account': {'initial_capital': 500000.0, 'total_assets': 491810.14,
+                    'total_return_pct': -1.64},
+        'portfolio': {
+            'holdings': [_holding(name='标普消费ETF景顺', shares=1000)],
+            'available_cash': 311048.84, 'total_value': 180207.10,
+            'total_cost': 181036.99, 'total_assets': 491810.14,
+            'total_pnl': -829.89, 'total_pnl_pct': -0.46,
+            'total_daily_pnl': -65.09, 'cash_ratio': 63.2457,
+            'total_pnl_all': -8189.86, 'total_pnl_all_pct': -1.64,
+            'dividend_receivable': 554.20,
+        },
+        'executed_trades': [{'realized_pnl': 41.81}, {'realized_pnl': 2.29}],
+        'market_snapshot': _report()['market_snapshot'],
+        'us_market': _report()['us_market'],
+        'timing': _report()['timing'],
+        'plan': _report()['plan'],
+        'scores': [{'code': '510300', 'name': '观察池ETF', 'score': 99,
+                    'grade': 'A_强烈买入', 'is_watchlist': True}],
+    }
+    html = render_daily_html(report)
+    text = render_daily_text(report)
+    for doc in (html, text):
+        assert '总资产' in doc and '491,810.14' in doc
+        assert '今日盈亏' in doc and '-65.09元' in doc
+        assert '累计盈亏' in doc and '-8,189.86元' in doc and '-1.64%' in doc
+        assert '持仓浮动盈亏' in doc and '-829.89元' in doc
+        assert '今日已实现盈亏' in doc and '+44.10元' in doc and '2笔成交' in doc
+        assert '应收分红' in doc and '554.20元' in doc
+        # 模拟盘日报不再包含持仓明细、大盘、建议、观察池/评分
+        assert '标普消费ETF景顺' not in doc
+        assert 'A股' not in doc and '美股' not in doc and '今日建议' not in doc
+        assert '观察池ETF' not in doc and '评分' not in doc and '技术分' not in doc
+        assert '99.0' not in doc
+    assert '<table' not in html
+    assert 'PAPER ACCOUNT' in html
+
+
 def test_tencent_us_index_parser():
     from data_engine import _parse_tencent_us_indices
     fields = ['0'] * 35
