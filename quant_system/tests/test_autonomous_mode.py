@@ -180,6 +180,54 @@ class TestTargetPositionTrim:
         cut_codes = {s["code"] for s in plan["sell_list"]}
         assert not (cut_codes & {b["code"] for b in plan["buy_list"]})
 
+    def test_trim_credits_roll_over_until_high_price_lots_are_affordable(self):
+        """2026-12-24实测: 国债ETF 1手≈1.3-1.4万元, 单日分摊不足1手 → 额度结转跨日累计."""
+        total = 491_810.14
+        prices = {'511010': 140.73, '511260': 134.76, '512890': 1.242, '513800': 1.759}
+        shares = {'511010': 500, '511260': 500, '512890': 23_000, '513800': 7_900}
+
+        def invested():
+            return sum(shares[c] * prices[c] for c in shares)
+
+        def plan_day(credits):
+            port = {c: {'code': c, 'name': c, 'shares': shares[c], 'cost': prices[c] * 1.01,
+                        'current_price': prices[c]} for c in shares}
+            port['_trim_credits'] = dict(credits)
+            scores = [_score(c, price=prices[c]) for c in shares]
+            return _decide(scores, _timing(), port, autonomous=True,
+                           min_order_amount=2_000.0, total=total)
+
+        p = plan_day({})
+        cuts = {s['code']: s['shares'] for s in p['sell_list'] if '目标仓位收敛' in s['reason']}
+        assert cuts == {'512890': 3400}, "首日国债ETF不足1手, 仅低单价512890成交"
+        assert p['trim_credits']['511010'] > 10_000 and p['trim_credits']['511260'] > 9_000
+
+        for _ in range(10):
+            cuts = {s['code']: s['shares'] for s in p['sell_list'] if '目标仓位收敛' in s['reason']}
+            for c, sh in cuts.items():
+                shares[c] -= sh
+            credits = p['trim_credits']
+            if invested() <= total * 0.25:  # 20%目标 + 5%死区
+                break
+            p = plan_day(credits)
+        assert invested() <= total * 0.25, f"应进入目标+死区(≤25%)，实际{invested() / total * 100:.1f}%"
+        assert shares['511010'] < 500 and shares['511260'] < 500, "国债ETF应通过结转额度被减仓"
+        # 进入死区后再跑一天: 不再减仓, 结转额度清零
+        final = plan_day(credits)
+        assert [s for s in final['sell_list'] if '目标仓位收敛' in s['reason']] == []
+        assert final['trim_credits'] == {}
+
+    def test_insufficient_timing_pauses_trim_and_preserves_credits(self):
+        """择时数据不足时暂停收敛, 结转额度原样保留, 不新增也不清零"""
+        port = _holdings(("511010", 500, 140.73), ("512890", 23_000, 1.242))
+        port["_trim_credits"] = {"511010": 5_000.0}
+        timing = _timing()
+        timing["data_insufficient"] = True
+        plan = _decide([_score(c, price=port[c]["current_price"]) for c in ("511010", "512890")],
+                       timing, port, autonomous=True, min_order_amount=2_000.0, total=300_000.0)
+        assert [s for s in plan["sell_list"] if "目标仓位收敛" in s["reason"]] == []
+        assert plan["trim_credits"] == {"511010": 5_000.0}
+
     def test_over_target_produces_no_buys(self):
         """超目标时买入预算为0 — 这是改造前的僵局来源, 但买入侧行为不应改变"""
         port = self._over_target()

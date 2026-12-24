@@ -778,6 +778,13 @@ def main():
     plan["sell_list"] = [p for p in plan["sell_list"] if p["code"] not in blocked_plan]
     if removed:
         plan.setdefault("data_warnings", []).append("原始行情或公司行动未核验，暂停生成对应交易计划：" + ",".join(sorted({p["code"] for p in removed})))
+    if "trim_credits" in plan:
+        # 被门禁拦下的收敛卖单要把额度退回，不能白白消耗结转额度
+        for p in removed:
+            if "目标仓位收敛" in (p.get("reason") or ""):
+                plan["trim_credits"][p["code"]] = round(
+                    plan["trim_credits"].get(p["code"], 0.0) + p.get("shares", 0) * p.get("price", 0), 2)
+        portfolio["_trim_credits"] = {k: round(v, 2) for k, v in plan["trim_credits"].items() if v >= 1.0}
     if plan.get("data_warnings"):
         logger.warning("  [新鲜度门禁] %s", " | ".join(plan["data_warnings"]))
 

@@ -2174,35 +2174,66 @@ class TradeDecider:
         #      的缺口约4个交易日进入死区(不是3天: 每次都按剩余量再取1/3), 避免单日砸盘
         # 注1: 不受"最短持有期20日"约束 — 这是组合层面的风险动作, 不是对单只标的的策略性卖出
         #      (与熔断降仓同理); 三条硬底线(止损/仓位上限/单笔最低金额)照常生效
-        # 注2: 若持仓只数很多且单只极小, 可能出现各只分到的减仓额都低于单笔最低金额而全部
-        #      跳过 → 停在略高于死区的位置反复空转。500k账户(≤5只)不会遇到; 真遇到也不亏钱
+        # 2026-12-24 收敛额度结转(_trim_credits):
+        #   高单价持仓(如国债ETF 1手≈1.3-1.4万元)按比例分到的额度常不足100股,
+        #   旧实现直接跳过且额度作废 → 只剩低单价持仓被卖, 仓位停在高位(实测34% vs 目标20%)。
+        #   现改为每只持仓未用完的额度按日结转, 累计够整手且≥单笔最低金额后再卖;
+        #   数据不足暂停收敛时额度原样保留; 回到死区/已达标/熔断时清零。
         cb_triggered = bool(cb.get("triggered"))
-        if self.autonomous and not cb_triggered and total_capital > 0:
-            excess = current_invested - target_amount
-            if excess > AUTONOMOUS_CONFIG["trim_dead_band"] * total_capital:
-                cut_total = excess * AUTONOMOUS_CONFIG["trim_batch"]
-                for code, pos in list(self.portfolio.items()):
-                    if code.startswith("_") or not isinstance(pos, dict) or code in sold_codes:
-                        continue
-                    price = pos.get("current_price", pos.get("cost", 0))
-                    if not price or price <= 0:
-                        continue
-                    pos_value = pos.get("shares", 0) * price
-                    if pos_value <= 0:
-                        continue
-                    cut_shares = int(cut_total * (pos_value / current_invested) / price / 100) * 100
-                    if cut_shares < 100 or cut_shares * price < min_order_amount:
-                        continue
-                    sold_codes.add(code)
-                    cost = pos.get("cost", 0)
-                    sell_list.append({
-                        "code": code, "name": pos.get("name", code), "action": "SELL",
-                        "shares": cut_shares, "price": round(price, 4),
-                        "pnl_pct": round((price / cost - 1) * 100, 1) if cost else 0,
-                        "reason": (f"目标仓位收敛({current_invested / total_capital * 100:.0f}%"
-                                   f"→{target_amount / total_capital * 100:.0f}%, "
-                                   f"超额{excess:.0f}元, 本日减{cut_total:.0f}元)")
-                    })
+        trim_credits = None
+        if self.autonomous:
+            raw_credits = self.portfolio.get("_trim_credits")
+            trim_credits = {}
+            if isinstance(raw_credits, dict):
+                for code, value in raw_credits.items():
+                    if isinstance(value, (int, float)) and math.isfinite(value) and value > 0:
+                        trim_credits[str(code)] = float(value)
+            active_codes = {code for code, pos in self.portfolio.items()
+                            if not code.startswith("_") and isinstance(pos, dict)
+                            and code not in sold_codes}
+            trim_credits = {k: v for k, v in trim_credits.items() if k in active_codes}
+            if not self.timing.get("data_insufficient"):
+                excess = current_invested - target_amount
+                if (not cb_triggered and total_capital > 0
+                        and excess > AUTONOMOUS_CONFIG["trim_dead_band"] * total_capital):
+                    cut_total = excess * AUTONOMOUS_CONFIG["trim_batch"]
+                    for code in active_codes:
+                        pos = self.portfolio[code]
+                        price = pos.get("current_price", pos.get("cost", 0))
+                        if not price or price <= 0:
+                            continue
+                        pos_value = pos.get("shares", 0) * price
+                        if pos_value <= 0:
+                            continue
+                        trim_credits[code] = (trim_credits.get(code, 0.0)
+                                              + cut_total * (pos_value / current_invested))
+                    for code in sorted(active_codes):
+                        pos = self.portfolio[code]
+                        price = pos.get("current_price", pos.get("cost", 0))
+                        if not price or price <= 0:
+                            continue
+                        held = int(pos.get("shares", 0))
+                        credit = trim_credits.get(code, 0.0)
+                        cut_shares = int(credit / price / 100) * 100
+                        if cut_shares < 100 or cut_shares * price < min_order_amount or cut_shares >= held:
+                            continue
+                        sold_codes.add(code)
+                        cost = pos.get("cost", 0)
+                        sell_list.append({
+                            "code": code, "name": pos.get("name", code), "action": "SELL",
+                            "shares": cut_shares, "price": round(price, 4),
+                            "pnl_pct": round((price / cost - 1) * 100, 1) if cost else 0,
+                            "reason": (f"目标仓位收敛({current_invested / total_capital * 100:.0f}%"
+                                       f"→{target_amount / total_capital * 100:.0f}%, "
+                                       f"超额{excess:.0f}元, 本日额度{cut_total:.0f}元)")
+                        })
+                        remaining_credit = credit - cut_shares * price
+                        if remaining_credit >= 1.0:
+                            trim_credits[code] = remaining_credit
+                        else:
+                            trim_credits.pop(code, None)
+                else:
+                    trim_credits = {}
 
         # 买入建议 (v8.0: 凯利公式 × 波动率加权)
         available = total_capital - current_invested
@@ -2345,7 +2376,7 @@ class TradeDecider:
             if code not in self.portfolio:
                 planned_new += 1
 
-        return {
+        result = {
             "buy_list": buy_list,
             "sell_list": sell_list,
             "hold_list": hold_list,
@@ -2353,6 +2384,9 @@ class TradeDecider:
             "available": round(available, 2),
             "timing_advice": self.timing.get("advice", "")
         }
+        if trim_credits is not None:
+            result["trim_credits"] = trim_credits
+        return result
 
 
 # ============================================================
