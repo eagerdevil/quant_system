@@ -21,10 +21,10 @@
       "instrument_type": "ETF",
       "inception_date": "2013-02-06",
       "source_url": "https://fundf10.eastmoney.com/jbgk_510500.html",
-      "verified_on": "2026-12-19",
-      "basic_verified_on": "2026-12-19",
+      "verified_on": "2026-12-26",
+      "basic_verified_on": "2026-12-26",
       "tracking_error_annual_pct": 0.47,
-      "tracking_error_as_of": "2026-12-18",
+      "tracking_error_as_of": "2026-12-25",
       "tracking_error_note": "平台实际统计年化跟踪误差；不是收益差异，也不是合同目标",
       "top10_weight_pct": 9.23,
       "holdings_as_of": "2026-09-30",
@@ -90,7 +90,7 @@
       "sources": {
         "basic": {
           "url": "https://fundf10.eastmoney.com/jbgk_510500.html",
-          "retrieved_on": "2026-12-19",
+          "retrieved_on": "2026-12-26",
           "fields": {
             "基金全称": "中证500交易型开放式指数证券投资基金",
             "基金简称": "中证500ETF南方",
@@ -114,19 +114,19 @@
         },
         "tracking": {
           "url": "https://fundf10.eastmoney.com/tsdata_510500.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         },
         "holdings": {
           "url": "https://fundf10.eastmoney.com/FundArchivesDatas.aspx?type=jjcc&code=510500&topline=10&year=2026&month=",
           "page_url": "https://fundf10.eastmoney.com/ccmx_510500.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         }
       },
       "refresh_errors": [],
-      "bid": 6.516,
-      "ask": 6.517,
-      "spread_pct": 0.015345661014353317,
-      "spread_as_of": "20261218161450",
+      "bid": 6.365,
+      "ask": 6.366,
+      "spread_pct": 0.015709685020806625,
+      "spread_as_of": "20261225161459",
       "spread_source_url": "https://qt.gtimg.cn/q=sh510500",
       "spread_note": "盘口买一/卖一中间价相对价差；仅对该报价时刻有效，委托前需重新核对"
     },
@@ -149,10 +149,10 @@
       "instrument_type": "ETF",
       "inception_date": "2016-09-29",
       "source_url": "https://fundf10.eastmoney.com/jbgk_512100.html",
-      "verified_on": "2026-12-19",
-      "basic_verified_on": "2026-12-19",
+      "verified_on": "2026-12-26",
+      "basic_verified_on": "2026-12-26",
       "tracking_error_annual_pct": 0.53,
-      "tracking_error_as_of": "2026-12-18",
+      "tracking_error_as_of": "2026-12-25",
       "tracking_error_note": "平台实际统计年化跟踪误差；不是收益差异，也不是合同目标",
       "top10_weight_pct": 4.64,
       "holdings_as_of": "2026-09-30",
@@ -218,7 +218,7 @@
       "sources": {
         "basic": {
           "url": "https://fundf10.eastmoney.com/jbgk_512100.html",
-          "retrieved_on": "2026-12-19",
+          "retrieved_on": "2026-12-26",
           "fields": {
             "基金全称": "南方中证1000交易型开放式指数证券投资基金",
             "基金简称": "中证1000ETF南方",
@@ -242,19 +242,19 @@
         },
         "tracking": {
           "url": "https://fundf10.eastmoney.com/tsdata_512100.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         },
         "holdings": {
           "url": "https://fundf10.eastmoney.com/FundArchivesDatas.aspx?type=jjcc&code=512100&topline=10&year=2026&month=",
           "page_url": "https://fundf10.eastmoney.com/ccmx_512100.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         }
       },
       "refresh_errors": [],
-      "bid": 2.499,
-      "ask": 2.5,
-      "spread_pct": 0.04000800160031565,
-      "spread_as_of": "20261218161500",
+      "bid": 2.422,
+      "ask": 2.423,
+      "spread_pct": 0.04127966976263735,
+      "spread_as_of": "20261225161453",
       "spread_source_url": "https://qt.gtimg.cn/q=sh512100",
       "spread_note": "盘口买一/卖一中间价相对价差；仅对该报价时刻有效，委托前需重新核对"
     },
@@ -277,10 +277,10 @@
       "instrument_type": "ETF",
       "inception_date": "2024-09-25",
       "source_url": "https://fundf10.eastmoney.com/jbgk_563360.html",
-      "verified_on": "2026-12-19",
-      "basic_verified_on": "2026-12-19",
+      "verified_on": "2026-12-26",
+      "basic_verified_on": "2026-12-26",
       "tracking_error_annual_pct": 0.29,
-      "tracking_error_as_of": "2026-12-18",
+      "tracking_error_as_of": "2026-12-25",
       "tracking_error_note": "平台实际统计年化跟踪误差；不是收益差异，也不是合同目标",
       "top10_weight_pct": 20.23,
       "holdings_as_of": "2026-09-30",
@@ -346,7 +346,7 @@
       "sources": {
         "basic": {
           "url": "https://fundf10.eastmoney.com/jbgk_563360.html",
-          "retrieved_on": "2026-12-19",
+          "retrieved_on": "2026-12-26",
           "fields": {
             "基金全称": "华泰柏瑞中证A500交易型开放式指数证券投资基金",
             "基金简称": "A500ETF华泰柏瑞",
@@ -370,19 +370,19 @@
         },
         "tracking": {
           "url": "https://fundf10.eastmoney.com/tsdata_563360.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         },
         "holdings": {
           "url": "https://fundf10.eastmoney.com/FundArchivesDatas.aspx?type=jjcc&code=563360&topline=10&year=2026&month=",
           "page_url": "https://fundf10.eastmoney.com/ccmx_563360.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         }
       },
       "refresh_errors": [],
-      "bid": 1.089,
-      "ask": 1.09,
-      "spread_pct": 0.09178522257917501,
-      "spread_as_of": "20261218161448",
+      "bid": 1.064,
+      "ask": 1.065,
+      "spread_pct": 0.09394081728510004,
+      "spread_as_of": "20261225161500",
       "spread_source_url": "https://qt.gtimg.cn/q=sh563360",
       "spread_note": "盘口买一/卖一中间价相对价差；仅对该报价时刻有效，委托前需重新核对"
     },
@@ -405,10 +405,10 @@
       "instrument_type": "ETF",
       "inception_date": "2012-05-04",
       "source_url": "https://fundf10.eastmoney.com/jbgk_510300.html",
-      "verified_on": "2026-12-19",
-      "basic_verified_on": "2026-12-19",
-      "tracking_error_annual_pct": 0.36,
-      "tracking_error_as_of": "2026-12-18",
+      "verified_on": "2026-12-26",
+      "basic_verified_on": "2026-12-26",
+      "tracking_error_annual_pct": 0.35,
+      "tracking_error_as_of": "2026-12-25",
       "tracking_error_note": "平台实际统计年化跟踪误差；不是收益差异，也不是合同目标",
       "top10_weight_pct": 22.51,
       "holdings_as_of": "2026-09-30",
@@ -474,7 +474,7 @@
       "sources": {
         "basic": {
           "url": "https://fundf10.eastmoney.com/jbgk_510300.html",
-          "retrieved_on": "2026-12-19",
+          "retrieved_on": "2026-12-26",
           "fields": {
             "基金全称": "华泰柏瑞沪深300交易型开放式指数证券投资基金",
             "基金简称": "沪深300ETF华泰柏瑞",
@@ -498,19 +498,19 @@
         },
         "tracking": {
           "url": "https://fundf10.eastmoney.com/tsdata_510300.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         },
         "holdings": {
           "url": "https://fundf10.eastmoney.com/FundArchivesDatas.aspx?type=jjcc&code=510300&topline=10&year=2026&month=",
           "page_url": "https://fundf10.eastmoney.com/ccmx_510300.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         }
       },
       "refresh_errors": [],
-      "bid": 4.077,
-      "ask": 4.078,
-      "spread_pct": 0.024524831391792366,
-      "spread_as_of": "20261218161454",
+      "bid": 3.978,
+      "ask": 3.979,
+      "spread_pct": 0.02513510116877943,
+      "spread_as_of": "20261225161439",
       "spread_source_url": "https://qt.gtimg.cn/q=sh510300",
       "spread_note": "盘口买一/卖一中间价相对价差；仅对该报价时刻有效，委托前需重新核对"
     },
@@ -533,10 +533,10 @@
       "instrument_type": "ETF",
       "inception_date": "2011-09-20",
       "source_url": "https://fundf10.eastmoney.com/jbgk_159915.html",
-      "verified_on": "2026-12-19",
-      "basic_verified_on": "2026-12-19",
+      "verified_on": "2026-12-26",
+      "basic_verified_on": "2026-12-26",
       "tracking_error_annual_pct": 0.36,
-      "tracking_error_as_of": "2026-12-18",
+      "tracking_error_as_of": "2026-12-25",
       "tracking_error_note": "平台实际统计年化跟踪误差；不是收益差异，也不是合同目标",
       "top10_weight_pct": 53.74,
       "holdings_as_of": "2026-09-30",
@@ -602,7 +602,7 @@
       "sources": {
         "basic": {
           "url": "https://fundf10.eastmoney.com/jbgk_159915.html",
-          "retrieved_on": "2026-12-19",
+          "retrieved_on": "2026-12-26",
           "fields": {
             "基金全称": "易方达创业板交易型开放式指数证券投资基金",
             "基金简称": "创业板ETF易方达",
@@ -626,19 +626,19 @@
         },
         "tracking": {
           "url": "https://fundf10.eastmoney.com/tsdata_159915.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         },
         "holdings": {
           "url": "https://fundf10.eastmoney.com/FundArchivesDatas.aspx?type=jjcc&code=159915&topline=10&year=2026&month=",
           "page_url": "https://fundf10.eastmoney.com/ccmx_159915.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         }
       },
       "refresh_errors": [],
-      "bid": 2.351,
-      "ask": 2.352,
-      "spread_pct": 0.042526047203907714,
-      "spread_as_of": "20261218161430",
+      "bid": 2.206,
+      "ask": 2.207,
+      "spread_pct": 0.04532064355313346,
+      "spread_as_of": "20261225161409",
       "spread_source_url": "https://qt.gtimg.cn/q=sz159915",
       "spread_note": "盘口买一/卖一中间价相对价差；仅对该报价时刻有效，委托前需重新核对"
     },
@@ -661,10 +661,10 @@
       "instrument_type": "ETF",
       "inception_date": "2020-09-28",
       "source_url": "https://fundf10.eastmoney.com/jbgk_588000.html",
-      "verified_on": "2026-12-19",
-      "basic_verified_on": "2026-12-19",
-      "tracking_error_annual_pct": 0.54,
-      "tracking_error_as_of": "2026-12-18",
+      "verified_on": "2026-12-26",
+      "basic_verified_on": "2026-12-26",
+      "tracking_error_annual_pct": 0.58,
+      "tracking_error_as_of": "2026-12-25",
       "tracking_error_note": "平台实际统计年化跟踪误差；不是收益差异，也不是合同目标",
       "top10_weight_pct": 58.92,
       "holdings_as_of": "2026-09-30",
@@ -730,7 +730,7 @@
       "sources": {
         "basic": {
           "url": "https://fundf10.eastmoney.com/jbgk_588000.html",
-          "retrieved_on": "2026-12-19",
+          "retrieved_on": "2026-12-26",
           "fields": {
             "基金全称": "华夏上证科创板50成份交易型开放式指数证券投资基金",
             "基金简称": "科创50ETF华夏",
@@ -754,19 +754,19 @@
         },
         "tracking": {
           "url": "https://fundf10.eastmoney.com/tsdata_588000.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         },
         "holdings": {
           "url": "https://fundf10.eastmoney.com/FundArchivesDatas.aspx?type=jjcc&code=588000&topline=10&year=2026&month=",
           "page_url": "https://fundf10.eastmoney.com/ccmx_588000.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         }
       },
       "refresh_errors": [],
-      "bid": 1.416,
-      "ask": 1.417,
-      "spread_pct": 0.07059654076951019,
-      "spread_as_of": "20261218161438",
+      "bid": 1.308,
+      "ask": 1.309,
+      "spread_pct": 0.07642338555597171,
+      "spread_as_of": "20261225161447",
       "spread_source_url": "https://qt.gtimg.cn/q=sh588000",
       "spread_note": "盘口买一/卖一中间价相对价差；仅对该报价时刻有效，委托前需重新核对"
     },
@@ -789,10 +789,10 @@
       "instrument_type": "ETF",
       "inception_date": "2023-04-12",
       "source_url": "https://fundf10.eastmoney.com/jbgk_159659.html",
-      "verified_on": "2026-12-19",
-      "basic_verified_on": "2026-12-19",
-      "tracking_error_annual_pct": 1.06,
-      "tracking_error_as_of": "2026-12-17",
+      "verified_on": "2026-12-26",
+      "basic_verified_on": "2026-12-26",
+      "tracking_error_annual_pct": 1.1,
+      "tracking_error_as_of": "2026-12-24",
       "tracking_error_note": "平台实际统计年化跟踪误差；不是收益差异，也不是合同目标",
       "top10_weight_pct": 46.82,
       "holdings_as_of": "2026-09-30",
@@ -858,7 +858,7 @@
       "sources": {
         "basic": {
           "url": "https://fundf10.eastmoney.com/jbgk_159659.html",
-          "retrieved_on": "2026-12-19",
+          "retrieved_on": "2026-12-26",
           "fields": {
             "基金全称": "招商纳斯达克100交易型开放式指数证券投资基金(QDII)",
             "基金简称": "纳斯达克100ETF招商",
@@ -882,19 +882,19 @@
         },
         "tracking": {
           "url": "https://fundf10.eastmoney.com/tsdata_159659.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         },
         "holdings": {
           "url": "https://fundf10.eastmoney.com/FundArchivesDatas.aspx?type=jjcc&code=159659&topline=10&year=2026&month=",
           "page_url": "https://fundf10.eastmoney.com/ccmx_159659.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         }
       },
       "refresh_errors": [],
-      "bid": 2.291,
-      "ask": 2.292,
-      "spread_pct": 0.04363953742089853,
-      "spread_as_of": "20261218161430",
+      "bid": 2.391,
+      "ask": 2.392,
+      "spread_pct": 0.04181476061049091,
+      "spread_as_of": "20261225161445",
       "spread_source_url": "https://qt.gtimg.cn/q=sz159659",
       "spread_note": "盘口买一/卖一中间价相对价差；仅对该报价时刻有效，委托前需重新核对"
     },
@@ -917,10 +917,10 @@
       "instrument_type": "ETF",
       "inception_date": "2013-12-05",
       "source_url": "https://fundf10.eastmoney.com/jbgk_513500.html",
-      "verified_on": "2026-12-19",
-      "basic_verified_on": "2026-12-19",
+      "verified_on": "2026-12-26",
+      "basic_verified_on": "2026-12-26",
       "tracking_error_annual_pct": 1.08,
-      "tracking_error_as_of": "2026-12-17",
+      "tracking_error_as_of": "2026-12-24",
       "tracking_error_note": "平台实际统计年化跟踪误差；不是收益差异，也不是合同目标",
       "top10_weight_pct": 37.83,
       "holdings_as_of": "2026-09-30",
@@ -986,7 +986,7 @@
       "sources": {
         "basic": {
           "url": "https://fundf10.eastmoney.com/jbgk_513500.html",
-          "retrieved_on": "2026-12-19",
+          "retrieved_on": "2026-12-26",
           "fields": {
             "基金全称": "博时标普500交易型开放式指数证券投资基金",
             "基金简称": "标普500ETF博时",
@@ -1010,19 +1010,19 @@
         },
         "tracking": {
           "url": "https://fundf10.eastmoney.com/tsdata_513500.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         },
         "holdings": {
           "url": "https://fundf10.eastmoney.com/FundArchivesDatas.aspx?type=jjcc&code=513500&topline=10&year=2026&month=",
           "page_url": "https://fundf10.eastmoney.com/ccmx_513500.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         }
       },
       "refresh_errors": [],
-      "bid": 2.52,
-      "ask": 2.521,
-      "spread_pct": 0.03967466772465343,
-      "spread_as_of": "20261218161443",
+      "bid": 2.612,
+      "ask": 2.613,
+      "spread_pct": 0.038277511961718275,
+      "spread_as_of": "20261225161459",
       "spread_source_url": "https://qt.gtimg.cn/q=sh513500",
       "spread_note": "盘口买一/卖一中间价相对价差；仅对该报价时刻有效，委托前需重新核对"
     },
@@ -1045,10 +1045,10 @@
       "instrument_type": "ETF",
       "inception_date": "2019-06-12",
       "source_url": "https://fundf10.eastmoney.com/jbgk_513520.html",
-      "verified_on": "2026-12-19",
-      "basic_verified_on": "2026-12-19",
-      "tracking_error_annual_pct": 7.54,
-      "tracking_error_as_of": "2026-12-18",
+      "verified_on": "2026-12-26",
+      "basic_verified_on": "2026-12-26",
+      "tracking_error_annual_pct": 7.43,
+      "tracking_error_as_of": "2026-12-25",
       "tracking_error_note": "平台实际统计年化跟踪误差；不是收益差异，也不是合同目标",
       "top10_weight_pct": null,
       "holdings_as_of": null,
@@ -1063,7 +1063,7 @@
       "sources": {
         "basic": {
           "url": "https://fundf10.eastmoney.com/jbgk_513520.html",
-          "retrieved_on": "2026-12-19",
+          "retrieved_on": "2026-12-26",
           "fields": {
             "基金全称": "华夏野村日经225交易型开放式指数证券投资基金(QDII)",
             "基金简称": "日经ETF华夏",
@@ -1087,19 +1087,19 @@
         },
         "tracking": {
           "url": "https://fundf10.eastmoney.com/tsdata_513520.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         },
         "holdings": {
           "url": "https://fundf10.eastmoney.com/FundArchivesDatas.aspx?type=jjcc&code=513520&topline=10&year=2026&month=",
           "page_url": "https://fundf10.eastmoney.com/ccmx_513520.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         }
       },
       "refresh_errors": [],
-      "bid": 2.035,
-      "ask": 2.036,
-      "spread_pct": 0.0491279783836841,
-      "spread_as_of": "20261218161444",
+      "bid": 2.017,
+      "ask": 2.018,
+      "spread_pct": 0.04956629491944931,
+      "spread_as_of": "20261225161436",
       "spread_source_url": "https://qt.gtimg.cn/q=sh513520",
       "spread_note": "盘口买一/卖一中间价相对价差；仅对该报价时刻有效，委托前需重新核对"
     },
@@ -1122,10 +1122,10 @@
       "instrument_type": "ETF",
       "inception_date": "2019-06-12",
       "source_url": "https://fundf10.eastmoney.com/jbgk_513800.html",
-      "verified_on": "2026-12-19",
-      "basic_verified_on": "2026-12-19",
+      "verified_on": "2026-12-26",
+      "basic_verified_on": "2026-12-26",
       "tracking_error_annual_pct": null,
-      "tracking_error_as_of": "2026-12-18",
+      "tracking_error_as_of": "2026-12-25",
       "tracking_error_note": "平台年化跟踪误差显示--，不填0",
       "top10_weight_pct": null,
       "holdings_as_of": null,
@@ -1140,7 +1140,7 @@
       "sources": {
         "basic": {
           "url": "https://fundf10.eastmoney.com/jbgk_513800.html",
-          "retrieved_on": "2026-12-19",
+          "retrieved_on": "2026-12-26",
           "fields": {
             "基金全称": "南方顶峰TOPIX交易型开放式指数证券投资基金(QDII)",
             "基金简称": "日本东证指数ETF南方",
@@ -1164,19 +1164,19 @@
         },
         "tracking": {
           "url": "https://fundf10.eastmoney.com/tsdata_513800.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         },
         "holdings": {
           "url": "https://fundf10.eastmoney.com/FundArchivesDatas.aspx?type=jjcc&code=513800&topline=10&year=2026&month=",
           "page_url": "https://fundf10.eastmoney.com/ccmx_513800.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         }
       },
       "refresh_errors": [],
-      "bid": 1.738,
-      "ask": 1.739,
-      "spread_pct": 0.057520851308605805,
-      "spread_as_of": "20261218161457",
+      "bid": 1.75,
+      "ask": 1.751,
+      "spread_pct": 0.05712653527562924,
+      "spread_as_of": "20261225161457",
       "spread_source_url": "https://qt.gtimg.cn/q=sh513800",
       "spread_note": "盘口买一/卖一中间价相对价差；仅对该报价时刻有效，委托前需重新核对"
     },
@@ -1199,10 +1199,10 @@
       "instrument_type": "ETF",
       "inception_date": "2021-05-18",
       "source_url": "https://fundf10.eastmoney.com/jbgk_513180.html",
-      "verified_on": "2026-12-19",
-      "basic_verified_on": "2026-12-19",
+      "verified_on": "2026-12-26",
+      "basic_verified_on": "2026-12-26",
       "tracking_error_annual_pct": 1.5,
-      "tracking_error_as_of": "2026-12-18",
+      "tracking_error_as_of": "2026-12-25",
       "tracking_error_note": "平台实际统计年化跟踪误差；不是收益差异，也不是合同目标",
       "top10_weight_pct": 70.86,
       "holdings_as_of": "2026-09-30",
@@ -1268,7 +1268,7 @@
       "sources": {
         "basic": {
           "url": "https://fundf10.eastmoney.com/jbgk_513180.html",
-          "retrieved_on": "2026-12-19",
+          "retrieved_on": "2026-12-26",
           "fields": {
             "基金全称": "华夏恒生科技交易型开放式指数证券投资基金(QDII)",
             "基金简称": "恒生科技ETF华夏",
@@ -1292,19 +1292,19 @@
         },
         "tracking": {
           "url": "https://fundf10.eastmoney.com/tsdata_513180.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         },
         "holdings": {
           "url": "https://fundf10.eastmoney.com/FundArchivesDatas.aspx?type=jjcc&code=513180&topline=10&year=2026&month=",
           "page_url": "https://fundf10.eastmoney.com/ccmx_513180.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         }
       },
       "refresh_errors": [],
-      "bid": 0.442,
-      "ask": 0.443,
-      "spread_pct": 0.22598870056497194,
-      "spread_as_of": "20261218161443",
+      "bid": 0.449,
+      "ask": 0.45,
+      "spread_pct": 0.22246941045606247,
+      "spread_as_of": "20261225161433",
       "spread_source_url": "https://qt.gtimg.cn/q=sh513180",
       "spread_note": "盘口买一/卖一中间价相对价差；仅对该报价时刻有效，委托前需重新核对"
     },
@@ -1327,10 +1327,10 @@
       "instrument_type": "ETF",
       "inception_date": "2012-08-09",
       "source_url": "https://fundf10.eastmoney.com/jbgk_159920.html",
-      "verified_on": "2026-12-19",
-      "basic_verified_on": "2026-12-19",
+      "verified_on": "2026-12-26",
+      "basic_verified_on": "2026-12-26",
       "tracking_error_annual_pct": 1.25,
-      "tracking_error_as_of": "2026-12-18",
+      "tracking_error_as_of": "2026-12-25",
       "tracking_error_note": "平台实际统计年化跟踪误差；不是收益差异，也不是合同目标",
       "top10_weight_pct": 45.47,
       "holdings_as_of": "2026-09-30",
@@ -1396,7 +1396,7 @@
       "sources": {
         "basic": {
           "url": "https://fundf10.eastmoney.com/jbgk_159920.html",
-          "retrieved_on": "2026-12-19",
+          "retrieved_on": "2026-12-26",
           "fields": {
             "基金全称": "恒生交易型开放式指数证券投资基金",
             "基金简称": "恒生ETF华夏",
@@ -1420,19 +1420,19 @@
         },
         "tracking": {
           "url": "https://fundf10.eastmoney.com/tsdata_159920.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         },
         "holdings": {
           "url": "https://fundf10.eastmoney.com/FundArchivesDatas.aspx?type=jjcc&code=159920&topline=10&year=2026&month=",
           "page_url": "https://fundf10.eastmoney.com/ccmx_159920.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         }
       },
       "refresh_errors": [],
-      "bid": 1.295,
-      "ask": 1.296,
-      "spread_pct": 0.07719027402548143,
-      "spread_as_of": "20261218161442",
+      "bid": 1.335,
+      "ask": 1.336,
+      "spread_pct": 0.07487832272557932,
+      "spread_as_of": "20261225161415",
       "spread_source_url": "https://qt.gtimg.cn/q=sz159920",
       "spread_note": "盘口买一/卖一中间价相对价差；仅对该报价时刻有效，委托前需重新核对"
     },
@@ -1455,10 +1455,10 @@
       "instrument_type": "ETF",
       "inception_date": "2014-08-08",
       "source_url": "https://fundf10.eastmoney.com/jbgk_513030.html",
-      "verified_on": "2026-12-19",
-      "basic_verified_on": "2026-12-19",
-      "tracking_error_annual_pct": 4.47,
-      "tracking_error_as_of": "2026-12-17",
+      "verified_on": "2026-12-26",
+      "basic_verified_on": "2026-12-26",
+      "tracking_error_annual_pct": 4.49,
+      "tracking_error_as_of": "2026-12-24",
       "tracking_error_note": "平台实际统计年化跟踪误差；不是收益差异，也不是合同目标",
       "top10_weight_pct": 59.98,
       "holdings_as_of": "2026-09-30",
@@ -1524,7 +1524,7 @@
       "sources": {
         "basic": {
           "url": "https://fundf10.eastmoney.com/jbgk_513030.html",
-          "retrieved_on": "2026-12-19",
+          "retrieved_on": "2026-12-26",
           "fields": {
             "基金全称": "华安国际龙头(DAX)交易型开放式指数证券投资基金",
             "基金简称": "德国ETF华安",
@@ -1548,19 +1548,19 @@
         },
         "tracking": {
           "url": "https://fundf10.eastmoney.com/tsdata_513030.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         },
         "holdings": {
           "url": "https://fundf10.eastmoney.com/FundArchivesDatas.aspx?type=jjcc&code=513030&topline=10&year=2026&month=",
           "page_url": "https://fundf10.eastmoney.com/ccmx_513030.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         }
       },
       "refresh_errors": [],
-      "bid": 1.658,
-      "ask": 1.659,
-      "spread_pct": 0.06029544769370587,
-      "spread_as_of": "20261218161458",
+      "bid": 1.74,
+      "ask": 1.741,
+      "spread_pct": 0.05745475438093146,
+      "spread_as_of": "20261225161454",
       "spread_source_url": "https://qt.gtimg.cn/q=sh513030",
       "spread_note": "盘口买一/卖一中间价相对价差；仅对该报价时刻有效，委托前需重新核对"
     },
@@ -1583,10 +1583,10 @@
       "instrument_type": "ETF",
       "inception_date": "2013-07-18",
       "source_url": "https://fundf10.eastmoney.com/jbgk_518880.html",
-      "verified_on": "2026-12-19",
-      "basic_verified_on": "2026-12-19",
+      "verified_on": "2026-12-26",
+      "basic_verified_on": "2026-12-26",
       "tracking_error_annual_pct": 0.07,
-      "tracking_error_as_of": "2026-12-18",
+      "tracking_error_as_of": "2026-12-25",
       "tracking_error_note": "平台实际统计年化跟踪误差；不是收益差异，也不是合同目标",
       "top10_weight_pct": null,
       "holdings_as_of": null,
@@ -1601,7 +1601,7 @@
       "sources": {
         "basic": {
           "url": "https://fundf10.eastmoney.com/jbgk_518880.html",
-          "retrieved_on": "2026-12-19",
+          "retrieved_on": "2026-12-26",
           "fields": {
             "基金全称": "华安易富黄金交易型开放式证券投资基金",
             "基金简称": "黄金ETF华安",
@@ -1625,19 +1625,19 @@
         },
         "tracking": {
           "url": "https://fundf10.eastmoney.com/tsdata_518880.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         },
         "holdings": {
           "url": "https://fundf10.eastmoney.com/FundArchivesDatas.aspx?type=jjcc&code=518880&topline=10&year=2026&month=",
           "page_url": "https://fundf10.eastmoney.com/ccmx_518880.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         }
       },
       "refresh_errors": [],
-      "bid": 7.522,
-      "ask": 7.523,
-      "spread_pct": 0.013293452974402735,
-      "spread_as_of": "20261218161443",
+      "bid": 7.406,
+      "ask": 7.407,
+      "spread_pct": 0.013501653952613706,
+      "spread_as_of": "20261225161458",
       "spread_source_url": "https://qt.gtimg.cn/q=sh518880",
       "spread_note": "盘口买一/卖一中间价相对价差；仅对该报价时刻有效，委托前需重新核对"
     },
@@ -1661,8 +1661,8 @@
       "is_cross_border": false,
       "inception_date": "2015-08-06",
       "source_url": "https://fundf10.eastmoney.com/jbgk_161226.html",
-      "verified_on": "2026-12-19",
-      "basic_verified_on": "2026-12-19",
+      "verified_on": "2026-12-26",
+      "basic_verified_on": "2026-12-26",
       "tracking_error_note": "来源未列出实际年化跟踪误差",
       "top10_weight_pct": null,
       "holdings_as_of": null,
@@ -1677,7 +1677,7 @@
       "sources": {
         "basic": {
           "url": "https://fundf10.eastmoney.com/jbgk_161226.html",
-          "retrieved_on": "2026-12-19",
+          "retrieved_on": "2026-12-26",
           "fields": {
             "基金全称": "国投瑞银白银期货证券投资基金(LOF)",
             "基金简称": "国投瑞银白银期货(LOF)A",
@@ -1699,19 +1699,19 @@
         },
         "tracking": {
           "url": "https://fundf10.eastmoney.com/tsdata_161226.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         },
         "holdings": {
           "url": "https://fundf10.eastmoney.com/FundArchivesDatas.aspx?type=jjcc&code=161226&topline=10&year=2026&month=",
           "page_url": "https://fundf10.eastmoney.com/ccmx_161226.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         }
       },
       "refresh_errors": [],
-      "bid": 1.284,
-      "ask": 1.285,
-      "spread_pct": 0.07785130400933359,
-      "spread_as_of": "20261218161448",
+      "bid": 1.266,
+      "ask": 1.267,
+      "spread_pct": 0.07895775759967547,
+      "spread_as_of": "20261225161409",
       "spread_source_url": "https://qt.gtimg.cn/q=sz161226",
       "spread_note": "盘口买一/卖一中间价相对价差；仅对该报价时刻有效，委托前需重新核对"
     },
@@ -1734,10 +1734,10 @@
       "instrument_type": "ETF",
       "inception_date": "2013-03-05",
       "source_url": "https://fundf10.eastmoney.com/jbgk_511010.html",
-      "verified_on": "2026-12-19",
-      "basic_verified_on": "2026-12-19",
+      "verified_on": "2026-12-26",
+      "basic_verified_on": "2026-12-26",
       "tracking_error_annual_pct": 0.21,
-      "tracking_error_as_of": "2026-12-18",
+      "tracking_error_as_of": "2026-12-25",
       "tracking_error_note": "平台实际统计年化跟踪误差；不是收益差异，也不是合同目标",
       "top10_weight_pct": null,
       "holdings_as_of": null,
@@ -1752,7 +1752,7 @@
       "sources": {
         "basic": {
           "url": "https://fundf10.eastmoney.com/jbgk_511010.html",
-          "retrieved_on": "2026-12-19",
+          "retrieved_on": "2026-12-26",
           "fields": {
             "基金全称": "上证5年期国债交易型开放式指数证券投资基金",
             "基金简称": "国债ETF国泰",
@@ -1776,19 +1776,19 @@
         },
         "tracking": {
           "url": "https://fundf10.eastmoney.com/tsdata_511010.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         },
         "holdings": {
           "url": "https://fundf10.eastmoney.com/FundArchivesDatas.aspx?type=jjcc&code=511010&topline=10&year=2026&month=",
           "page_url": "https://fundf10.eastmoney.com/ccmx_511010.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         }
       },
       "refresh_errors": [],
-      "bid": 142.013,
-      "ask": 142.015,
-      "spread_pct": 0.0014083118565642316,
-      "spread_as_of": "20261218161442",
+      "bid": 140.7,
+      "ask": 140.701,
+      "spread_pct": 0.0007107295283277422,
+      "spread_as_of": "20261225161500",
       "spread_source_url": "https://qt.gtimg.cn/q=sh511010",
       "spread_note": "盘口买一/卖一中间价相对价差；仅对该报价时刻有效，委托前需重新核对"
     },
@@ -1811,10 +1811,10 @@
       "instrument_type": "ETF",
       "inception_date": "2017-08-04",
       "source_url": "https://fundf10.eastmoney.com/jbgk_511260.html",
-      "verified_on": "2026-12-19",
-      "basic_verified_on": "2026-12-19",
+      "verified_on": "2026-12-26",
+      "basic_verified_on": "2026-12-26",
       "tracking_error_annual_pct": 0.27,
-      "tracking_error_as_of": "2026-12-18",
+      "tracking_error_as_of": "2026-12-25",
       "tracking_error_note": "平台实际统计年化跟踪误差；不是收益差异，也不是合同目标",
       "top10_weight_pct": null,
       "holdings_as_of": null,
@@ -1829,7 +1829,7 @@
       "sources": {
         "basic": {
           "url": "https://fundf10.eastmoney.com/jbgk_511260.html",
-          "retrieved_on": "2026-12-19",
+          "retrieved_on": "2026-12-26",
           "fields": {
             "基金全称": "国泰上证10年期国债交易型开放式指数证券投资基金",
             "基金简称": "十年国债ETF国泰",
@@ -1853,19 +1853,19 @@
         },
         "tracking": {
           "url": "https://fundf10.eastmoney.com/tsdata_511260.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         },
         "holdings": {
           "url": "https://fundf10.eastmoney.com/FundArchivesDatas.aspx?type=jjcc&code=511260&topline=10&year=2026&month=",
           "page_url": "https://fundf10.eastmoney.com/ccmx_511260.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         }
       },
       "refresh_errors": [],
-      "bid": 136.981,
-      "ask": 136.985,
-      "spread_pct": 0.002920070373709949,
-      "spread_as_of": "20261218161458",
+      "bid": 134.652,
+      "ask": 134.653,
+      "spread_pct": 0.0007426523829893801,
+      "spread_as_of": "20261225161446",
       "spread_source_url": "https://qt.gtimg.cn/q=sh511260",
       "spread_note": "盘口买一/卖一中间价相对价差；仅对该报价时刻有效，委托前需重新核对"
     },
@@ -1888,10 +1888,10 @@
       "instrument_type": "ETF",
       "inception_date": "2018-12-19",
       "source_url": "https://fundf10.eastmoney.com/jbgk_512890.html",
-      "verified_on": "2026-12-19",
-      "basic_verified_on": "2026-12-19",
+      "verified_on": "2026-12-26",
+      "basic_verified_on": "2026-12-26",
       "tracking_error_annual_pct": 1.0,
-      "tracking_error_as_of": "2026-12-18",
+      "tracking_error_as_of": "2026-12-25",
       "tracking_error_note": "平台实际统计年化跟踪误差；不是收益差异，也不是合同目标",
       "top10_weight_pct": 25.88,
       "holdings_as_of": "2026-09-30",
@@ -1957,7 +1957,7 @@
       "sources": {
         "basic": {
           "url": "https://fundf10.eastmoney.com/jbgk_512890.html",
-          "retrieved_on": "2026-12-19",
+          "retrieved_on": "2026-12-26",
           "fields": {
             "基金全称": "华泰柏瑞中证红利低波动交易型开放式指数证券投资基金",
             "基金简称": "红利低波ETF华泰柏瑞",
@@ -1981,19 +1981,19 @@
         },
         "tracking": {
           "url": "https://fundf10.eastmoney.com/tsdata_512890.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         },
         "holdings": {
           "url": "https://fundf10.eastmoney.com/FundArchivesDatas.aspx?type=jjcc&code=512890&topline=10&year=2026&month=",
           "page_url": "https://fundf10.eastmoney.com/ccmx_512890.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         }
       },
       "refresh_errors": [],
-      "bid": 1.236,
-      "ask": 1.237,
-      "spread_pct": 0.08087343307724319,
-      "spread_as_of": "20261218161453",
+      "bid": 1.249,
+      "ask": 1.25,
+      "spread_pct": 0.08003201280511323,
+      "spread_as_of": "20261225161448",
       "spread_source_url": "https://qt.gtimg.cn/q=sh512890",
       "spread_note": "盘口买一/卖一中间价相对价差；仅对该报价时刻有效，委托前需重新核对"
     },
@@ -2016,10 +2016,10 @@
       "instrument_type": "ETF",
       "inception_date": "2022-04-08",
       "source_url": "https://fundf10.eastmoney.com/jbgk_513530.html",
-      "verified_on": "2026-12-19",
-      "basic_verified_on": "2026-12-19",
-      "tracking_error_annual_pct": 1.56,
-      "tracking_error_as_of": "2026-12-18",
+      "verified_on": "2026-12-26",
+      "basic_verified_on": "2026-12-26",
+      "tracking_error_annual_pct": 1.57,
+      "tracking_error_as_of": "2026-12-25",
       "tracking_error_note": "平台实际统计年化跟踪误差；不是收益差异，也不是合同目标",
       "top10_weight_pct": 44.84,
       "holdings_as_of": "2026-09-30",
@@ -2085,7 +2085,7 @@
       "sources": {
         "basic": {
           "url": "https://fundf10.eastmoney.com/jbgk_513530.html",
-          "retrieved_on": "2026-12-19",
+          "retrieved_on": "2026-12-26",
           "fields": {
             "基金全称": "华泰柏瑞中证港股通高股息投资交易型开放式指数证券投资基金(QDII)",
             "基金简称": "港股通红利ETF华泰柏瑞",
@@ -2109,19 +2109,19 @@
         },
         "tracking": {
           "url": "https://fundf10.eastmoney.com/tsdata_513530.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         },
         "holdings": {
           "url": "https://fundf10.eastmoney.com/FundArchivesDatas.aspx?type=jjcc&code=513530&topline=10&year=2026&month=",
           "page_url": "https://fundf10.eastmoney.com/ccmx_513530.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         }
       },
       "refresh_errors": [],
-      "bid": 1.46,
-      "ask": 1.461,
-      "spread_pct": 0.06846970215680329,
-      "spread_as_of": "20261218161447",
+      "bid": 1.504,
+      "ask": 1.505,
+      "spread_pct": 0.0664672648720432,
+      "spread_as_of": "20261225161435",
       "spread_source_url": "https://qt.gtimg.cn/q=sh513530",
       "spread_note": "盘口买一/卖一中间价相对价差；仅对该报价时刻有效，委托前需重新核对"
     },
@@ -2131,7 +2131,7 @@
       "full_name": "招商中证香港科技交易型开放式指数证券投资基金(QDII)",
       "manager": "招商基金",
       "custodian": "中国银行",
-      "index_name": "中证香港科技指数指数",
+      "index_name": "中证香港科技指数",
       "benchmark_description": "中证香港科技指数收益率(经汇率调整后)",
       "management_fee_pct": 0.5,
       "custody_fee_pct": 0.15,
@@ -2144,10 +2144,10 @@
       "instrument_type": "ETF",
       "inception_date": "2022-01-26",
       "source_url": "https://fundf10.eastmoney.com/jbgk_159750.html",
-      "verified_on": "2026-12-19",
-      "basic_verified_on": "2026-12-19",
-      "tracking_error_annual_pct": 1.36,
-      "tracking_error_as_of": "2026-12-18",
+      "verified_on": "2026-12-26",
+      "basic_verified_on": "2026-12-26",
+      "tracking_error_annual_pct": 1.38,
+      "tracking_error_as_of": "2026-12-25",
       "tracking_error_note": "平台实际统计年化跟踪误差；不是收益差异，也不是合同目标",
       "top10_weight_pct": 68.47,
       "holdings_as_of": "2026-09-30",
@@ -2213,7 +2213,7 @@
       "sources": {
         "basic": {
           "url": "https://fundf10.eastmoney.com/jbgk_159750.html",
-          "retrieved_on": "2026-12-19",
+          "retrieved_on": "2026-12-26",
           "fields": {
             "基金全称": "招商中证香港科技交易型开放式指数证券投资基金(QDII)",
             "基金简称": "港股科技50ETF招商",
@@ -2232,24 +2232,24 @@
             "最高申购费率": "---",
             "最高赎回费率": "---",
             "业绩比较基准": "中证香港科技指数收益率(经汇率调整后)",
-            "跟踪标的": "中证香港科技指数指数"
+            "跟踪标的": "中证香港科技指数"
           }
         },
         "tracking": {
           "url": "https://fundf10.eastmoney.com/tsdata_159750.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         },
         "holdings": {
           "url": "https://fundf10.eastmoney.com/FundArchivesDatas.aspx?type=jjcc&code=159750&topline=10&year=2026&month=",
           "page_url": "https://fundf10.eastmoney.com/ccmx_159750.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         }
       },
       "refresh_errors": [],
-      "bid": 0.665,
-      "ask": 0.667,
-      "spread_pct": 0.3003003003003006,
-      "spread_as_of": "20261218161430",
+      "bid": 0.682,
+      "ask": 0.683,
+      "spread_pct": 0.14652014652014664,
+      "spread_as_of": "20261225161421",
       "spread_source_url": "https://qt.gtimg.cn/q=sz159750",
       "spread_note": "盘口买一/卖一中间价相对价差；仅对该报价时刻有效，委托前需重新核对"
     },
@@ -2272,10 +2272,10 @@
       "instrument_type": "ETF",
       "inception_date": "2024-01-24",
       "source_url": "https://fundf10.eastmoney.com/jbgk_159529.html",
-      "verified_on": "2026-12-19",
-      "basic_verified_on": "2026-12-19",
+      "verified_on": "2026-12-26",
+      "basic_verified_on": "2026-12-26",
       "tracking_error_annual_pct": null,
-      "tracking_error_as_of": "2026-12-17",
+      "tracking_error_as_of": "2026-12-24",
       "tracking_error_note": "平台年化跟踪误差显示--，不填0",
       "top10_weight_pct": 65.22,
       "holdings_as_of": "2026-09-30",
@@ -2341,7 +2341,7 @@
       "sources": {
         "basic": {
           "url": "https://fundf10.eastmoney.com/jbgk_159529.html",
-          "retrieved_on": "2026-12-19",
+          "retrieved_on": "2026-12-26",
           "fields": {
             "基金全称": "景顺长城标普消费精选交易型开放式指数证券投资基金(QDII)",
             "基金简称": "标普消费ETF景顺",
@@ -2365,19 +2365,19 @@
         },
         "tracking": {
           "url": "https://fundf10.eastmoney.com/tsdata_159529.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         },
         "holdings": {
           "url": "https://fundf10.eastmoney.com/FundArchivesDatas.aspx?type=jjcc&code=159529&topline=10&year=2026&month=",
           "page_url": "https://fundf10.eastmoney.com/ccmx_159529.html",
-          "retrieved_on": "2026-12-19"
+          "retrieved_on": "2026-12-26"
         }
       },
       "refresh_errors": [],
-      "bid": 1.305,
-      "ask": 1.306,
-      "spread_pct": 0.0765990042129538,
-      "spread_as_of": "20261218161457",
+      "bid": 1.35,
+      "ask": 1.351,
+      "spread_pct": 0.07404664938910697,
+      "spread_as_of": "20261225161430",
       "spread_source_url": "https://qt.gtimg.cn/q=sz159529",
       "spread_note": "盘口买一/卖一中间价相对价差；仅对该报价时刻有效，委托前需重新核对"
     },
@@ -2397,5 +2397,5 @@
       "instrument_type": "stock"
     }
   },
-  "refreshed_on": "2026-12-19"
+  "refreshed_on": "2026-12-26"
 }
