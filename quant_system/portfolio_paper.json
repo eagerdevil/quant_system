@@ -1214,14 +1214,14 @@
     }
   ],
   "_execution_receipt": {
-    "date": "20261225",
+    "date": "20261228",
     "trades": [],
     "expired": [],
     "dividends": [],
     "warnings": []
   },
   "_session": {
-    "date": "20261225",
+    "date": "20261228",
     "stage": "complete"
   },
   "_research": {
@@ -1264,7 +1264,7 @@
     "reference_start_date": "20261225",
     "reference_initial_capital": 491854.04,
     "reference_strategy_start_assets": 491854.04,
-    "reference_as_of": "20261225"
+    "reference_as_of": "20261228"
   },
   "_research_segments": [
     {
@@ -1288,6 +1288,7 @@
       "start_assets": 491854.04
     }
   ],
+  "_trim_credits": {},
   "512890": {
     "shares": 23000,
     "cost": 1.234559942279649,
@@ -1295,19 +1296,19 @@
     "buy_date": "20260831",
     "stale_date": "",
     "score_history": [
-      74,
       72,
       74,
       71,
       69,
       76,
-      74
+      74,
+      76
     ],
     "_last_mark": {
-      "price": 1.25,
-      "date": "20261225"
+      "price": 1.254,
+      "date": "20261228"
     },
-    "_score_date": "20261225",
+    "_score_date": "20261228",
     "lots": [
       {
         "shares": 146.19609676288414,
@@ -1366,20 +1367,20 @@
       }
     ],
     "_last_mark": {
-      "price": 134.652,
-      "date": "20261225"
+      "price": 134.76,
+      "date": "20261228"
     },
     "stale_date": "",
     "score_history": [
-      65,
       71,
       75,
       70,
       71,
       70,
-      74
+      74,
+      69
     ],
-    "_score_date": "20261225"
+    "_score_date": "20261228"
   },
   "511010": {
     "shares": 500,
@@ -1399,20 +1400,20 @@
       }
     ],
     "_last_mark": {
-      "price": 140.7,
-      "date": "20261225"
+      "price": 140.812,
+      "date": "20261228"
     },
     "stale_date": "",
     "score_history": [
-      68,
       71,
       73,
       72,
       74,
       70,
-      72
+      72,
+      67
     ],
-    "_score_date": "20261225"
+    "_score_date": "20261228"
   },
   "513800": {
     "shares": 7900,
@@ -1433,19 +1434,18 @@
     ],
     "_last_mark": {
       "price": 1.75,
-      "date": "20261225"
+      "date": "20261228"
     },
     "stale_date": "",
     "score_history": [
       66,
-      66,
       65,
       65,
       73,
       73,
-      74
+      74,
+      69
     ],
-    "_score_date": "20261225"
-  },
-  "_trim_credits": {}
+    "_score_date": "20261228"
+  }
 }
