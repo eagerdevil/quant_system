@@ -16,7 +16,18 @@
       "note": "8/13策略转向全球宽基ETF，清空待执行行业ETF订单（512800/515650/510880/513800/515220）"
     }
   ],
-  "_pending": [],
+  "_pending": [
+    {
+      "code": "512890",
+      "name": "红利低波ETF华泰柏瑞",
+      "action": "BUY",
+      "shares": 12800,
+      "signal_date": "20261229",
+      "retries": 0,
+      "reason": "B_买入；波动率风险预算1%（20交易日尺度），本次配置上限25.0%；评分只用于筛选",
+      "order_id": "fc63b77c0bfa487f63450520"
+    }
+  ],
   "_cooldowns": {
     "510300": "20261013",
     "513800": "20261102",
@@ -1214,14 +1225,14 @@
     }
   ],
   "_execution_receipt": {
-    "date": "20261228",
+    "date": "20261229",
     "trades": [],
     "expired": [],
     "dividends": [],
     "warnings": []
   },
   "_session": {
-    "date": "20261228",
+    "date": "20261229",
     "stage": "complete"
   },
   "_research": {
@@ -1264,7 +1275,7 @@
     "reference_start_date": "20261225",
     "reference_initial_capital": 491854.04,
     "reference_strategy_start_assets": 491854.04,
-    "reference_as_of": "20261228"
+    "reference_as_of": "20261229"
   },
   "_research_segments": [
     {
@@ -1296,19 +1307,19 @@
     "buy_date": "20260831",
     "stale_date": "",
     "score_history": [
-      72,
       74,
       71,
       69,
       76,
       74,
-      76
+      76,
+      73
     ],
     "_last_mark": {
-      "price": 1.254,
-      "date": "20261228"
+      "price": 1.259,
+      "date": "20261229"
     },
-    "_score_date": "20261228",
+    "_score_date": "20261229",
     "lots": [
       {
         "shares": 146.19609676288414,
@@ -1367,20 +1378,20 @@
       }
     ],
     "_last_mark": {
-      "price": 134.76,
-      "date": "20261228"
+      "price": 134.759,
+      "date": "20261229"
     },
     "stale_date": "",
     "score_history": [
-      71,
       75,
       70,
       71,
       70,
       74,
-      69
+      69,
+      71
     ],
-    "_score_date": "20261228"
+    "_score_date": "20261229"
   },
   "511010": {
     "shares": 500,
@@ -1400,20 +1411,20 @@
       }
     ],
     "_last_mark": {
-      "price": 140.812,
-      "date": "20261228"
+      "price": 140.844,
+      "date": "20261229"
     },
     "stale_date": "",
     "score_history": [
-      71,
       73,
       72,
       74,
       70,
       72,
+      67,
       67
     ],
-    "_score_date": "20261228"
+    "_score_date": "20261229"
   },
   "513800": {
     "shares": 7900,
@@ -1433,19 +1444,19 @@
       }
     ],
     "_last_mark": {
-      "price": 1.75,
-      "date": "20261228"
+      "price": 1.767,
+      "date": "20261229"
     },
     "stale_date": "",
     "score_history": [
-      66,
       65,
       65,
       73,
       73,
       74,
-      69
+      69,
+      66
     ],
-    "_score_date": "20261228"
+    "_score_date": "20261229"
   }
 }
