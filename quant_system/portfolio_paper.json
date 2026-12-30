@@ -1,7 +1,7 @@
 {
   "_comment": "模拟盘虚拟账户（与 portfolio.json 完全隔离）| 初始资金10万 | 由 paper_trading.py 每日18:10自动运行",
   "_initial_capital": 500000.0,
-  "_available_cash": 311603.0439000001,
+  "_available_cash": 295494.03366000013,
   "_cash_flows": [
     {
       "date": "20260812",
@@ -16,18 +16,7 @@
       "note": "8/13策略转向全球宽基ETF，清空待执行行业ETF订单（512800/515650/510880/513800/515220）"
     }
   ],
-  "_pending": [
-    {
-      "code": "512890",
-      "name": "红利低波ETF华泰柏瑞",
-      "action": "BUY",
-      "shares": 12800,
-      "signal_date": "20261229",
-      "retries": 0,
-      "reason": "B_买入；波动率风险预算1%（20交易日尺度），本次配置上限25.0%；评分只用于筛选",
-      "order_id": "fc63b77c0bfa487f63450520"
-    }
-  ],
+  "_pending": [],
   "_cooldowns": {
     "510300": "20261013",
     "513800": "20261102",
@@ -890,6 +879,22 @@
       "commission": 5.0,
       "slippage": 0.2472,
       "requested_shares": 1400
+    },
+    {
+      "date": "20261230",
+      "code": "512890",
+      "name": "红利低波ETF华泰柏瑞",
+      "action": "BUY",
+      "price": 1.258,
+      "shares": 12800,
+      "amount": 16109.01,
+      "fee": 6.61,
+      "reason": "B_买入；波动率风险预算1%（20交易日尺度），本次配置上限25.0%；评分只用于筛选",
+      "order_id": "fc63b77c0bfa487f63450520",
+      "price_basis": "unadjusted",
+      "commission": 5.0,
+      "slippage": 1.6102,
+      "requested_shares": 12800
     }
   ],
   "_corporate_action_start": "20261014",
@@ -1222,17 +1227,42 @@
       "reason": "按现金与仓位约束成交；余量取消",
       "date": "20261224",
       "filled_shares": 1400
+    },
+    {
+      "order_id": "fc63b77c0bfa487f63450520",
+      "code": "512890",
+      "status": "filled",
+      "reason": "按现金与仓位约束成交；余量取消",
+      "date": "20261230",
+      "filled_shares": 12800
     }
   ],
   "_execution_receipt": {
-    "date": "20261229",
-    "trades": [],
+    "date": "20261230",
+    "trades": [
+      {
+        "date": "20261230",
+        "code": "512890",
+        "name": "红利低波ETF华泰柏瑞",
+        "action": "BUY",
+        "price": 1.258,
+        "shares": 12800,
+        "amount": 16109.01,
+        "fee": 6.61,
+        "reason": "B_买入；波动率风险预算1%（20交易日尺度），本次配置上限25.0%；评分只用于筛选",
+        "order_id": "fc63b77c0bfa487f63450520",
+        "price_basis": "unadjusted",
+        "commission": 5.0,
+        "slippage": 1.6102,
+        "requested_shares": 12800
+      }
+    ],
     "expired": [],
     "dividends": [],
     "warnings": []
   },
   "_session": {
-    "date": "20261229",
+    "date": "20261230",
     "stage": "complete"
   },
   "_research": {
@@ -1275,7 +1305,7 @@
     "reference_start_date": "20261225",
     "reference_initial_capital": 491854.04,
     "reference_strategy_start_assets": 491854.04,
-    "reference_as_of": "20261229"
+    "reference_as_of": "20261230"
   },
   "_research_segments": [
     {
@@ -1301,25 +1331,25 @@
   ],
   "_trim_credits": {},
   "512890": {
-    "shares": 23000,
-    "cost": 1.234559942279649,
+    "shares": 35800,
+    "cost": 1.2429407450399979,
     "name": "红利低波ETF华泰柏瑞",
     "buy_date": "20260831",
     "stale_date": "",
     "score_history": [
-      74,
       71,
       69,
       76,
       74,
       76,
-      73
+      73,
+      75
     ],
     "_last_mark": {
-      "price": 1.259,
-      "date": "20261229"
+      "price": 1.273,
+      "date": "20261230"
     },
-    "_score_date": "20261229",
+    "_score_date": "20261230",
     "lots": [
       {
         "shares": 146.19609676288414,
@@ -1347,11 +1377,18 @@
         "date": "20261201",
         "order_id": "cdf2df07f1c38f9c3941b9ed",
         "fee": 24.784759999995003
+      },
+      {
+        "shares": 12800,
+        "cost": 1.258,
+        "date": "20261230",
+        "order_id": "fc63b77c0bfa487f63450520",
+        "fee": 6.610239999999976
       }
     ],
-    "economic_cost": 1.2349894041871645,
-    "stop_reference_cost": 1.234559942279649,
-    "last_buy_date": "20261201"
+    "economic_cost": 1.2434012998967816,
+    "stop_reference_cost": 1.2429407450399979,
+    "last_buy_date": "20261230"
   },
   "511260": {
     "shares": 500,
@@ -1378,20 +1415,20 @@
       }
     ],
     "_last_mark": {
-      "price": 134.759,
-      "date": "20261229"
+      "price": 134.894,
+      "date": "20261230"
     },
     "stale_date": "",
     "score_history": [
-      75,
       70,
       71,
       70,
       74,
       69,
-      71
+      71,
+      69
     ],
-    "_score_date": "20261229"
+    "_score_date": "20261230"
   },
   "511010": {
     "shares": 500,
@@ -1411,20 +1448,20 @@
       }
     ],
     "_last_mark": {
-      "price": 140.844,
-      "date": "20261229"
+      "price": 140.905,
+      "date": "20261230"
     },
     "stale_date": "",
     "score_history": [
-      73,
       72,
       74,
       70,
       72,
       67,
-      67
+      67,
+      66
     ],
-    "_score_date": "20261229"
+    "_score_date": "20261230"
   },
   "513800": {
     "shares": 7900,
@@ -1444,19 +1481,19 @@
       }
     ],
     "_last_mark": {
-      "price": 1.767,
-      "date": "20261229"
+      "price": 1.777,
+      "date": "20261230"
     },
     "stale_date": "",
     "score_history": [
-      65,
       65,
       73,
       73,
       74,
       69,
-      66
+      66,
+      68
     ],
-    "_score_date": "20261229"
+    "_score_date": "20261230"
   }
 }
