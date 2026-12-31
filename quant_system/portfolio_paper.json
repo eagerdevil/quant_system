@@ -16,7 +16,48 @@
       "note": "8/13策略转向全球宽基ETF，清空待执行行业ETF订单（512800/515650/510880/513800/515220）"
     }
   ],
-  "_pending": [],
+  "_pending": [
+    {
+      "code": "512890",
+      "name": "红利低波ETF华泰柏瑞",
+      "action": "BUY",
+      "shares": 61900,
+      "signal_date": "20261231",
+      "retries": 0,
+      "reason": "A_强烈买入；波动率风险预算1%（20交易日尺度），本次配置上限25.0%；评分只用于筛选",
+      "order_id": "a694f6a54a0d47f7ae917cb7"
+    },
+    {
+      "code": "511260",
+      "name": "十年国债ETF国泰",
+      "action": "BUY",
+      "shares": 400,
+      "signal_date": "20261231",
+      "retries": 0,
+      "reason": "B_买入；波动率风险预算1%（20交易日尺度），本次配置上限25.0%；评分只用于筛选",
+      "order_id": "218d5f5a0dcae954223997f4"
+    },
+    {
+      "code": "511010",
+      "name": "国债ETF国泰",
+      "action": "BUY",
+      "shares": 300,
+      "signal_date": "20261231",
+      "retries": 0,
+      "reason": "B_买入；波动率风险预算1%（20交易日尺度），本次配置上限25.0%；评分只用于筛选",
+      "order_id": "8127d913289662ed7fb83167"
+    },
+    {
+      "code": "513030",
+      "name": "德国DAX30ETF华安",
+      "action": "BUY",
+      "shares": 27800,
+      "signal_date": "20261231",
+      "retries": 0,
+      "reason": "B_买入；波动率风险预算1%（20交易日尺度），本次配置上限21.5%；评分只用于筛选",
+      "order_id": "cf40a235f286c8491ad882e1"
+    }
+  ],
   "_cooldowns": {
     "510300": "20261013",
     "513800": "20261102",
@@ -1238,31 +1279,14 @@
     }
   ],
   "_execution_receipt": {
-    "date": "20261230",
-    "trades": [
-      {
-        "date": "20261230",
-        "code": "512890",
-        "name": "红利低波ETF华泰柏瑞",
-        "action": "BUY",
-        "price": 1.258,
-        "shares": 12800,
-        "amount": 16109.01,
-        "fee": 6.61,
-        "reason": "B_买入；波动率风险预算1%（20交易日尺度），本次配置上限25.0%；评分只用于筛选",
-        "order_id": "fc63b77c0bfa487f63450520",
-        "price_basis": "unadjusted",
-        "commission": 5.0,
-        "slippage": 1.6102,
-        "requested_shares": 12800
-      }
-    ],
+    "date": "20261231",
+    "trades": [],
     "expired": [],
     "dividends": [],
     "warnings": []
   },
   "_session": {
-    "date": "20261230",
+    "date": "20261231",
     "stage": "complete"
   },
   "_research": {
@@ -1305,7 +1329,7 @@
     "reference_start_date": "20261225",
     "reference_initial_capital": 491854.04,
     "reference_strategy_start_assets": 491854.04,
-    "reference_as_of": "20261230"
+    "reference_as_of": "20261231"
   },
   "_research_segments": [
     {
@@ -1337,19 +1361,19 @@
     "buy_date": "20260831",
     "stale_date": "",
     "score_history": [
-      71,
       69,
       76,
       74,
       76,
       73,
-      75
+      75,
+      82
     ],
     "_last_mark": {
-      "price": 1.273,
-      "date": "20261230"
+      "price": 1.259,
+      "date": "20261231"
     },
-    "_score_date": "20261230",
+    "_score_date": "20261231",
     "lots": [
       {
         "shares": 146.19609676288414,
@@ -1415,20 +1439,20 @@
       }
     ],
     "_last_mark": {
-      "price": 134.894,
-      "date": "20261230"
+      "price": 134.704,
+      "date": "20261231"
     },
     "stale_date": "",
     "score_history": [
-      70,
       71,
       70,
       74,
       69,
       71,
-      69
+      69,
+      74
     ],
-    "_score_date": "20261230"
+    "_score_date": "20261231"
   },
   "511010": {
     "shares": 500,
@@ -1448,20 +1472,20 @@
       }
     ],
     "_last_mark": {
-      "price": 140.905,
-      "date": "20261230"
+      "price": 140.849,
+      "date": "20261231"
     },
     "stale_date": "",
     "score_history": [
-      72,
       74,
       70,
       72,
       67,
       67,
-      66
+      66,
+      73
     ],
-    "_score_date": "20261230"
+    "_score_date": "20261231"
   },
   "513800": {
     "shares": 7900,
@@ -1481,19 +1505,19 @@
       }
     ],
     "_last_mark": {
-      "price": 1.777,
-      "date": "20261230"
+      "price": 1.767,
+      "date": "20261231"
     },
     "stale_date": "",
     "score_history": [
-      65,
       73,
       73,
       74,
       69,
       66,
+      68,
       68
     ],
-    "_score_date": "20261230"
+    "_score_date": "20261231"
   }
 }
