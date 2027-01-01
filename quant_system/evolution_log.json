@@ -258,10 +258,66 @@
       },
       "etf_count": 20,
       "point_count": 13178
+    },
+    {
+      "date": "20270101",
+      "timestamp": "2027-01-01T21:07:36.735195",
+      "version": 3,
+      "baseline_ic": -0.03775,
+      "current_ic": 0.04411,
+      "best_ic": 0.07768,
+      "baseline_ic_oos": 0.12993,
+      "current_ic_oos": 0.13694,
+      "best_ic_oos": 0.10775,
+      "ic_change": 0.03358,
+      "ic_change_oos": -0.02919,
+      "overfitting_detected": true,
+      "updated": false,
+      "reason": "⚠️ 过拟合警告! 训练IC大幅提升(+0.03358)但测试IC下降(-0.02919)，拒绝更新",
+      "train_points": 8863,
+      "test_points": 4060,
+      "validation_split": {
+        "split_date": "20260205",
+        "train_end_date": "20260114",
+        "embargo_dates": 15,
+        "method": "date-wise with forward-label embargo",
+        "forward_horizon_sessions": 15
+      },
+      "wfcv": {
+        "n_windows": 5,
+        "mean_oos_ic": 0.05845,
+        "std_oos_ic": 0.30744,
+        "positive_rate": 0.6,
+        "stability": "⚠️ 不稳定",
+        "overfit_windows": 2,
+        "unreliable_factors": [
+          "F4_RSI",
+          "F6_低波动",
+          "F7_成交量",
+          "F8_回调",
+          "F9_Sortino"
+        ]
+      },
+      "factor_correlation": {
+        "n_high_pairs": 4,
+        "avg_abs_corr": 0.1773,
+        "warnings": [
+          "🚨 F9_Sortino↔F15_夏普 r=+0.950 极度正相关 → 强烈建议合并或大幅降权其一",
+          "⚠️ F1_趋势强度↔F13_均线排列 r=+0.848 高度正相关 → 建议降低其中之一的权重",
+          "⚠️ F1_趋势强度↔F12_多周期 r=+0.761 高度正相关 → 建议降低其中之一的权重"
+        ]
+      },
+      "param_changes": {
+        "weights_changed": 0,
+        "thresholds_changed": 0,
+        "premium_curve_changed": false
+      },
+      "etf_count": 20,
+      "point_count": 13221
     }
   ],
   "summary": {
-    "total_optimizations": 5,
-    "total_ic_improvement": 0.80098
+    "total_optimizations": 6,
+    "total_ic_improvement": 0.83456
   }
 }
